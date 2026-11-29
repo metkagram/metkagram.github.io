@@ -101,85 +101,85 @@
       "id": "FUNPRI011",
       "group_id": "PRI",
       "set_id": "PRI",
-      "title_ru": "Нам нужно решить, команде нужен ещё день для решения, прежде чем добавлять новые задачи.",
-      "metaphor_ru": "Речевая задача: использовать функцию «приоритеты и компромиссы» в живом контексте.",
+      "title_ru": "Решить, нужно ли действовать, прежде чем сделать следующий шаг",
+      "metaphor_ru": "Decide whether / entscheiden, ob вводит вопрос, требующий решения; before / bevor указывает, какое действие должно подождать. В немецком в обоих придаточных спрягаемый глагол стоит в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "We need to decide whether [the team needs another day to decide] before we add new tasks.",
-          "example": "We need to decide whether the team needs another day to decide before we add new tasks.",
-          "translation": "Нам нужно решить, команде нужен ещё день для решения, прежде чем добавлять новые задачи.",
+          "formula": "[Subject] [need(s) to decide] whether [clause / to + verb] before [next step].",
+          "example": "We need to decide whether to renew the lease before we spend money on new furniture.",
+          "translation": "Нам нужно решить, продлевать ли договор аренды, прежде чем тратить деньги на новую мебель.",
           "examples": [
             {
-              "text": "**We need to decide whether the team needs another day to decide before we add new tasks.**",
-              "translation_ru": "Нам нужно решить, команде нужен ещё день для решения, прежде чем добавлять новые задачи."
+              "text": "**We need to decide whether to renew the lease before we spend money on new furniture.**",
+              "translation_ru": "Нам нужно решить, продлевать ли договор аренды, прежде чем тратить деньги на новую мебель."
             },
             {
-              "text": "**We need to decide whether the revised plan has not been shared yet before we add new tasks.**",
-              "translation_ru": "Нам нужно решить, обновлённым планом ещё не поделились, прежде чем добавлять новые задачи."
+              "text": "**She needs to decide whether she can manage the evening course before she turns down the daytime placement.**",
+              "translation_ru": "Ей нужно решить, справится ли она с вечерним курсом, прежде чем отказываться от места на дневной программе."
             },
             {
-              "text": "**We need to decide whether we should compare the two options before we add new tasks.**",
-              "translation_ru": "Нам нужно решить, нам следует сравнить два варианта, прежде чем добавлять новые задачи."
+              "text": "**I need to decide whether to replace the battery before I order a new laptop.**",
+              "translation_ru": "Мне нужно решить, менять ли аккумулятор, прежде чем заказывать новый ноутбук."
             },
             {
-              "text": "**We need to decide whether the client asked for more detail before we add new tasks.**",
-              "translation_ru": "Нам нужно решить, клиент попросил больше деталей, прежде чем добавлять новые задачи."
+              "text": "**The council needs to decide whether the old library should be preserved before it approves the redevelopment plan.**",
+              "translation_ru": "Совету нужно решить, следует ли сохранить старую библиотеку, прежде чем утверждать план реконструкции."
             },
             {
-              "text": "**We need to decide whether the pilot may continue next month before we add new tasks.**",
-              "translation_ru": "Нам нужно решить, пилотный проект может продолжиться в следующем месяце, прежде чем добавлять новые задачи."
+              "text": "**You need to decide whether you want visitors before you give everyone your new address.**",
+              "translation_ru": "Тебе нужно решить, хочешь ли ты принимать гостей, прежде чем сообщать всем новый адрес."
             },
             {
-              "text": "**We need to decide whether the data need another check before we add new tasks.**",
-              "translation_ru": "Нам нужно решить, данные нужно проверить ещё раз, прежде чем добавлять новые задачи."
+              "text": "**They needed to decide whether to postpone the concert before they printed the tickets.**",
+              "translation_ru": "Им нужно было решить, переносить ли концерт, прежде чем печатать билеты."
             },
             {
-              "text": "**We need to decide whether the meeting was moved before we add new tasks.**",
-              "translation_ru": "Нам нужно решить, встречу перенесли, прежде чем добавлять новые задачи."
+              "text": "**We need to decide whether the survey should be anonymous before we invite residents to take part.**",
+              "translation_ru": "Нам нужно решить, должен ли опрос быть анонимным, прежде чем приглашать жителей к участию."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wir müssen entscheiden, ob [das Team einen weiteren Tag für die Entscheidung braucht], bevor wir neue Aufgaben hinzufügen.",
-          "example": "Wir müssen entscheiden, ob das Team einen weiteren Tag für die Entscheidung braucht, bevor wir neue Aufgaben hinzufügen.",
-          "translation": "Нам нужно решить, команде нужен ещё день для решения, прежде чем добавлять новые задачи.",
+          "formula": "[Subjekt] [muss/müssen entscheiden], ob [Entscheidung], bevor [nächster Schritt].",
+          "example": "Wir müssen entscheiden, ob wir den Mietvertrag verlängern, bevor wir neue Möbel anschaffen.",
+          "translation": "Нам нужно решить, продлевать ли договор аренды, прежде чем покупать новую мебель.",
           "examples": [
             {
-              "text": "**Wir müssen entscheiden, ob das Team einen weiteren Tag für die Entscheidung braucht, bevor wir neue Aufgaben hinzufügen.**",
-              "translation_ru": "Нам нужно решить, команде нужен ещё день для решения, прежде чем добавлять новые задачи."
+              "text": "**Wir müssen entscheiden, ob wir den Mietvertrag verlängern, bevor wir neue Möbel anschaffen.**",
+              "translation_ru": "Нам нужно решить, продлевать ли договор аренды, прежде чем покупать новую мебель."
             },
             {
-              "text": "**Wir müssen entscheiden, ob der überarbeitete Plan noch nicht geteilt wurde, bevor wir neue Aufgaben hinzufügen.**",
-              "translation_ru": "Нам нужно решить, обновлённым планом ещё не поделились, прежде чем добавлять новые задачи."
+              "text": "**Du musst entscheiden, ob du die Einladung annehmen willst, bevor du deine Schicht tauschst.**",
+              "translation_ru": "Тебе нужно решить, хочешь ли ты принять приглашение, прежде чем меняться сменами."
             },
             {
-              "text": "**Wir müssen entscheiden, ob wir die beiden Optionen vergleichen sollten, bevor wir neue Aufgaben hinzufügen.**",
-              "translation_ru": "Нам нужно решить, нам следует сравнить два варианта, прежде чем добавлять новые задачи."
+              "text": "**Die Redaktion muss entscheiden, ob sie den Namen der Zeugin nennt, bevor sie den Artikel freigibt.**",
+              "translation_ru": "Редакции нужно решить, называть ли имя свидетельницы, прежде чем разрешать публикацию статьи."
             },
             {
-              "text": "**Wir müssen entscheiden, ob der Kunde um mehr Details gebeten hat, bevor wir neue Aufgaben hinzufügen.**",
-              "translation_ru": "Нам нужно решить, клиент попросил больше деталей, прежде чем добавлять новые задачи."
+              "text": "**Ich muss entscheiden, ob ich das Fahrrad selbst repariere, bevor ich einen Werkstatttermin vereinbare.**",
+              "translation_ru": "Мне нужно решить, буду ли я чинить велосипед самостоятельно, прежде чем записываться в мастерскую."
             },
             {
-              "text": "**Wir müssen entscheiden, ob das Pilotprojekt im nächsten Monat weiterlaufen kann, bevor wir neue Aufgaben hinzufügen.**",
-              "translation_ru": "Нам нужно решить, пилотный проект может продолжиться в следующем месяце, прежде чем добавлять новые задачи."
+              "text": "**Die Eltern mussten entscheiden, ob ihr Sohn mit auf Klassenfahrt darf, bevor sie die Einverständniserklärung unterschrieben.**",
+              "translation_ru": "Родителям нужно было решить, может ли их сын поехать с классом, прежде чем подписывать согласие."
             },
             {
-              "text": "**Wir müssen entscheiden, ob die Daten noch einmal geprüft werden müssen, bevor wir neue Aufgaben hinzufügen.**",
-              "translation_ru": "Нам нужно решить, данные нужно проверить ещё раз, прежде чем добавлять новые задачи."
+              "text": "**Der Verein muss entscheiden, ob er auch Nichtmitglieder zulässt, bevor er die Anmeldung öffnet.**",
+              "translation_ru": "Объединению нужно решить, допускать ли людей, не состоящих в нём, прежде чем открывать регистрацию."
             },
             {
-              "text": "**Wir müssen entscheiden, ob die Sitzung verschoben wurde, bevor wir neue Aufgaben hinzufügen.**",
-              "translation_ru": "Нам нужно решить, встречу перенесли, прежде чем добавлять новые задачи."
+              "text": "**Wir müssen entscheiden, ob wir die Daten verschlüsseln, bevor wir sie an die Partnerorganisation übermitteln.**",
+              "translation_ru": "Нам нужно решить, шифровать ли данные, прежде чем передавать их организации-партнёру."
             }
           ]
         }
       ],
       "formulas": [
-        "We need to decide whether [the team needs another day to decide] before we add new tasks.",
-        "Wir müssen entscheiden, ob [das Team einen weiteren Tag für die Entscheidung braucht], bevor wir neue Aufgaben hinzufügen."
+        "[Subject] [need(s) to decide] whether [clause / to + verb] before [next step].",
+        "[Subjekt] [muss/müssen entscheiden], ob [Entscheidung], bevor [nächster Schritt]."
       ],
       "gen": {
         "status": "curated",
@@ -196,85 +196,85 @@
       "id": "FUNPRI021",
       "group_id": "PRI",
       "set_id": "PRI",
-      "title_ru": "Самый срочный вопрос — команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «приоритеты и компромиссы» в живом контексте.",
+      "title_ru": "Выделить самый срочный вопрос",
+      "metaphor_ru": "The most urgent question is whether / Die dringendste Frage ist, ob обозначает вопрос, который необходимо прояснить первым. Whether и ob вводят косвенный вопрос без прямого вопросительного порядка слов.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The most urgent question is whether [the team needs another day to decide].",
-          "example": "The most urgent question is whether the team needs another day to decide.",
-          "translation": "Самый срочный вопрос — команде нужен ещё день для решения.",
+          "formula": "The most urgent question is whether [clause].",
+          "example": "The most urgent question is whether the tap water is safe to drink.",
+          "translation": "Самый срочный вопрос — безопасно ли пить воду из-под крана.",
           "examples": [
             {
-              "text": "**The most urgent question is whether the team needs another day to decide.**",
-              "translation_ru": "Самый срочный вопрос — команде нужен ещё день для решения."
+              "text": "**The most urgent question is whether the tap water is safe to drink.**",
+              "translation_ru": "Самый срочный вопрос — безопасно ли пить воду из-под крана."
             },
             {
-              "text": "**The most urgent question is whether the revised plan has not been shared yet.**",
-              "translation_ru": "Самый срочный вопрос — обновлённым планом ещё не поделились."
+              "text": "**The most urgent question is whether anyone has a spare key to the flat.**",
+              "translation_ru": "Сейчас важнее всего выяснить, есть ли у кого-нибудь запасной ключ от квартиры."
             },
             {
-              "text": "**The most urgent question is whether we should compare the two options.**",
-              "translation_ru": "Самый срочный вопрос — нам следует сравнить два варианта."
+              "text": "**The most urgent question is whether the school can provide support during the exam.**",
+              "translation_ru": "Самый срочный вопрос — может ли школа обеспечить поддержку во время экзамена."
             },
             {
-              "text": "**The most urgent question is whether the client asked for more detail.**",
-              "translation_ru": "Самый срочный вопрос — клиент попросил больше деталей."
+              "text": "**The most urgent question is whether the leaked documents contain personal details.**",
+              "translation_ru": "Сейчас важнее всего выяснить, содержат ли попавшие в открытый доступ документы персональные данные."
             },
             {
-              "text": "**The most urgent question is whether the pilot may continue next month.**",
-              "translation_ru": "Самый срочный вопрос — пилотный проект может продолжиться в следующем месяце."
+              "text": "**The most urgent question is whether the shelter has room for another dog.**",
+              "translation_ru": "Самый срочный вопрос — есть ли в приюте место ещё для одной собаки."
             },
             {
-              "text": "**The most urgent question is whether the data need another check.**",
-              "translation_ru": "Самый срочный вопрос — данные нужно проверить ещё раз."
+              "text": "**The most urgent question is whether the bridge will reopen before the morning commute.**",
+              "translation_ru": "Сейчас важнее всего выяснить, откроют ли мост до утреннего часа пик."
             },
             {
-              "text": "**The most urgent question is whether the meeting was moved.**",
-              "translation_ru": "Самый срочный вопрос — встречу перенесли."
+              "text": "**The most urgent question is whether we can keep the rehearsal on Friday without disturbing the neighbours.**",
+              "translation_ru": "Самый срочный вопрос — можем ли мы оставить репетицию на пятницу, не мешая соседям."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Die dringendste Frage ist, ob [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Die dringendste Frage ist, ob das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Самый срочный вопрос — команде нужен ещё день для решения.",
+          "formula": "Die dringendste Frage ist, ob [Nebensatz].",
+          "example": "Die dringendste Frage ist, ob das Leitungswasser noch trinkbar ist.",
+          "translation": "Самый срочный вопрос — пригодна ли ещё водопроводная вода для питья.",
           "examples": [
             {
-              "text": "**Die dringendste Frage ist, ob das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Самый срочный вопрос — команде нужен ещё день для решения."
+              "text": "**Die dringendste Frage ist, ob das Leitungswasser noch trinkbar ist.**",
+              "translation_ru": "Самый срочный вопрос — пригодна ли ещё водопроводная вода для питья."
             },
             {
-              "text": "**Die dringendste Frage ist, ob der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Самый срочный вопрос — обновлённым планом ещё не поделились."
+              "text": "**Die dringendste Frage ist, ob der Hausmeister einen Ersatzschlüssel hat.**",
+              "translation_ru": "Сейчас важнее всего выяснить, есть ли у управляющего домом запасной ключ."
             },
             {
-              "text": "**Die dringendste Frage ist, ob wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Самый срочный вопрос — нам следует сравнить два варианта."
+              "text": "**Die dringendste Frage ist, ob die Betreuung in den Ferien gesichert ist.**",
+              "translation_ru": "Самый срочный вопрос — организован ли присмотр за детьми на каникулах."
             },
             {
-              "text": "**Die dringendste Frage ist, ob der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Самый срочный вопрос — клиент попросил больше деталей."
+              "text": "**Die dringendste Frage ist, ob sich die gelöschten Aufnahmen wiederherstellen lassen.**",
+              "translation_ru": "Сейчас важнее всего выяснить, можно ли восстановить удалённые записи."
             },
             {
-              "text": "**Die dringendste Frage ist, ob das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Самый срочный вопрос — пилотный проект может продолжиться в следующем месяце."
+              "text": "**Die dringendste Frage ist, ob die Turnhalle den Brandschutzauflagen entspricht.**",
+              "translation_ru": "Самый срочный вопрос — соответствует ли спортивный зал требованиям пожарной безопасности."
             },
             {
-              "text": "**Die dringendste Frage ist, ob die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Самый срочный вопрос — данные нужно проверить ещё раз."
+              "text": "**Die dringendste Frage ist, ob die Fähre trotz des starken Windes fährt.**",
+              "translation_ru": "Сейчас важнее всего выяснить, ходит ли паром, несмотря на сильный ветер."
             },
             {
-              "text": "**Die dringendste Frage ist, ob die Sitzung verschoben wurde.**",
-              "translation_ru": "Самый срочный вопрос — встречу перенесли."
+              "text": "**Die dringendste Frage ist, ob alle Betroffenen rechtzeitig über die Sperrung informiert wurden.**",
+              "translation_ru": "Самый срочный вопрос — своевременно ли сообщили о закрытии всем, кого оно касается."
             }
           ]
         }
       ],
       "formulas": [
-        "The most urgent question is whether [the team needs another day to decide].",
-        "Die dringendste Frage ist, ob [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "The most urgent question is whether [clause].",
+        "Die dringendste Frage ist, ob [Nebensatz]."
       ],
       "gen": {
         "status": "curated",
@@ -291,85 +291,85 @@
       "id": "FUNPRI031",
       "group_id": "PRI",
       "set_id": "PRI",
-      "title_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «приоритеты и компромиссы» в живом контексте.",
+      "title_ru": "Отказаться от лишнего действия и сначала проверить условие",
+      "metaphor_ru": "Rather than с формой на -ing и statt с инфинитивом zu предлагают заменить действие более полезной проверкой. Проверяемое условие вводится whether или ob.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Rather than trying to do everything, we should check whether [the team needs another day to decide].",
-          "example": "Rather than trying to do everything, we should check whether the team needs another day to decide.",
-          "translation": "Вместо того чтобы пытаться сделать всё, нам следует проверить, команде нужен ещё день для решения.",
+          "formula": "Rather than [doing X], [subject] should check whether [clause].",
+          "example": "Rather than buying a stronger router, we should check whether the walls are blocking the signal.",
+          "translation": "Вместо покупки более мощного роутера стоит проверить, не препятствуют ли стены прохождению сигнала.",
           "examples": [
             {
-              "text": "**Rather than trying to do everything, we should check whether the team needs another day to decide.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, команде нужен ещё день для решения."
+              "text": "**Rather than buying a stronger router, we should check whether the walls are blocking the signal.**",
+              "translation_ru": "Вместо покупки более мощного роутера стоит проверить, не препятствуют ли стены прохождению сигнала."
             },
             {
-              "text": "**Rather than trying to do everything, we should check whether the revised plan has not been shared yet.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, обновлённым планом ещё не поделились."
+              "text": "**Rather than rewriting the whole essay, you should check whether your argument actually answers the question.**",
+              "translation_ru": "Вместо того чтобы переписывать всё эссе, стоит проверить, отвечает ли твоя аргументация на поставленный вопрос."
             },
             {
-              "text": "**Rather than trying to do everything, we should check whether we should compare the two options.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, нам следует сравнить два варианта."
+              "text": "**Rather than blaming the driver, they should check whether the road signs were visible.**",
+              "translation_ru": "Вместо того чтобы винить водителя, им стоит проверить, были ли видны дорожные знаки."
             },
             {
-              "text": "**Rather than trying to do everything, we should check whether the client asked for more detail.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, клиент попросил больше деталей."
+              "text": "**Rather than booking a hotel, I should check whether the campsite has reopened.**",
+              "translation_ru": "Вместо бронирования отеля мне стоит проверить, открылся ли снова кемпинг."
             },
             {
-              "text": "**Rather than trying to do everything, we should check whether the pilot may continue next month.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, пилотный проект может продолжиться в следующем месяце."
+              "text": "**Rather than watering the plant again, we should check whether the soil is still damp.**",
+              "translation_ru": "Вместо очередного полива стоит проверить, не осталась ли почва влажной."
             },
             {
-              "text": "**Rather than trying to do everything, we should check whether the data need another check.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, данные нужно проверить ещё раз."
+              "text": "**Rather than scheduling another meeting, she should check whether the dispute can be resolved in writing.**",
+              "translation_ru": "Вместо назначения ещё одной встречи ей стоит проверить, можно ли урегулировать спор письменно."
             },
             {
-              "text": "**Rather than trying to do everything, we should check whether the meeting was moved.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, встречу перенесли."
+              "text": "**Rather than copying the entire archive, he should check whether the missing files are in the backup.**",
+              "translation_ru": "Вместо копирования всего архива ему стоит проверить, есть ли недостающие файлы в резервной копии."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Statt alles zu versuchen, sollten wir prüfen, ob [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Statt alles zu versuchen, sollten wir prüfen, ob das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Вместо того чтобы пытаться сделать всё, нам следует проверить, команде нужен ещё день для решения.",
+          "formula": "Statt [X zu tun], sollte(n) [Subjekt] prüfen, ob [Nebensatz].",
+          "example": "Statt einen neuen Router zu kaufen, sollten wir prüfen, ob die Wände das Signal abschwächen.",
+          "translation": "Вместо покупки нового роутера стоит проверить, не ослабляют ли стены сигнал.",
           "examples": [
             {
-              "text": "**Statt alles zu versuchen, sollten wir prüfen, ob das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, команде нужен ещё день для решения."
+              "text": "**Statt einen neuen Router zu kaufen, sollten wir prüfen, ob die Wände das Signal abschwächen.**",
+              "translation_ru": "Вместо покупки нового роутера стоит проверить, не ослабляют ли стены сигнал."
             },
             {
-              "text": "**Statt alles zu versuchen, sollten wir prüfen, ob der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, обновлённым планом ещё не поделились."
+              "text": "**Statt den Aufsatz komplett umzuschreiben, solltest du prüfen, ob deine Schlussfolgerung nachvollziehbar ist.**",
+              "translation_ru": "Вместо того чтобы полностью переписывать эссе, стоит проверить, понятна ли логика твоего вывода."
             },
             {
-              "text": "**Statt alles zu versuchen, sollten wir prüfen, ob wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, нам следует сравнить два варианта."
+              "text": "**Statt den Nachbarn zu beschuldigen, sollten sie prüfen, ob der Lärm aus dem Treppenhaus kommt.**",
+              "translation_ru": "Вместо обвинений в адрес соседа им стоит проверить, не доносится ли шум с лестничной клетки."
             },
             {
-              "text": "**Statt alles zu versuchen, sollten wir prüfen, ob der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, клиент попросил больше деталей."
+              "text": "**Statt ein Taxi zu bestellen, sollte ich prüfen, ob die Straßenbahn wieder fährt.**",
+              "translation_ru": "Вместо заказа такси мне стоит проверить, возобновилось ли движение трамваев."
             },
             {
-              "text": "**Statt alles zu versuchen, sollten wir prüfen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, пилотный проект может продолжиться в следующем месяце."
+              "text": "**Statt die Heizung höher zu drehen, sollten wir prüfen, ob die Fenster richtig schließen.**",
+              "translation_ru": "Вместо того чтобы прибавлять отопление, стоит проверить, плотно ли закрываются окна."
             },
             {
-              "text": "**Statt alles zu versuchen, sollten wir prüfen, ob die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, данные нужно проверить ещё раз."
+              "text": "**Statt weitere Termine anzubieten, sollte sie prüfen, ob sich die Beratung telefonisch durchführen lässt.**",
+              "translation_ru": "Вместо того чтобы предлагать дополнительные даты, ей стоит проверить, можно ли провести консультацию по телефону."
             },
             {
-              "text": "**Statt alles zu versuchen, sollten wir prüfen, ob die Sitzung verschoben wurde.**",
-              "translation_ru": "Вместо того чтобы пытаться сделать всё, нам следует проверить, встречу перенесли."
+              "text": "**Statt alle Geräte auszutauschen, sollte er prüfen, ob ein Software-Update das Problem behebt.**",
+              "translation_ru": "Вместо замены всех устройств ему стоит проверить, решает ли проблему обновление программы."
             }
           ]
         }
       ],
       "formulas": [
-        "Rather than trying to do everything, we should check whether [the team needs another day to decide].",
-        "Statt alles zu versuchen, sollten wir prüfen, ob [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "Rather than [doing X], [subject] should check whether [clause].",
+        "Statt [X zu tun], sollte(n) [Subjekt] prüfen, ob [Nebensatz]."
       ],
       "gen": {
         "status": "curated",
