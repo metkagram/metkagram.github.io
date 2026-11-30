@@ -101,85 +101,85 @@
       "id": "FUNPRM011",
       "group_id": "PRM",
       "set_id": "PRM",
-      "title_ru": "Мы не уполномочены продолжать, если не команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «разрешение и границы» в живом контексте.",
+      "title_ru": "Обозначить предел полномочий и необходимое разрешение",
+      "metaphor_ru": "Конструкция not authorised to … unless … обозначает отсутствие полномочий без выполнения необходимого условия. В немецком nicht befugt, …, es sei denn, … исключение выражено отдельным предложением с обычным порядком слов. Это формальный способ обозначить границы ответственности.",
       "langs": [
         {
           "lang": "en",
-          "formula": "We are not authorised to continue unless [the team needs another day to decide].",
-          "example": "We are not authorised to continue unless the team needs another day to decide.",
-          "translation": "Мы не уполномочены продолжать, если не команде нужен ещё день для решения.",
+          "formula": "[Person] [is/are] not authorised to [action] unless [condition].",
+          "example": "We are not authorised to release the footage unless the participants give written consent.",
+          "translation": "Мы не уполномочены публиковать запись без письменного согласия участников.",
           "examples": [
             {
-              "text": "**We are not authorised to continue unless the team needs another day to decide.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не команде нужен ещё день для решения."
+              "text": "**We are not authorised to release the footage unless the participants give written consent.**",
+              "translation_ru": "Мы не уполномочены публиковать запись без письменного согласия участников."
             },
             {
-              "text": "**We are not authorised to continue unless the revised plan has not been shared yet.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не обновлённым планом ещё не поделились."
+              "text": "**The caretaker is not authorised to enter a flat unless there is an emergency.**",
+              "translation_ru": "Смотритель дома не вправе входить в квартиру, если нет чрезвычайной ситуации."
             },
             {
-              "text": "**We are not authorised to continue unless we should compare the two options.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не нам следует сравнить два варианта."
+              "text": "**I am not authorised to sign the lease unless the owner grants me power of attorney.**",
+              "translation_ru": "Я не уполномочен подписывать договор аренды, пока собственник не выдаст мне доверенность."
             },
             {
-              "text": "**We are not authorised to continue unless the client asked for more detail.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не клиент попросил больше деталей."
+              "text": "**Staff are not authorised to disclose medical records unless the patient gives permission.**",
+              "translation_ru": "Сотрудники не вправе раскрывать медицинские данные без разрешения пациента."
             },
             {
-              "text": "**We are not authorised to continue unless the pilot may continue next month.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не пилотный проект может продолжиться в следующем месяце."
+              "text": "**The technician is not authorised to modify the wiring unless the building manager approves the work.**",
+              "translation_ru": "Техник не уполномочен менять проводку без согласования работ с управляющим зданием."
             },
             {
-              "text": "**We are not authorised to continue unless the data need another check.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не данные нужно проверить ещё раз."
+              "text": "**We are not authorised to refund the fee unless the cancellation meets the stated conditions.**",
+              "translation_ru": "Мы не вправе возвращать плату, если отмена не соответствует указанным условиям."
             },
             {
-              "text": "**We are not authorised to continue unless the meeting was moved.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не встречу перенесли."
+              "text": "**Volunteers are not authorised to collect personal details unless the coordinator has approved the procedure.**",
+              "translation_ru": "Волонтёры не вправе собирать личные данные, пока координатор не утвердит порядок сбора."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wir sind nicht befugt fortzufahren, sofern nicht [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Wir sind nicht befugt fortzufahren, sofern nicht das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Мы не уполномочены продолжать, если не команде нужен ещё день для решения.",
+          "formula": "[Person] [ist/sind] nicht befugt, [Handlung] zu [tun], es sei denn, [Bedingung].",
+          "example": "Wir sind nicht befugt, Fotos zu veröffentlichen, es sei denn, die Abgebildeten stimmen zu.",
+          "translation": "Мы не уполномочены публиковать фотографии без согласия изображённых на них людей.",
           "examples": [
             {
-              "text": "**Wir sind nicht befugt fortzufahren, sofern nicht das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не команде нужен ещё день для решения."
+              "text": "**Wir sind nicht befugt, Fotos zu veröffentlichen, es sei denn, die Abgebildeten stimmen zu.**",
+              "translation_ru": "Мы не уполномочены публиковать фотографии без согласия изображённых на них людей."
             },
             {
-              "text": "**Wir sind nicht befugt fortzufahren, sofern nicht der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не обновлённым планом ещё не поделились."
+              "text": "**Der Hausmeister ist nicht befugt, eine Wohnung zu betreten, es sei denn, es liegt ein Notfall vor.**",
+              "translation_ru": "Смотритель дома не вправе входить в квартиру, кроме экстренных случаев."
             },
             {
-              "text": "**Wir sind nicht befugt fortzufahren, sofern nicht wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не нам следует сравнить два варианта."
+              "text": "**Ich bin nicht befugt, den Vertrag zu unterschreiben, es sei denn, mir liegt eine Vollmacht vor.**",
+              "translation_ru": "Я не уполномочен подписывать договор без доверенности."
             },
             {
-              "text": "**Wir sind nicht befugt fortzufahren, sofern nicht der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не клиент попросил больше деталей."
+              "text": "**Die Mitarbeiter sind nicht befugt, Auskünfte über Patienten zu erteilen, es sei denn, die Betroffenen willigen ein.**",
+              "translation_ru": "Сотрудники не вправе предоставлять сведения о пациентах без их согласия."
             },
             {
-              "text": "**Wir sind nicht befugt fortzufahren, sofern nicht das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не пилотный проект может продолжиться в следующем месяце."
+              "text": "**Die Firma ist nicht befugt, den Baum zu fällen, es sei denn, die Stadt erteilt eine Genehmigung.**",
+              "translation_ru": "Фирма не вправе срубить дерево без разрешения города."
             },
             {
-              "text": "**Wir sind nicht befugt fortzufahren, sofern nicht die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не данные нужно проверить ещё раз."
+              "text": "**Wir sind nicht befugt, den Zugang freizuschalten, es sei denn, die Identität wurde überprüft.**",
+              "translation_ru": "Мы не уполномочены открывать доступ, пока личность не проверена."
             },
             {
-              "text": "**Wir sind nicht befugt fortzufahren, sofern nicht die Sitzung verschoben wurde.**",
-              "translation_ru": "Мы не уполномочены продолжать, если не встречу перенесли."
+              "text": "**Die Aushilfen sind nicht befugt, Schlüssel auszuhändigen, es sei denn, die Empfangsleitung hat dies ausdrücklich erlaubt.**",
+              "translation_ru": "Временные сотрудники не вправе выдавать ключи без прямого разрешения руководителя службы приёма."
             }
           ]
         }
       ],
       "formulas": [
-        "We are not authorised to continue unless [the team needs another day to decide].",
-        "Wir sind nicht befugt fortzufahren, sofern nicht [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "[Person] [is/are] not authorised to [action] unless [condition].",
+        "[Person] [ist/sind] nicht befugt, [Handlung] zu [tun], es sei denn, [Bedingung]."
       ],
       "gen": {
         "status": "curated",

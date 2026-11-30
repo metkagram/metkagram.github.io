@@ -291,85 +291,85 @@
       "id": "FUNORG031",
       "group_id": "ORG",
       "set_id": "ORG",
-      "title_ru": "Следующий пункт — решить, команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «организация разговора» в живом контексте.",
+      "title_ru": "Обозначить следующий вопрос для решения",
+      "metaphor_ru": "Конструкция the next item is to decide whether … вводит следующий пункт повестки, требующий выбора между да и нет или альтернативами. В немецком als Nächstes müssen wir entscheiden, ob … звучит естественно при ведении обсуждения; глагол придаточного стоит в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The next item is to decide whether [the team needs another day to decide].",
-          "example": "The next item is to decide whether the team needs another day to decide.",
-          "translation": "Следующий пункт — решить, команде нужен ещё день для решения.",
+          "formula": "The next item is to decide whether [subject + verb].",
+          "example": "The next item is to decide whether we should extend the library's opening hours.",
+          "translation": "Следующий пункт — решить, стоит ли продлить часы работы библиотеки.",
           "examples": [
             {
-              "text": "**The next item is to decide whether the team needs another day to decide.**",
-              "translation_ru": "Следующий пункт — решить, команде нужен ещё день для решения."
+              "text": "**The next item is to decide whether we should extend the library's opening hours.**",
+              "translation_ru": "Следующий пункт — решить, стоит ли продлить часы работы библиотеки."
             },
             {
-              "text": "**The next item is to decide whether the revised plan has not been shared yet.**",
-              "translation_ru": "Следующий пункт — решить, обновлённым планом ещё не поделились."
+              "text": "**The next item is to decide whether the trip should go ahead despite the weather warning.**",
+              "translation_ru": "Следующий вопрос — состоится ли поездка, несмотря на предупреждение о непогоде."
             },
             {
-              "text": "**The next item is to decide whether we should compare the two options.**",
-              "translation_ru": "Следующий пункт — решить, нам следует сравнить два варианта."
+              "text": "**The next item is to decide whether to repair the old boiler or replace it altogether.**",
+              "translation_ru": "Далее нужно решить, ремонтировать старый котёл или полностью его заменить."
             },
             {
-              "text": "**The next item is to decide whether the client asked for more detail.**",
-              "translation_ru": "Следующий пункт — решить, клиент попросил больше деталей."
+              "text": "**The next item is to decide whether parents will be invited to the rehearsal.**",
+              "translation_ru": "Следующий пункт — решить, пригласят ли родителей на репетицию."
             },
             {
-              "text": "**The next item is to decide whether the pilot may continue next month.**",
-              "translation_ru": "Следующий пункт — решить, пилотный проект может продолжиться в следующем месяце."
+              "text": "**The next item is to decide whether the archive needs a separate backup.**",
+              "translation_ru": "Далее нужно решить, нужна ли архиву отдельная резервная копия."
             },
             {
-              "text": "**The next item is to decide whether the data need another check.**",
-              "translation_ru": "Следующий пункт — решить, данные нужно проверить ещё раз."
+              "text": "**The next item is to decide whether to accept applications after the deadline.**",
+              "translation_ru": "Следующий вопрос — принимать ли заявки после установленного срока."
             },
             {
-              "text": "**The next item is to decide whether the meeting was moved.**",
-              "translation_ru": "Следующий пункт — решить, встречу перенесли."
+              "text": "**The next item is to decide whether the courtyard should remain open to visitors.**",
+              "translation_ru": "Далее нужно решить, оставить ли двор открытым для посетителей."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Der nächste Punkt ist zu entscheiden, ob [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Der nächste Punkt ist zu entscheiden, ob das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Следующий пункт — решить, команде нужен ещё день для решения.",
+          "formula": "Als Nächstes müssen wir entscheiden, ob [Subjekt ... Verb].",
+          "example": "Als Nächstes müssen wir entscheiden, ob die Bibliothek samstags länger geöffnet bleiben soll.",
+          "translation": "Далее нужно решить, стоит ли библиотеке работать дольше по субботам.",
           "examples": [
             {
-              "text": "**Der nächste Punkt ist zu entscheiden, ob das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Следующий пункт — решить, команде нужен ещё день для решения."
+              "text": "**Als Nächstes müssen wir entscheiden, ob die Bibliothek samstags länger geöffnet bleiben soll.**",
+              "translation_ru": "Далее нужно решить, стоит ли библиотеке работать дольше по субботам."
             },
             {
-              "text": "**Der nächste Punkt ist zu entscheiden, ob der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Следующий пункт — решить, обновлённым планом ещё не поделились."
+              "text": "**Als Nächstes müssen wir entscheiden, ob wir den Ausflug wegen der Unwetterwarnung absagen.**",
+              "translation_ru": "Далее нам нужно решить, отменять ли экскурсию из-за предупреждения о непогоде."
             },
             {
-              "text": "**Der nächste Punkt ist zu entscheiden, ob wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Следующий пункт — решить, нам следует сравнить два варианта."
+              "text": "**Als Nächstes müssen wir entscheiden, ob sich eine Reparatur der Waschmaschine noch lohnt.**",
+              "translation_ru": "Теперь нужно решить, имеет ли ещё смысл ремонтировать стиральную машину."
             },
             {
-              "text": "**Der nächste Punkt ist zu entscheiden, ob der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Следующий пункт — решить, клиент попросил больше деталей."
+              "text": "**Als Nächstes müssen wir entscheiden, ob auch Angehörige an der Feier teilnehmen dürfen.**",
+              "translation_ru": "Следующий вопрос — могут ли родственники тоже присутствовать на празднике."
             },
             {
-              "text": "**Der nächste Punkt ist zu entscheiden, ob das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Следующий пункт — решить, пилотный проект может продолжиться в следующем месяце."
+              "text": "**Als Nächstes müssen wir entscheiden, ob wir die Dateien zusätzlich verschlüsseln.**",
+              "translation_ru": "Далее нужно решить, будем ли мы дополнительно шифровать файлы."
             },
             {
-              "text": "**Der nächste Punkt ist zu entscheiden, ob die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Следующий пункт — решить, данные нужно проверить ещё раз."
+              "text": "**Als Nächstes müssen wir entscheiden, ob verspätete Anmeldungen noch berücksichtigt werden.**",
+              "translation_ru": "Теперь нужно решить, будут ли учитываться регистрации, поданные с опозданием."
             },
             {
-              "text": "**Der nächste Punkt ist zu entscheiden, ob die Sitzung verschoben wurde.**",
-              "translation_ru": "Следующий пункт — решить, встречу перенесли."
+              "text": "**Als Nächstes müssen wir entscheiden, ob die Einfahrt für Lieferfahrzeuge gesperrt werden soll.**",
+              "translation_ru": "Далее нужно решить, следует ли закрыть въезд для машин доставки."
             }
           ]
         }
       ],
       "formulas": [
-        "The next item is to decide whether [the team needs another day to decide].",
-        "Der nächste Punkt ist zu entscheiden, ob [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "The next item is to decide whether [subject + verb].",
+        "Als Nächstes müssen wir entscheiden, ob [Subjekt ... Verb]."
       ],
       "gen": {
         "status": "curated",

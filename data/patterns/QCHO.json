@@ -291,85 +291,85 @@
       "id": "QSTQCHO031",
       "group_id": "QCHO",
       "set_id": "QCHO",
-      "title_ru": "Нам нужно больше данных или достаточно того, что команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Нам нужно больше данных или достаточно того, что команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Проверить, достаточно ли имеющегося основания",
+      "metaphor_ru": "Альтернативный вопрос противопоставляет необходимость дополнительной проверки уже имеющемуся факту. После is it enough that и reicht es, dass следует придаточное; в немецком глагол стоит в конце. Конструкция проверяет достаточность основания, а не просто предпочтение.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Do we need more evidence, or is it enough that [the team needs another day to decide]?",
-          "example": "Do we need more evidence, or is it enough that the team needs another day to decide?",
-          "translation": "Нам нужно больше данных или достаточно того, что команде нужен ещё день для решения?",
+          "formula": "Do [we/you] need [additional evidence/action], or is it enough that [fact]?",
+          "example": "Do we need a doctor's note, or is it enough that the parent has reported the absence?",
+          "translation": "Нужна ли нам справка от врача или достаточно того, что родитель сообщил об отсутствии ребёнка?",
           "examples": [
             {
-              "text": "**Do we need more evidence, or is it enough that the team needs another day to decide?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что команде нужен ещё день для решения?"
+              "text": "**Do we need a doctor's note, or is it enough that the parent has reported the absence?**",
+              "translation_ru": "Нужна ли нам справка от врача или достаточно того, что родитель сообщил об отсутствии ребёнка?"
             },
             {
-              "text": "**Do we need more evidence, or is it enough that the revised plan has not been shared yet?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что обновлённым планом ещё не поделились?"
+              "text": "**Do you need a printed receipt, or is it enough that the purchase appears in the app?**",
+              "translation_ru": "Вам нужен бумажный чек или достаточно того, что покупка отображается в приложении?"
             },
             {
-              "text": "**Do we need more evidence, or is it enough that we should compare the two options?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что нам следует сравнить два варианта?"
+              "text": "**Do we need more witnesses, or is it enough that the incident was recorded on camera?**",
+              "translation_ru": "Нам нужны дополнительные свидетели или достаточно того, что происшествие записано на камеру?"
             },
             {
-              "text": "**Do we need more evidence, or is it enough that the client asked for more detail?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что клиент попросил больше деталей?"
+              "text": "**Do we need a second inspection, or is it enough that the electrician has tested every socket?**",
+              "translation_ru": "Нужен ли повторный осмотр или достаточно того, что электрик проверил каждую розетку?"
             },
             {
-              "text": "**Do we need more evidence, or is it enough that the pilot may continue next month?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Do you need formal approval, or is it enough that your supervisor agreed by email?**",
+              "translation_ru": "Тебе нужно официальное разрешение или достаточно того, что руководитель согласился по электронной почте?"
             },
             {
-              "text": "**Do we need more evidence, or is it enough that the data need another check?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что данные нужно проверить ещё раз?"
+              "text": "**Do we need another trial run, or is it enough that the device worked under full load?**",
+              "translation_ru": "Нужен ли ещё один пробный запуск или достаточно того, что устройство работало при полной нагрузке?"
             },
             {
-              "text": "**Do we need more evidence, or is it enough that the meeting was moved?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что встречу перенесли?"
+              "text": "**Do we need written references, or is it enough that the applicant can demonstrate the required skills?**",
+              "translation_ru": "Нужны ли письменные рекомендации или достаточно того, что кандидат может продемонстрировать требуемые навыки?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Brauchen wir mehr Belege, oder reicht es, dass [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Brauchen wir mehr Belege, oder reicht es, dass das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Нам нужно больше данных или достаточно того, что команде нужен ещё день для решения?",
+          "formula": "Brauchen [wir/Sie] [zusätzlichen Nachweis], oder reicht es, dass [Subjekt ... Verb]?",
+          "example": "Brauchen wir ein ärztliches Attest, oder reicht es, dass das Kind krankgemeldet wurde?",
+          "translation": "Нужна ли нам справка от врача или достаточно того, что о болезни ребёнка сообщили?",
           "examples": [
             {
-              "text": "**Brauchen wir mehr Belege, oder reicht es, dass das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что команде нужен ещё день для решения?"
+              "text": "**Brauchen wir ein ärztliches Attest, oder reicht es, dass das Kind krankgemeldet wurde?**",
+              "translation_ru": "Нужна ли нам справка от врача или достаточно того, что о болезни ребёнка сообщили?"
             },
             {
-              "text": "**Brauchen wir mehr Belege, oder reicht es, dass der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что обновлённым планом ещё не поделились?"
+              "text": "**Brauchen Sie einen Papierbeleg, oder reicht es, dass die Zahlung im Kundenkonto angezeigt wird?**",
+              "translation_ru": "Вам нужна бумажная квитанция или достаточно того, что платёж отображается в личном кабинете?"
             },
             {
-              "text": "**Brauchen wir mehr Belege, oder reicht es, dass wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что нам следует сравнить два варианта?"
+              "text": "**Brauchen wir weitere Messwerte, oder reicht es, dass der Grenzwert mehrfach überschritten wurde?**",
+              "translation_ru": "Нужны ли нам дополнительные результаты измерений или достаточно того, что предельное значение неоднократно превышалось?"
             },
             {
-              "text": "**Brauchen wir mehr Belege, oder reicht es, dass der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что клиент попросил больше деталей?"
+              "text": "**Brauchen wir ein Gutachten, oder reicht es, dass die Werkstatt den Schaden dokumentiert hat?**",
+              "translation_ru": "Нужно ли заключение эксперта или достаточно того, что мастерская задокументировала повреждение?"
             },
             {
-              "text": "**Brauchen wir mehr Belege, oder reicht es, dass das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Brauchen wir eine Unterschrift, oder reicht es, dass die Eigentümerin per E-Mail zugestimmt hat?**",
+              "translation_ru": "Нужна ли подпись или достаточно согласия собственницы по электронной почте?"
             },
             {
-              "text": "**Brauchen wir mehr Belege, oder reicht es, dass die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что данные нужно проверить ещё раз?"
+              "text": "**Brauchen wir einen weiteren Testlauf, oder reicht es, dass der Akku unter Belastung acht Stunden gehalten hat?**",
+              "translation_ru": "Нужен ли ещё один тестовый запуск или достаточно того, что аккумулятор выдержал восемь часов под нагрузкой?"
             },
             {
-              "text": "**Brauchen wir mehr Belege, oder reicht es, dass die Sitzung verschoben wurde?**",
-              "translation_ru": "Нам нужно больше данных или достаточно того, что встречу перенесли?"
+              "text": "**Brauchen wir ein Sprachzertifikat, oder reicht es, dass der Bewerber das Gespräch auf Deutsch führen kann?**",
+              "translation_ru": "Нужен ли языковой сертификат или достаточно того, что кандидат может вести беседу на немецком?"
             }
           ]
         }
       ],
       "formulas": [
-        "Do we need more evidence, or is it enough that [the team needs another day to decide]?",
-        "Brauchen wir mehr Belege, oder reicht es, dass [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Do [we/you] need [additional evidence/action], or is it enough that [fact]?",
+        "Brauchen [wir/Sie] [zusätzlichen Nachweis], oder reicht es, dass [Subjekt ... Verb]?"
       ],
       "gen": {
         "status": "curated",
