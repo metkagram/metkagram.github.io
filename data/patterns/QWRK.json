@@ -101,85 +101,85 @@
       "id": "QSTQWRK011",
       "group_id": "QWRK",
       "set_id": "QWRK",
-      "title_ru": "С кем нам связаться, если команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «С кем нам связаться, если команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Поиск ответственного при возникновении проблемы",
+      "metaphor_ru": "Вопрос с who здесь относится к дополнению, поэтому в английском модальный глагол предшествует подлежащему. В немецком kontaktieren требует Akkusativ (wen); при sich an jemanden wenden используйте an wen. Условие с if/wenn задаёт конкретную ситуацию.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Who should we contact if [the team needs another day to decide]?",
-          "example": "Who should we contact if the team needs another day to decide?",
-          "translation": "С кем нам связаться, если команде нужен ещё день для решения?",
+          "formula": "Who should [subject] contact if [subject + verb ...]?",
+          "example": "Who should I contact if my access card stops working outside office hours?",
+          "translation": "К кому мне обратиться, если пропуск перестанет работать вне рабочего времени?",
           "examples": [
             {
-              "text": "**Who should we contact if the team needs another day to decide?**",
-              "translation_ru": "С кем нам связаться, если команде нужен ещё день для решения?"
+              "text": "**Who should I contact if my access card stops working outside office hours?**",
+              "translation_ru": "К кому мне обратиться, если пропуск перестанет работать вне рабочего времени?"
             },
             {
-              "text": "**Who should we contact if the revised plan has not been shared yet?**",
-              "translation_ru": "С кем нам связаться, если обновлённым планом ещё не поделились?"
+              "text": "**Who should the volunteers contact if the storage room is already locked?**",
+              "translation_ru": "К кому волонтёрам обратиться, если складское помещение уже заперто?"
             },
             {
-              "text": "**Who should we contact if we should compare the two options?**",
-              "translation_ru": "С кем нам связаться, если нам следует сравнить два варианта?"
+              "text": "**Who should we contact if a supplier sends the wrong replacement parts?**",
+              "translation_ru": "С кем нам связаться, если поставщик пришлёт не те запчасти?"
             },
             {
-              "text": "**Who should we contact if the client asked for more detail?**",
-              "translation_ru": "С кем нам связаться, если клиент попросил больше деталей?"
+              "text": "**Who should a new employee contact if the payslip contains an error?**",
+              "translation_ru": "К кому новому сотруднику обратиться, если в расчётном листке обнаружится ошибка?"
             },
             {
-              "text": "**Who should we contact if the pilot may continue next month?**",
-              "translation_ru": "С кем нам связаться, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Who should you contact if the landlord ignores a report of a water leak?**",
+              "translation_ru": "К кому тебе обратиться, если арендодатель проигнорирует сообщение о протечке?"
             },
             {
-              "text": "**Who should we contact if the data need another check?**",
-              "translation_ru": "С кем нам связаться, если данные нужно проверить ещё раз?"
+              "text": "**Who should the organisers contact if a participant needs an interpreter at short notice?**",
+              "translation_ru": "К кому организаторам обратиться, если участнику срочно понадобится переводчик?"
             },
             {
-              "text": "**Who should we contact if the meeting was moved?**",
-              "translation_ru": "С кем нам связаться, если встречу перенесли?"
+              "text": "**Who should she contact if the archive cannot locate her original application?**",
+              "translation_ru": "К кому ей обратиться, если архив не сможет найти оригинал её заявления?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wen sollten wir kontaktieren, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Wen sollten wir kontaktieren, wenn das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "С кем нам связаться, если команде нужен ещё день для решения?",
+          "formula": "An wen sollte(n) sich [Subjekt] wenden, wenn [Subjekt ... Verb]?",
+          "example": "An wen sollte ich mich wenden, wenn mein Dienstausweis verloren geht?",
+          "translation": "К кому мне обратиться, если я потеряю служебное удостоверение?",
           "examples": [
             {
-              "text": "**Wen sollten wir kontaktieren, wenn das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "С кем нам связаться, если команде нужен ещё день для решения?"
+              "text": "**An wen sollte ich mich wenden, wenn mein Dienstausweis verloren geht?**",
+              "translation_ru": "К кому мне обратиться, если я потеряю служебное удостоверение?"
             },
             {
-              "text": "**Wen sollten wir kontaktieren, wenn der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "С кем нам связаться, если обновлённым планом ещё не поделились?"
+              "text": "**An wen sollten sich die Eltern wenden, wenn der Schulweg wegen einer Baustelle gesperrt ist?**",
+              "translation_ru": "К кому родителям обратиться, если дорога в школу перекрыта из-за стройки?"
             },
             {
-              "text": "**Wen sollten wir kontaktieren, wenn wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "С кем нам связаться, если нам следует сравнить два варианта?"
+              "text": "**An wen sollten wir uns wenden, wenn vertrauliche Unterlagen versehentlich öffentlich zugänglich sind?**",
+              "translation_ru": "К кому нам обратиться, если конфиденциальные документы по ошибке окажутся в открытом доступе?"
             },
             {
-              "text": "**Wen sollten wir kontaktieren, wenn der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "С кем нам связаться, если клиент попросил больше деталей?"
+              "text": "**An wen sollte sich der Hausmeister wenden, wenn die Ersatzteile nicht rechtzeitig eintreffen?**",
+              "translation_ru": "К кому завхозу обратиться, если запчасти не прибудут вовремя?"
             },
             {
-              "text": "**Wen sollten wir kontaktieren, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "С кем нам связаться, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**An wen solltest du dich wenden, wenn dein Antrag ohne Begründung abgelehnt wird?**",
+              "translation_ru": "К кому тебе обратиться, если твоё заявление отклонят без объяснения причин?"
             },
             {
-              "text": "**Wen sollten wir kontaktieren, wenn die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "С кем нам связаться, если данные нужно проверить ещё раз?"
+              "text": "**An wen sollten sich die Teilnehmer wenden, wenn sie eine barrierefreie Unterkunft benötigen?**",
+              "translation_ru": "К кому участникам обратиться, если им потребуется жильё без архитектурных барьеров?"
             },
             {
-              "text": "**Wen sollten wir kontaktieren, wenn die Sitzung verschoben wurde?**",
-              "translation_ru": "С кем нам связаться, если встречу перенесли?"
+              "text": "**An wen sollte sie sich wenden, wenn ihr Arbeitszeugnis falsche Angaben enthält?**",
+              "translation_ru": "К кому ей обратиться, если в характеристике с места работы указаны неверные сведения?"
             }
           ]
         }
       ],
       "formulas": [
-        "Who should we contact if [the team needs another day to decide]?",
-        "Wen sollten wir kontaktieren, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Who should [subject] contact if [subject + verb ...]?",
+        "An wen sollte(n) sich [Subjekt] wenden, wenn [Subjekt ... Verb]?"
       ],
       "gen": {
         "status": "curated",

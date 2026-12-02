@@ -196,85 +196,85 @@
       "id": "QSTQHYP021",
       "group_id": "QHYP",
       "set_id": "QHYP",
-      "title_ru": "Какое предположение перестало бы работать, если команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Какое предположение перестало бы работать, если команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Проверка предположений в гипотетической ситуации",
+      "metaphor_ru": "Вопрос выявляет допущение, которое пришлось бы пересмотреть. В английском используйте would + инфинитив и past simple в условной части; в немецком — Konjunktiv II, в придаточном с wenn глагол стоит в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Which assumption would fail if [the team needs another day to decide]?",
-          "example": "Which assumption would fail if the team needs another day to decide?",
-          "translation": "Какое предположение перестало бы работать, если команде нужен ещё день для решения?",
+          "formula": "Which assumption would [verb phrase] if [subject + past simple]?",
+          "example": "Which assumption would no longer hold if the last bus left before the concert ended?",
+          "translation": "Какое предположение перестало бы быть верным, если бы последний автобус уходил до окончания концерта?",
           "examples": [
             {
-              "text": "**Which assumption would fail if the team needs another day to decide?**",
-              "translation_ru": "Какое предположение перестало бы работать, если команде нужен ещё день для решения?"
+              "text": "**Which assumption would no longer hold if the last bus left before the concert ended?**",
+              "translation_ru": "Какое предположение перестало бы быть верным, если бы последний автобус уходил до окончания концерта?"
             },
             {
-              "text": "**Which assumption would fail if the revised plan has not been shared yet?**",
-              "translation_ru": "Какое предположение перестало бы работать, если обновлённым планом ещё не поделились?"
+              "text": "**Which assumption would you have to revise if half the survey respondents were students?**",
+              "translation_ru": "Какое предположение тебе пришлось бы пересмотреть, если бы половина участников опроса оказались студентами?"
             },
             {
-              "text": "**Which assumption would fail if we should compare the two options?**",
-              "translation_ru": "Какое предположение перестало бы работать, если нам следует сравнить два варианта?"
+              "text": "**Which assumption would become questionable if the battery lasted only three hours in cold weather?**",
+              "translation_ru": "Какое предположение оказалось бы под сомнением, если бы на холоде заряда батареи хватало всего на три часа?"
             },
             {
-              "text": "**Which assumption would fail if the client asked for more detail?**",
-              "translation_ru": "Какое предположение перестало бы работать, если клиент попросил больше деталей?"
+              "text": "**Which assumption would remain valid if the landlord refused to renew the lease?**",
+              "translation_ru": "Какое предположение осталось бы верным, если бы арендодатель отказался продлевать договор?"
             },
             {
-              "text": "**Which assumption would fail if the pilot may continue next month?**",
-              "translation_ru": "Какое предположение перестало бы работать, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Which assumption would the researchers need to reconsider if the control group improved as well?**",
+              "translation_ru": "Какое предположение исследователям пришлось бы пересмотреть, если бы результаты контрольной группы тоже улучшились?"
             },
             {
-              "text": "**Which assumption would fail if the data need another check?**",
-              "translation_ru": "Какое предположение перестало бы работать, если данные нужно проверить ещё раз?"
+              "text": "**Which assumption would prove misleading if a quiet child actually understood the lesson perfectly?**",
+              "translation_ru": "Какое предположение оказалось бы ошибочным, если бы молчаливый ребёнок на самом деле прекрасно понимал урок?"
             },
             {
-              "text": "**Which assumption would fail if the meeting was moved?**",
-              "translation_ru": "Какое предположение перестало бы работать, если встречу перенесли?"
+              "text": "**Which assumption would break down if the app lost its internet connection halfway through the upload?**",
+              "translation_ru": "Какое предположение перестало бы работать, если бы приложение потеряло связь с интернетом в середине загрузки?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Welche Annahme würde nicht mehr gelten, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Welche Annahme würde nicht mehr gelten, wenn das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Какое предположение перестало бы работать, если команде нужен ещё день для решения?",
+          "formula": "Welche Annahme [würde + Infinitiv / Konjunktiv II], wenn [Subjekt + Konjunktiv II ...]?",
+          "example": "Welche Annahme müssten wir revidieren, wenn die Miete im nächsten Jahr deutlich stiege?",
+          "translation": "Какое предположение нам пришлось бы пересмотреть, если бы арендная плата в следующем году заметно выросла?",
           "examples": [
             {
-              "text": "**Welche Annahme würde nicht mehr gelten, wenn das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Какое предположение перестало бы работать, если команде нужен ещё день для решения?"
+              "text": "**Welche Annahme müssten wir revidieren, wenn die Miete im nächsten Jahr deutlich stiege?**",
+              "translation_ru": "Какое предположение нам пришлось бы пересмотреть, если бы арендная плата в следующем году заметно выросла?"
             },
             {
-              "text": "**Welche Annahme würde nicht mehr gelten, wenn der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Какое предположение перестало бы работать, если обновлённым планом ещё не поделились?"
+              "text": "**Welche Annahme wäre hinfällig, wenn die Brücke auch für Fußgänger gesperrt würde?**",
+              "translation_ru": "Какое предположение потеряло бы силу, если бы мост закрыли и для пешеходов?"
             },
             {
-              "text": "**Welche Annahme würde nicht mehr gelten, wenn wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Какое предположение перестало бы работать, если нам следует сравнить два варианта?"
+              "text": "**Welche Annahme würde sich als falsch erweisen, wenn die Kinder den Text ohne Wörterbuch verstünden?**",
+              "translation_ru": "Какое предположение оказалось бы неверным, если бы дети понимали текст без словаря?"
             },
             {
-              "text": "**Welche Annahme würde nicht mehr gelten, wenn der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Какое предположение перестало бы работать, если клиент попросил больше деталей?"
+              "text": "**Welche Annahme bliebe gültig, wenn die Nachfrage im Sommer einbräche?**",
+              "translation_ru": "Какое предположение осталось бы верным, если бы летом спрос резко упал?"
             },
             {
-              "text": "**Welche Annahme würde nicht mehr gelten, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Какое предположение перестало бы работать, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Welche Annahme geriete ins Wanken, wenn die Messgeräte bei hoher Luftfeuchtigkeit ungenau wären?**",
+              "translation_ru": "Какое предположение оказалось бы под сомнением, если бы измерительные приборы давали неточные показания при высокой влажности?"
             },
             {
-              "text": "**Welche Annahme würde nicht mehr gelten, wenn die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Какое предположение перестало бы работать, если данные нужно проверить ещё раз?"
+              "text": "**Welche Annahme müsste die Redaktion überprüfen, wenn die Quelle ihre Aussage zurückzöge?**",
+              "translation_ru": "Какое предположение редакции пришлось бы проверить, если бы источник отказался от своего заявления?"
             },
             {
-              "text": "**Welche Annahme würde nicht mehr gelten, wenn die Sitzung verschoben wurde?**",
-              "translation_ru": "Какое предположение перестало бы работать, если встречу перенесли?"
+              "text": "**Welche Annahme würde nicht mehr zutreffen, wenn sich die Datei auch ohne Administratorrechte öffnen ließe?**",
+              "translation_ru": "Какое предположение перестало бы быть верным, если бы файл можно было открыть и без прав администратора?"
             }
           ]
         }
       ],
       "formulas": [
-        "Which assumption would fail if [the team needs another day to decide]?",
-        "Welche Annahme würde nicht mehr gelten, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Which assumption would [verb phrase] if [subject + past simple]?",
+        "Welche Annahme [würde + Infinitiv / Konjunktiv II], wenn [Subjekt + Konjunktiv II ...]?"
       ],
       "gen": {
         "status": "curated",

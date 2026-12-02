@@ -291,85 +291,85 @@
       "id": "GRMADJ016",
       "group_id": "ADJ",
       "set_id": "ADJ",
-      "title_ru": "Причастие как определение перед существительным",
-      "metaphor_ru": "Используйте причастия как компактные определения: они описывают состояние или результат действия прямо перед существительным.",
+      "title_ru": "Причастие прошедшего времени как определение",
+      "metaphor_ru": "Причастие перед существительным компактно указывает на результат действия или состояние предмета. В английском past participle не склоняется; немецкое Partizip II в роли определения получает окончание прилагательного в зависимости от рода, числа, падежа и артикля.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The [past participle used as adjective] [noun] [finite verb] [complement].",
-          "example": "The revised plan contains several important changes.",
-          "translation": "Обновлённый план содержит несколько важных изменений.",
+          "formula": "[Determiner] + [past participle used attributively] + [noun] + [verb phrase].",
+          "example": "A cracked screen can make even a perfectly functional phone difficult to use.",
+          "translation": "Треснувший экран может затруднить использование даже полностью исправного телефона.",
           "examples": [
             {
-              "text": "**The damaged package showed two deep scratches.**",
-              "translation_ru": "На повреждённой посылке было две глубокие царапины."
+              "text": "**A cracked screen can make even a perfectly functional phone difficult to use.**",
+              "translation_ru": "Треснувший экран может затруднить использование даже полностью исправного телефона."
             },
             {
-              "text": "**An updated dashboard highlights three critical metrics.**",
-              "translation_ru": "Обновлённая панель выделяет три критически важные метрики."
+              "text": "**The revised timetable includes a direct connection to the airport.**",
+              "translation_ru": "Обновлённое расписание предусматривает прямое сообщение с аэропортом."
             },
             {
-              "text": "**The signed contract includes a revised payment schedule.**",
-              "translation_ru": "Подписанный договор содержит пересмотренный график платежей."
+              "text": "**Several abandoned buildings have been converted into affordable housing.**",
+              "translation_ru": "Несколько заброшенных зданий переоборудовали в доступное жильё."
             },
             {
-              "text": "**A frozen pipe caused extensive water damage overnight.**",
-              "translation_ru": "Замёрзшая труба за ночь привела к серьёзному ущербу от воды."
+              "text": "**An encrypted backup protects sensitive documents if the laptop is stolen.**",
+              "translation_ru": "Зашифрованная резервная копия защищает конфиденциальные документы в случае кражи ноутбука."
             },
             {
-              "text": "**The proposed route avoids two congested intersections.**",
-              "translation_ru": "Предложенный маршрут обходит два перегруженных перекрёстка."
+              "text": "**The borrowed books must be returned before the end of term.**",
+              "translation_ru": "Взятые в библиотеке книги нужно вернуть до конца семестра."
             },
             {
-              "text": "**The recorded interview contains a few unclear passages.**",
-              "translation_ru": "В записанном интервью есть несколько неясных фрагментов."
+              "text": "**Those handwritten notes helped me reconstruct the argument.**",
+              "translation_ru": "Те рукописные заметки помогли мне восстановить ход рассуждений."
             },
             {
-              "text": "**A misplaced label sent the parcel to the wrong depot.**",
-              "translation_ru": "Неправильно размещённая этикетка отправила посылку не в то отделение."
+              "text": "**A misplaced decimal point can completely distort a measurement.**",
+              "translation_ru": "Десятичная точка, поставленная не на своём месте, может полностью исказить результат измерения."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Der [Partizip als flektiertes Adjektiv] [Nomen] [finites Verb] [Ergänzung].",
-          "example": "Der überarbeitete Plan enthält mehrere wichtige Änderungen.",
-          "translation": "Обновлённый план содержит несколько важных изменений.",
+          "formula": "[Artikel/Determiner] + [flektiertes Partizip II] + [Nomen] + [Prädikat/Ergänzung].",
+          "example": "Ein beschädigtes Ladekabel sollte ausgetauscht werden.",
+          "translation": "Повреждённый зарядный кабель следует заменить.",
           "examples": [
             {
-              "text": "**Das beschädigte Paket wies zwei tiefe Kratzer auf.**",
-              "translation_ru": "На повреждённой посылке было две глубокие царапины."
+              "text": "**Ein beschädigtes Ladekabel sollte ausgetauscht werden.**",
+              "translation_ru": "Повреждённый зарядный кабель следует заменить."
             },
             {
-              "text": "**Ein aktualisiertes Dashboard hebt drei kritische Kennzahlen hervor.**",
-              "translation_ru": "Обновлённая панель выделяет три критически важные метрики."
+              "text": "**Die verschlossenen Schränke enthalten vertrauliche Patientenakten.**",
+              "translation_ru": "В запертых шкафах хранятся конфиденциальные медицинские карты."
             },
             {
-              "text": "**Der unterschriebene Vertrag enthält einen überarbeiteten Zahlungsplan.**",
-              "translation_ru": "Подписанный договор содержит пересмотренный график платежей."
+              "text": "**Eine überarbeitete Fassung des Artikels erscheint nächste Woche.**",
+              "translation_ru": "Переработанная версия статьи выйдет на следующей неделе."
             },
             {
-              "text": "**Ein eingefrorenes Rohr verursachte über Nacht erhebliche Wasserschäden.**",
-              "translation_ru": "Замёрзшая труба за ночь привела к серьёзному ущербу от воды."
+              "text": "**Die verblassten Fotos erinnerten ihn an seine Kindheit.**",
+              "translation_ru": "Выцветшие фотографии напомнили ему о детстве."
             },
             {
-              "text": "**Die vorgeschlagene Route umgeht zwei überlastete Kreuzungen.**",
-              "translation_ru": "Предложенный маршрут обходит два перегруженных перекрёстка."
+              "text": "**Ein falsch verstandener Hinweis führte zu einem unnötigen Umweg.**",
+              "translation_ru": "Неверно понятая подсказка привела к ненужному крюку."
             },
             {
-              "text": "**Das aufgezeichnete Interview enthält einige unklare Passagen.**",
-              "translation_ru": "В записанном интервью есть несколько неясных фрагментов."
+              "text": "**Die ausgefüllten Anträge liegen zur Abholung bereit.**",
+              "translation_ru": "Заполненные заявления готовы к выдаче."
             },
             {
-              "text": "**Ein falsch angebrachtes Etikett schickte das Paket zum falschen Depot.**",
-              "translation_ru": "Неправильно размещённая этикетка отправила посылку не в то отделение."
+              "text": "**Das eingefrorene Gemüse eignet sich gut für eine schnelle Suppe.**",
+              "translation_ru": "Замороженные овощи хорошо подходят для супа на скорую руку."
             }
           ]
         }
       ],
       "formulas": [
-        "The [past participle used as adjective] [noun] [finite verb] [complement].",
-        "Der [Partizip als flektiertes Adjektiv] [Nomen] [finites Verb] [Ergänzung]."
+        "[Determiner] + [past participle used attributively] + [noun] + [verb phrase].",
+        "[Artikel/Determiner] + [flektiertes Partizip II] + [Nomen] + [Prädikat/Ergänzung]."
       ],
       "gen": {
         "status": "curated",

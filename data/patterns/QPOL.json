@@ -196,85 +196,85 @@
       "id": "QSTQPOL021",
       "group_id": "QPOL",
       "set_id": "QPOL",
-      "title_ru": "Не могли бы вы сказать нам, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Не могли бы вы сказать нам, команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Вежливая просьба сообщить, верно ли предположение",
+      "metaphor_ru": "В английском после mind употребляется форма на -ing, а после whether в косвенном вопросе — прямой порядок слов. В немецком вежливая просьба с Würden Sie и придаточным ob требует конечной позиции спрягаемого глагола.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Would you mind telling us whether [the team needs another day to decide]?",
-          "example": "Would you mind telling us whether the team needs another day to decide?",
-          "translation": "Не могли бы вы сказать нам, команде нужен ещё день для решения?",
+          "formula": "Would you mind telling [recipient] whether [subject + verb ...]?",
+          "example": "Would you mind telling me whether the library accepts donations of used textbooks?",
+          "translation": "Не могли бы вы сказать, принимает ли библиотека подержанные учебники в дар?",
           "examples": [
             {
-              "text": "**Would you mind telling us whether the team needs another day to decide?**",
-              "translation_ru": "Не могли бы вы сказать нам, команде нужен ещё день для решения?"
+              "text": "**Would you mind telling me whether the library accepts donations of used textbooks?**",
+              "translation_ru": "Не могли бы вы сказать, принимает ли библиотека подержанные учебники в дар?"
             },
             {
-              "text": "**Would you mind telling us whether the revised plan has not been shared yet?**",
-              "translation_ru": "Не могли бы вы сказать нам, обновлённым планом ещё не поделились?"
+              "text": "**Would you mind telling us whether the neighbours have agreed to share the cost of the fence?**",
+              "translation_ru": "Не могли бы вы сообщить нам, согласились ли соседи разделить расходы на забор?"
             },
             {
-              "text": "**Would you mind telling us whether we should compare the two options?**",
-              "translation_ru": "Не могли бы вы сказать нам, нам следует сравнить два варианта?"
+              "text": "**Would you mind telling me whether this ticket covers the ferry as well?**",
+              "translation_ru": "Не могли бы вы сказать, действует ли этот билет также на пароме?"
             },
             {
-              "text": "**Would you mind telling us whether the client asked for more detail?**",
-              "translation_ru": "Не могли бы вы сказать нам, клиент попросил больше деталей?"
+              "text": "**Would you mind telling her whether the appointment can be moved to the afternoon?**",
+              "translation_ru": "Не могли бы вы сообщить ей, можно ли перенести приём на вторую половину дня?"
             },
             {
-              "text": "**Would you mind telling us whether the pilot may continue next month?**",
-              "translation_ru": "Не могли бы вы сказать нам, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Would you mind telling me whether your password manager works offline?**",
+              "translation_ru": "Не могли бы вы сказать, работает ли ваш менеджер паролей без интернета?"
             },
             {
-              "text": "**Would you mind telling us whether the data need another check?**",
-              "translation_ru": "Не могли бы вы сказать нам, данные нужно проверить ещё раз?"
+              "text": "**Would you mind telling us whether anyone raised objections at the previous meeting?**",
+              "translation_ru": "Не могли бы вы сообщить нам, высказывал ли кто-нибудь возражения на прошлой встрече?"
             },
             {
-              "text": "**Would you mind telling us whether the meeting was moved?**",
-              "translation_ru": "Не могли бы вы сказать нам, встречу перенесли?"
+              "text": "**Would you mind telling him whether he needs to bring a printed copy of the certificate?**",
+              "translation_ru": "Не могли бы вы сказать ему, нужно ли приносить распечатанный экземпляр справки?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Würden Sie uns bitte sagen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Würden Sie uns bitte sagen, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Не могли бы вы сказать нам, команде нужен ещё день для решения?",
+          "formula": "Würden Sie [Empfänger] bitte sagen, ob [Subjekt ... Verb]?",
+          "example": "Würden Sie mir bitte sagen, ob der Aufzug zurzeit außer Betrieb ist?",
+          "translation": "Не могли бы вы сказать, не отключён ли сейчас лифт?",
           "examples": [
             {
-              "text": "**Würden Sie uns bitte sagen, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Не могли бы вы сказать нам, команде нужен ещё день для решения?"
+              "text": "**Würden Sie mir bitte sagen, ob der Aufzug zurzeit außer Betrieb ist?**",
+              "translation_ru": "Не могли бы вы сказать, не отключён ли сейчас лифт?"
             },
             {
-              "text": "**Würden Sie uns bitte sagen, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Не могли бы вы сказать нам, обновлённым планом ещё не поделились?"
+              "text": "**Würden Sie uns bitte sagen, ob die Teilnahme am Sprachkurs verpflichtend ist?**",
+              "translation_ru": "Не могли бы вы сообщить нам, обязательно ли посещать языковой курс?"
             },
             {
-              "text": "**Würden Sie uns bitte sagen, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Не могли бы вы сказать нам, нам следует сравнить два варианта?"
+              "text": "**Würden Sie meiner Kollegin bitte sagen, ob der Ersatzschlüssel bereits abgeholt wurde?**",
+              "translation_ru": "Не могли бы вы сообщить моей коллеге, забрали ли уже запасной ключ?"
             },
             {
-              "text": "**Würden Sie uns bitte sagen, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Не могли бы вы сказать нам, клиент попросил больше деталей?"
+              "text": "**Würden Sie mir bitte sagen, ob sich die Gebühr bei einer Stornierung erstatten lässt?**",
+              "translation_ru": "Не могли бы вы сказать, можно ли вернуть уплаченный сбор при отмене?"
             },
             {
-              "text": "**Würden Sie uns bitte sagen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Не могли бы вы сказать нам, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Würden Sie den Eltern bitte sagen, ob der Ausflug auch bei Regen stattfindet?**",
+              "translation_ru": "Не могли бы вы сообщить родителям, состоится ли экскурсия и в дождь?"
             },
             {
-              "text": "**Würden Sie uns bitte sagen, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Не могли бы вы сказать нам, данные нужно проверить ещё раз?"
+              "text": "**Würden Sie mir bitte sagen, ob das Gerät mit wiederaufladbaren Batterien funktioniert?**",
+              "translation_ru": "Не могли бы вы сказать, работает ли устройство на аккумуляторных батарейках?"
             },
             {
-              "text": "**Würden Sie uns bitte sagen, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "Не могли бы вы сказать нам, встречу перенесли?"
+              "text": "**Würden Sie uns bitte sagen, ob sich jemand gegen den Vorschlag ausgesprochen hat?**",
+              "translation_ru": "Не могли бы вы сообщить нам, выступил ли кто-нибудь против предложения?"
             }
           ]
         }
       ],
       "formulas": [
-        "Would you mind telling us whether [the team needs another day to decide]?",
-        "Würden Sie uns bitte sagen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Would you mind telling [recipient] whether [subject + verb ...]?",
+        "Würden Sie [Empfänger] bitte sagen, ob [Subjekt ... Verb]?"
       ],
       "gen": {
         "status": "curated",
