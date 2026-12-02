@@ -201,7 +201,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Which assumption would [verb phrase] if [subject + past simple]?",
+          "formula": "Which assumption would [verb phrase / subject + verb phrase] if [subject + past simple]?",
           "example": "Which assumption would no longer hold if the last bus left before the concert ended?",
           "translation": "Какое предположение перестало бы быть верным, если бы последний автобус уходил до окончания концерта?",
           "examples": [
@@ -237,7 +237,7 @@
         },
         {
           "lang": "de",
-          "formula": "Welche Annahme [würde + Infinitiv / Konjunktiv II], wenn [Subjekt + Konjunktiv II ...]?",
+          "formula": "Welche Annahme [Konjunktiv II: Subjektfrage / Objektfrage], wenn [Subjekt ... Konjunktiv II]?",
           "example": "Welche Annahme müssten wir revidieren, wenn die Miete im nächsten Jahr deutlich stiege?",
           "translation": "Какое предположение нам пришлось бы пересмотреть, если бы арендная плата в следующем году заметно выросла?",
           "examples": [
@@ -273,8 +273,8 @@
         }
       ],
       "formulas": [
-        "Which assumption would [verb phrase] if [subject + past simple]?",
-        "Welche Annahme [würde + Infinitiv / Konjunktiv II], wenn [Subjekt + Konjunktiv II ...]?"
+        "Which assumption would [verb phrase / subject + verb phrase] if [subject + past simple]?",
+        "Welche Annahme [Konjunktiv II: Subjektfrage / Objektfrage], wenn [Subjekt ... Konjunktiv II]?"
       ],
       "gen": {
         "status": "curated",
