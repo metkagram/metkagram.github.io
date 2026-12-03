@@ -296,7 +296,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "[Determiner] + [past participle used attributively] + [noun] + [verb phrase].",
+          "formula": "[Determiner] + past participle (regular -ed / irregular V3) + [noun]",
           "example": "A cracked screen can make even a perfectly functional phone difficult to use.",
           "translation": "Треснувший экран может затруднить использование даже полностью исправного телефона.",
           "examples": [
@@ -332,7 +332,7 @@
         },
         {
           "lang": "de",
-          "formula": "[Artikel/Determiner] + [flektiertes Partizip II] + [Nomen] + [Prädikat/Ergänzung].",
+          "formula": "[Artikel/Determinierer] + Partizip II mit Adjektivendung + [Nomen]",
           "example": "Ein beschädigtes Ladekabel sollte ausgetauscht werden.",
           "translation": "Повреждённый зарядный кабель следует заменить.",
           "examples": [
@@ -368,8 +368,8 @@
         }
       ],
       "formulas": [
-        "[Determiner] + [past participle used attributively] + [noun] + [verb phrase].",
-        "[Artikel/Determiner] + [flektiertes Partizip II] + [Nomen] + [Prädikat/Ergänzung]."
+        "[Determiner] + past participle (regular -ed / irregular V3) + [noun]",
+        "[Artikel/Determinierer] + Partizip II mit Adjektivendung + [Nomen]"
       ],
       "gen": {
         "status": "curated",
