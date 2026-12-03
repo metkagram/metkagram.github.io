@@ -196,85 +196,85 @@
       "id": "QSTQDIS021",
       "group_id": "QDIS",
       "set_id": "QDIS",
-      "title_ru": "Какой вопрос нам задать следующим, если команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Какой вопрос нам задать следующим, если команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Выбор следующего вопроса в разговоре",
+      "metaphor_ru": "Когда обсуждение зашло в тупик или появилось новое обстоятельство, спросите, какой вопрос стоит задать дальше. В английском после вопросительного словосочетания следует модальный глагол и подлежащее; в немецком модальный глагол стоит на втором месте, а смысловой инфинитив завершает главную часть.",
       "langs": [
         {
           "lang": "en",
-          "formula": "What question should we ask next if [the team needs another day to decide]?",
-          "example": "What question should we ask next if the team needs another day to decide?",
-          "translation": "Какой вопрос нам задать следующим, если команде нужен ещё день для решения?",
+          "formula": "What/Which [question] should/could [person] ask next if/now that [circumstance]?",
+          "example": "What question should we ask next if the witness can't remember the sequence of events?",
+          "translation": "Какой вопрос нам задать следующим, если свидетель не помнит последовательность событий?",
           "examples": [
             {
-              "text": "**What question should we ask next if the team needs another day to decide?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если команде нужен ещё день для решения?"
+              "text": "**What question should we ask next if the witness can't remember the sequence of events?**",
+              "translation_ru": "Какой вопрос нам задать следующим, если свидетель не помнит последовательность событий?"
             },
             {
-              "text": "**What question should we ask next if the revised plan has not been shared yet?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если обновлённым планом ещё не поделились?"
+              "text": "**Which question could I ask next now that the landlord has ruled out replacing the windows?**",
+              "translation_ru": "Какой вопрос я могу задать дальше, раз арендодатель исключил замену окон?"
             },
             {
-              "text": "**What question should we ask next if we should compare the two options?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если нам следует сравнить два варианта?"
+              "text": "**What question should the moderator ask next if the debate becomes too personal?**",
+              "translation_ru": "Какой вопрос ведущему стоит задать дальше, если дискуссия переходит на личности?"
             },
             {
-              "text": "**What question should we ask next if the client asked for more detail?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если клиент попросил больше деталей?"
+              "text": "**Which question would you ask next if a child kept changing the subject?**",
+              "translation_ru": "Какой вопрос ты задал бы дальше, если бы ребёнок постоянно менял тему?"
             },
             {
-              "text": "**What question should we ask next if the pilot may continue next month?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**What question should I ask next now that the mechanic has found no visible leak?**",
+              "translation_ru": "Какой вопрос мне задать дальше, раз механик не обнаружил видимой утечки?"
             },
             {
-              "text": "**What question should we ask next if the data need another check?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если данные нужно проверить ещё раз?"
+              "text": "**Which question could they ask next if the survey results contradict their expectations?**",
+              "translation_ru": "Какой вопрос они могли бы задать дальше, если результаты опроса противоречат их ожиданиям?"
             },
             {
-              "text": "**What question should we ask next if the meeting was moved?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если встречу перенесли?"
+              "text": "**What question should the tutor ask next if the learner can repeat the rule but cannot apply it?**",
+              "translation_ru": "Какой вопрос преподавателю задать дальше, если ученик может повторить правило, но не умеет его применять?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Welche Frage sollten wir als Nächstes stellen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Welche Frage sollten wir als Nächstes stellen, wenn das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Какой вопрос нам задать следующим, если команде нужен ещё день для решения?",
+          "formula": "Welche Frage sollte/könnte [Person] als Nächstes stellen, wenn/jetzt wo [Nebensatz]?",
+          "example": "Welche Frage sollten wir als Nächstes stellen, wenn der Zeuge sich nicht an den Ablauf erinnert?",
+          "translation": "Какой вопрос нам стоит задать дальше, если свидетель не помнит ход событий?",
           "examples": [
             {
-              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если команде нужен ещё день для решения?"
+              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn der Zeuge sich nicht an den Ablauf erinnert?**",
+              "translation_ru": "Какой вопрос нам стоит задать дальше, если свидетель не помнит ход событий?"
             },
             {
-              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если обновлённым планом ещё не поделились?"
+              "text": "**Welche Frage könnte ich als Nächstes stellen, jetzt, wo der Vermieter einen Austausch der Fenster ausgeschlossen hat?**",
+              "translation_ru": "Какой вопрос я могу задать дальше, раз арендодатель исключил замену окон?"
             },
             {
-              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если нам следует сравнить два варианта?"
+              "text": "**Welche Frage sollte die Moderatorin als Nächstes stellen, wenn die Diskussion ins Persönliche abgleitet?**",
+              "translation_ru": "Какой вопрос ведущей стоит задать дальше, если дискуссия переходит на личности?"
             },
             {
-              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если клиент попросил больше деталей?"
+              "text": "**Welche Frage würdest du als Nächstes stellen, wenn ein Kind ständig das Thema wechseln würde?**",
+              "translation_ru": "Какой вопрос ты задал бы дальше, если бы ребёнок постоянно менял тему?"
             },
             {
-              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Welche Frage sollte ich als Nächstes stellen, jetzt, wo der Mechaniker kein sichtbares Leck gefunden hat?**",
+              "translation_ru": "Какой вопрос мне задать дальше, раз механик не обнаружил видимой утечки?"
             },
             {
-              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если данные нужно проверить ещё раз?"
+              "text": "**Welche Frage könnten sie als Nächstes stellen, wenn die Umfrage ihren Erwartungen widerspricht?**",
+              "translation_ru": "Какой вопрос они могли бы задать дальше, если опрос противоречит их ожиданиям?"
             },
             {
-              "text": "**Welche Frage sollten wir als Nächstes stellen, wenn die Sitzung verschoben wurde?**",
-              "translation_ru": "Какой вопрос нам задать следующим, если встречу перенесли?"
+              "text": "**Welche Frage sollte der Tutor als Nächstes stellen, wenn der Lernende die Regel zwar wiedergeben, aber nicht anwenden kann?**",
+              "translation_ru": "Какой вопрос преподавателю задать дальше, если ученик может повторить правило, но не умеет его применять?"
             }
           ]
         }
       ],
       "formulas": [
-        "What question should we ask next if [the team needs another day to decide]?",
-        "Welche Frage sollten wir als Nächstes stellen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "What/Which [question] should/could [person] ask next if/now that [circumstance]?",
+        "Welche Frage sollte/könnte [Person] als Nächstes stellen, wenn/jetzt wo [Nebensatz]?"
       ],
       "gen": {
         "status": "curated",

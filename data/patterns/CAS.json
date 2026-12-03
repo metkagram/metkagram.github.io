@@ -101,85 +101,85 @@
       "id": "GRMCAS006",
       "group_id": "CAS",
       "set_id": "CAS",
-      "title_ru": "Комитет внимательно рассмотрел предложение",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «комитет внимательно рассмотрел предложение» в живом контексте.",
+      "title_ru": "Прямое дополнение и винительный падеж",
+      "metaphor_ru": "После переходных глаголов вроде examine, consider, check и review английский ставит прямое дополнение без предлога. В немецком prüfen, untersuchen, berücksichtigen и lesen требуют винительного падежа; в мужском роде особенно заметны формы den/einen/diesen + прилагательное. Наречие описывает действие, а не предмет.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The committee considered the proposal carefully [the team was reviewing the new policy]",
-          "example": "The committee considered the proposal carefully in a situation where the team was reviewing the new policy.",
-          "translation": "Комитет внимательно рассмотрел предложение в ситуации, где команда проверяла новую политику.",
+          "formula": "[Subject] [examine/consider/check/review + tense] [direct object] [optional manner adverb].",
+          "example": "The electrician examined the damaged socket carefully before switching the power back on.",
+          "translation": "Электрик внимательно осмотрел повреждённую розетку, прежде чем снова включить электричество.",
           "examples": [
             {
-              "text": "**The committee considered the proposal carefully in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где команда проверяла новую политику."
+              "text": "**The electrician examined the damaged socket carefully before switching the power back on.**",
+              "translation_ru": "Электрик внимательно осмотрел повреждённую розетку, прежде чем снова включить электричество."
             },
             {
-              "text": "**The committee considered the proposal carefully in a situation where the partners needed a clear decision.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**Have you considered a cheaper alternative to replacing the entire heating system?**",
+              "translation_ru": "Ты рассматривал более дешёвую альтернативу замене всей системы отопления?"
             },
             {
-              "text": "**The committee considered the proposal carefully in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**We hadn't checked the latest timetable, so we missed the last ferry.**",
+              "translation_ru": "Мы не сверились с последним расписанием и поэтому опоздали на последний паром."
             },
             {
-              "text": "**The committee considered the proposal carefully in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**The librarian reviews each new application individually.**",
+              "translation_ru": "Библиотекарь рассматривает каждую новую заявку индивидуально."
             },
             {
-              "text": "**The committee considered the proposal carefully in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где расписание изменили в последний момент."
+              "text": "**Please read the small print before accepting the terms.**",
+              "translation_ru": "Пожалуйста, прочитай условия, напечатанные мелким шрифтом, прежде чем их принять."
             },
             {
-              "text": "**The committee considered the proposal carefully in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**The committee will examine the revised draft next week.**",
+              "translation_ru": "На следующей неделе комитет рассмотрит исправленный проект документа."
             },
             {
-              "text": "**The committee considered the proposal carefully in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где участники ждали объяснения."
+              "text": "**No one had taken the narrow entrance into account when ordering the furniture.**",
+              "translation_ru": "При заказе мебели никто не учёл узкий вход."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Der Ausschuss prüfte den Vorschlag sorgfältig [das Team die neue Regelung prüfte]",
-          "example": "Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "Комитет внимательно рассмотрел предложение в ситуации, где команда проверяла новую политику.",
+          "formula": "[Subjekt] [prüfen/untersuchen/berücksichtigen/lesen] [Akkusativobjekt] [weitere Angaben].",
+          "example": "Der Elektriker untersuchte den beschädigten Anschluss sorgfältig, bevor er den Strom wieder einschaltete.",
+          "translation": "Электрик внимательно осмотрел повреждённое подключение, прежде чем снова включить электричество.",
           "examples": [
             {
-              "text": "**Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где команда проверяла новую политику."
+              "text": "**Der Elektriker untersuchte den beschädigten Anschluss sorgfältig, bevor er den Strom wieder einschaltete.**",
+              "translation_ru": "Электрик внимательно осмотрел повреждённое подключение, прежде чем снова включить электричество."
             },
             {
-              "text": "**Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**Hast du einen günstigeren Ersatz für die alte Heizungsanlage in Betracht gezogen?**",
+              "translation_ru": "Ты рассматривал более дешёвую замену старой системы отопления?"
             },
             {
-              "text": "**Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**Wir hatten den aktuellen Fahrplan nicht geprüft und verpassten deshalb die letzte Fähre.**",
+              "translation_ru": "Мы не проверили актуальное расписание и поэтому опоздали на последний паром."
             },
             {
-              "text": "**Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**Die Bibliothekarin prüft jeden neuen Antrag einzeln.**",
+              "translation_ru": "Библиотекарь рассматривает каждую новую заявку индивидуально."
             },
             {
-              "text": "**Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где расписание изменили в последний момент."
+              "text": "**Lies bitte den vollständigen Vertrag, bevor du unterschreibst.**",
+              "translation_ru": "Пожалуйста, прочитай договор целиком, прежде чем подписывать."
             },
             {
-              "text": "**Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**Der Ausschuss wird den überarbeiteten Entwurf nächste Woche prüfen.**",
+              "translation_ru": "На следующей неделе комитет рассмотрит исправленный проект документа."
             },
             {
-              "text": "**Der Ausschuss prüfte den Vorschlag sorgfältig in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "Комитет внимательно рассмотрел предложение в ситуации, где участники ждали объяснения."
+              "text": "**Beim Möbelkauf hatte niemand den schmalen Eingang berücksichtigt.**",
+              "translation_ru": "При покупке мебели никто не учёл узкий вход."
             }
           ]
         }
       ],
       "formulas": [
-        "The committee considered the proposal carefully [the team was reviewing the new policy]",
-        "Der Ausschuss prüfte den Vorschlag sorgfältig [das Team die neue Regelung prüfte]"
+        "[Subject] [examine/consider/check/review + tense] [direct object] [optional manner adverb].",
+        "[Subjekt] [prüfen/untersuchen/berücksichtigen/lesen] [Akkusativobjekt] [weitere Angaben]."
       ],
       "gen": {
         "status": "curated",
@@ -671,85 +671,85 @@
       "id": "GRMCAS036",
       "group_id": "CAS",
       "set_id": "CAS",
-      "title_ru": "Предложение разработали при поддержке консультантов",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «предложение разработали при поддержке консультантов» в живом контексте.",
+      "title_ru": "Поддержка и средства действия",
+      "metaphor_ru": "Оборот со значением помощи или средства: в английском with + именная группа, в немецком mit + дательный падеж. В обороте mit Unterstützung также возможен родительный падеж для указания того, кто оказывает поддержку. Действие может быть как активным, так и пассивным.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The proposal was developed with the support of the advisers [the team was reviewing the new policy]",
-          "example": "The proposal was developed with the support of the advisers in a situation where the team was reviewing the new policy.",
-          "translation": "Предложение разработали при поддержке консультантов в ситуации, где команда проверяла новую политику.",
+          "formula": "[Action] with [the help/support of someone / an instrument or resource].",
+          "example": "With the help of a local volunteer, we found a temporary home for the injured cat.",
+          "translation": "С помощью местного волонтёра мы нашли временный дом для пострадавшей кошки.",
           "examples": [
             {
-              "text": "**The proposal was developed with the support of the advisers in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где команда проверяла новую политику."
+              "text": "**With the help of a local volunteer, we found a temporary home for the injured cat.**",
+              "translation_ru": "С помощью местного волонтёра мы нашли временный дом для пострадавшей кошки."
             },
             {
-              "text": "**The proposal was developed with the support of the advisers in a situation where the partners needed a clear decision.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**The exhibition was put together with the support of several independent artists.**",
+              "translation_ru": "Выставку организовали при поддержке нескольких независимых художников."
             },
             {
-              "text": "**The proposal was developed with the support of the advisers in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**Can you open the panel with a smaller screwdriver?**",
+              "translation_ru": "Можешь открыть панель отвёрткой поменьше?"
             },
             {
-              "text": "**The proposal was developed with the support of the advisers in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**She learned to pronounce unfamiliar sounds with the help of short audio recordings.**",
+              "translation_ru": "Она научилась произносить незнакомые звуки с помощью коротких аудиозаписей."
             },
             {
-              "text": "**The proposal was developed with the support of the advisers in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где расписание изменили в последний момент."
+              "text": "**The missing files were recovered with a backup utility.**",
+              "translation_ru": "Пропавшие файлы восстановили с помощью программы резервного копирования."
             },
             {
-              "text": "**The proposal was developed with the support of the advisers in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**With a detailed map, even inexperienced hikers can find their way back.**",
+              "translation_ru": "С подробной картой даже неопытные туристы смогут найти обратную дорогу."
             },
             {
-              "text": "**The proposal was developed with the support of the advisers in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где участники ждали объяснения."
+              "text": "**I couldn't remove the stain with ordinary soap.**",
+              "translation_ru": "Мне не удалось вывести пятно обычным мылом."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Der Vorschlag wurde mit Unterstützung der Berater entwickelt [das Team die neue Regelung prüfte]",
-          "example": "Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "Предложение разработали при поддержке консультантов в ситуации, где команда проверяла новую политику.",
+          "formula": "[Handlung] mit [Dativ: Personengruppe/Hilfsmittel] / mit Unterstützung [Genitiv].",
+          "example": "Mit Unterstützung eines ehrenamtlichen Helfers fanden wir einen Pflegeplatz für die verletzte Katze.",
+          "translation": "При поддержке волонтёра мы нашли временную передержку для пострадавшей кошки.",
           "examples": [
             {
-              "text": "**Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где команда проверяла новую политику."
+              "text": "**Mit Unterstützung eines ehrenamtlichen Helfers fanden wir einen Pflegeplatz für die verletzte Katze.**",
+              "translation_ru": "При поддержке волонтёра мы нашли временную передержку для пострадавшей кошки."
             },
             {
-              "text": "**Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**Die Ausstellung wurde mit Unterstützung mehrerer freischaffender Künstler organisiert.**",
+              "translation_ru": "Выставку организовали при поддержке нескольких независимых художников."
             },
             {
-              "text": "**Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**Kannst du die Abdeckung mit einem kleineren Schraubendreher öffnen?**",
+              "translation_ru": "Можешь открыть крышку отвёрткой поменьше?"
             },
             {
-              "text": "**Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**Mit kurzen Tonaufnahmen lernte sie, ungewohnte Laute auszusprechen.**",
+              "translation_ru": "С помощью коротких аудиозаписей она научилась произносить незнакомые звуки."
             },
             {
-              "text": "**Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где расписание изменили в последний момент."
+              "text": "**Die verlorenen Dateien wurden mit einem geeigneten Wiederherstellungsprogramm gerettet.**",
+              "translation_ru": "Пропавшие файлы удалось спасти с помощью подходящей программы восстановления."
             },
             {
-              "text": "**Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**Mit einer detaillierten Wanderkarte finden auch Anfänger den Rückweg.**",
+              "translation_ru": "С подробной туристической картой даже новички найдут обратную дорогу."
             },
             {
-              "text": "**Der Vorschlag wurde mit Unterstützung der Berater entwickelt in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "Предложение разработали при поддержке консультантов в ситуации, где участники ждали объяснения."
+              "text": "**Mit gewöhnlicher Seife bekam ich den Fleck nicht heraus.**",
+              "translation_ru": "Обычным мылом мне не удалось вывести пятно."
             }
           ]
         }
       ],
       "formulas": [
-        "The proposal was developed with the support of the advisers [the team was reviewing the new policy]",
-        "Der Vorschlag wurde mit Unterstützung der Berater entwickelt [das Team die neue Regelung prüfte]"
+        "[Action] with [the help/support of someone / an instrument or resource].",
+        "[Handlung] mit [Dativ: Personengruppe/Hilfsmittel] / mit Unterstützung [Genitiv]."
       ],
       "gen": {
         "status": "curated",

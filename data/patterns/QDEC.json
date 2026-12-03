@@ -101,85 +101,85 @@
       "id": "QSTQDEC011",
       "group_id": "QDEC",
       "set_id": "QDEC",
-      "title_ru": "Какой вариант нам выбрать, если команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Какой вариант нам выбрать, если команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Выбор варианта при ограничении",
+      "metaphor_ru": "Вопрос с which или welche просит выбрать из известного набора вариантов. Придаточное с if или wenn задаёт ограничение, при котором нужно выбрать. В английском при реальном будущем условии обычно используется настоящее время, а при гипотетическом — прошедшее; немецкий использует индикатив или сослагательное наклонение в зависимости от смысла.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Which option should we choose if [the team needs another day to decide]?",
-          "example": "Which option should we choose if the team needs another day to decide?",
-          "translation": "Какой вариант нам выбрать, если команде нужен ещё день для решения?",
+          "formula": "Which [option/noun] should/could/would [person] [choose/use/take] if [constraint]?",
+          "example": "Which route should we take if the mountain pass is closed?",
+          "translation": "Какой маршрут нам выбрать, если горный перевал закрыт?",
           "examples": [
             {
-              "text": "**Which option should we choose if the team needs another day to decide?**",
-              "translation_ru": "Какой вариант нам выбрать, если команде нужен ещё день для решения?"
+              "text": "**Which route should we take if the mountain pass is closed?**",
+              "translation_ru": "Какой маршрут нам выбрать, если горный перевал закрыт?"
             },
             {
-              "text": "**Which option should we choose if the revised plan has not been shared yet?**",
-              "translation_ru": "Какой вариант нам выбрать, если обновлённым планом ещё не поделились?"
+              "text": "**Which replacement part would you order if the original was no longer manufactured?**",
+              "translation_ru": "Какую запасную деталь ты заказал бы, если бы оригинальную больше не выпускали?"
             },
             {
-              "text": "**Which option should we choose if we should compare the two options?**",
-              "translation_ru": "Какой вариант нам выбрать, если нам следует сравнить два варианта?"
+              "text": "**Which course should she choose if she can only attend classes at weekends?**",
+              "translation_ru": "Какой курс ей выбрать, если она может посещать занятия только по выходным?"
             },
             {
-              "text": "**Which option should we choose if the client asked for more detail?**",
-              "translation_ru": "Какой вариант нам выбрать, если клиент попросил больше деталей?"
+              "text": "**Which venue could the organisers book if the main hall is already reserved?**",
+              "translation_ru": "Какое помещение организаторы могли бы забронировать, если главный зал уже занят?"
             },
             {
-              "text": "**Which option should we choose if the pilot may continue next month?**",
-              "translation_ru": "Какой вариант нам выбрать, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Which backup method would you use if the internet connection were unreliable?**",
+              "translation_ru": "Какой способ резервного копирования ты использовал бы, если бы интернет-соединение было нестабильным?"
             },
             {
-              "text": "**Which option should we choose if the data need another check?**",
-              "translation_ru": "Какой вариант нам выбрать, если данные нужно проверить ещё раз?"
+              "text": "**Which argument should I lead with if the audience is sceptical about the proposal?**",
+              "translation_ru": "С какого аргумента мне начать, если аудитория скептически относится к предложению?"
             },
             {
-              "text": "**Which option should we choose if the meeting was moved?**",
-              "translation_ru": "Какой вариант нам выбрать, если встречу перенесли?"
+              "text": "**Which arrangement should they choose if neither parent can collect the child before six?**",
+              "translation_ru": "О каком варианте им договориться, если ни один из родителей не может забрать ребёнка до шести?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Welche Option sollten wir wählen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Welche Option sollten wir wählen, wenn das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Какой вариант нам выбрать, если команде нужен ещё день для решения?",
+          "formula": "Welche(r/s/n) [Option/Gegenstand] sollte/könnte/würde [Person] [wählen/nehmen], wenn [Bedingung]?",
+          "example": "Welche Strecke sollten wir nehmen, wenn der Gebirgspass gesperrt ist?",
+          "translation": "Какой маршрут нам выбрать, если горный перевал закрыт?",
           "examples": [
             {
-              "text": "**Welche Option sollten wir wählen, wenn das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Какой вариант нам выбрать, если команде нужен ещё день для решения?"
+              "text": "**Welche Strecke sollten wir nehmen, wenn der Gebirgspass gesperrt ist?**",
+              "translation_ru": "Какой маршрут нам выбрать, если горный перевал закрыт?"
             },
             {
-              "text": "**Welche Option sollten wir wählen, wenn der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Какой вариант нам выбрать, если обновлённым планом ещё не поделились?"
+              "text": "**Welches Ersatzteil würdest du bestellen, wenn das Original nicht mehr hergestellt würde?**",
+              "translation_ru": "Какую запасную деталь ты заказал бы, если бы оригинальную больше не выпускали?"
             },
             {
-              "text": "**Welche Option sollten wir wählen, wenn wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Какой вариант нам выбрать, если нам следует сравнить два варианта?"
+              "text": "**Welchen Kurs sollte sie wählen, wenn sie nur am Wochenende Zeit für den Unterricht hat?**",
+              "translation_ru": "Какой курс ей выбрать, если у неё есть время на занятия только по выходным?"
             },
             {
-              "text": "**Welche Option sollten wir wählen, wenn der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Какой вариант нам выбрать, если клиент попросил больше деталей?"
+              "text": "**Welchen Veranstaltungsraum könnten die Organisatoren buchen, wenn der große Saal schon belegt ist?**",
+              "translation_ru": "Какое помещение организаторы могли бы забронировать, если большой зал уже занят?"
             },
             {
-              "text": "**Welche Option sollten wir wählen, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Какой вариант нам выбрать, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Welche Sicherungsmethode würdest du nutzen, wenn die Internetverbindung unzuverlässig wäre?**",
+              "translation_ru": "Какой способ резервного копирования ты использовал бы, если бы интернет-соединение было нестабильным?"
             },
             {
-              "text": "**Welche Option sollten wir wählen, wenn die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Какой вариант нам выбрать, если данные нужно проверить ещё раз?"
+              "text": "**Welches Argument sollte ich zuerst anführen, wenn das Publikum dem Vorschlag skeptisch gegenübersteht?**",
+              "translation_ru": "Какой аргумент мне привести первым, если аудитория скептически относится к предложению?"
             },
             {
-              "text": "**Welche Option sollten wir wählen, wenn die Sitzung verschoben wurde?**",
-              "translation_ru": "Какой вариант нам выбрать, если встречу перенесли?"
+              "text": "**Welche Betreuungslösung sollten sie wählen, wenn keiner der beiden Elternteile das Kind vor sechs abholen kann?**",
+              "translation_ru": "Какой вариант присмотра им выбрать, если ни один из родителей не может забрать ребёнка до шести?"
             }
           ]
         }
       ],
       "formulas": [
-        "Which option should we choose if [the team needs another day to decide]?",
-        "Welche Option sollten wir wählen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Which [option/noun] should/could/would [person] [choose/use/take] if [constraint]?",
+        "Welche(r/s/n) [Option/Gegenstand] sollte/könnte/würde [Person] [wählen/nehmen], wenn [Bedingung]?"
       ],
       "gen": {
         "status": "curated",
