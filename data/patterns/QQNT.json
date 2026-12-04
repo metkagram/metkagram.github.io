@@ -101,85 +101,85 @@
       "id": "QSTQQNT011",
       "group_id": "QQNT",
       "set_id": "QQNT",
-      "title_ru": "Сколько людей это затронуло бы, если команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Сколько людей это затронуло бы, если команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Оценить, сколько людей затронет возможное событие",
+      "metaphor_ru": "Для гипотетического последствия употребляйте would be affected и прошедшую форму в if-придаточном. В немецком wären betroffen сочетается с Konjunktiv II в wenn-придаточном. Вопрос выявляет масштаб последствий, а не вероятность события.",
       "langs": [
         {
           "lang": "en",
-          "formula": "How many people would be affected if [the team needs another day to decide]?",
-          "example": "How many people would be affected if the team needs another day to decide?",
-          "translation": "Сколько людей это затронуло бы, если команде нужен ещё день для решения?",
+          "formula": "How many [people/group members] would be affected if [subject + past form]?",
+          "example": "How many residents would be affected if the local clinic closed?",
+          "translation": "Скольких жителей затронуло бы закрытие местной поликлиники?",
           "examples": [
             {
-              "text": "**How many people would be affected if the team needs another day to decide?**",
-              "translation_ru": "Сколько людей это затронуло бы, если команде нужен ещё день для решения?"
+              "text": "**How many residents would be affected if the local clinic closed?**",
+              "translation_ru": "Скольких жителей затронуло бы закрытие местной поликлиники?"
             },
             {
-              "text": "**How many people would be affected if the revised plan has not been shared yet?**",
-              "translation_ru": "Сколько людей это затронуло бы, если обновлённым планом ещё не поделились?"
+              "text": "**How many commuters would be affected if the first train left an hour later?**",
+              "translation_ru": "Скольких пассажиров, ездящих на работу, затронуло бы отправление первого поезда на час позже?"
             },
             {
-              "text": "**How many people would be affected if we should compare the two options?**",
-              "translation_ru": "Сколько людей это затронуло бы, если нам следует сравнить два варианта?"
+              "text": "**How many pupils would be affected if the school stopped providing free lunches?**",
+              "translation_ru": "Скольких учеников затронула бы отмена бесплатных обедов в школе?"
             },
             {
-              "text": "**How many people would be affected if the client asked for more detail?**",
-              "translation_ru": "Сколько людей это затронуло бы, если клиент попросил больше деталей?"
+              "text": "**How many tenants would be affected if the lift were out of service for a month?**",
+              "translation_ru": "Скольких жильцов затронуло бы отключение лифта на месяц?"
             },
             {
-              "text": "**How many people would be affected if the pilot may continue next month?**",
-              "translation_ru": "Сколько людей это затронуло бы, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**How many users would be affected if the app no longer supported older phones?**",
+              "translation_ru": "Скольких пользователей затронуло бы прекращение поддержки старых телефонов приложением?"
             },
             {
-              "text": "**How many people would be affected if the data need another check?**",
-              "translation_ru": "Сколько людей это затронуло бы, если данные нужно проверить ещё раз?"
+              "text": "**How many volunteers would be affected if we moved the training to a weekday?**",
+              "translation_ru": "Скольких волонтёров затронул бы перенос обучения на будний день?"
             },
             {
-              "text": "**How many people would be affected if the meeting was moved?**",
-              "translation_ru": "Сколько людей это затронуло бы, если встречу перенесли?"
+              "text": "**How many households would be affected if the water supply were cut off overnight?**",
+              "translation_ru": "Скольких домохозяйств коснулось бы отключение воды на ночь?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wie viele Menschen wären betroffen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Wie viele Menschen wären betroffen, wenn das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Сколько людей это затронуло бы, если команде нужен ещё день для решения?",
+          "formula": "Wie viele [Personen] wären betroffen, wenn [Subjekt ... Konjunktiv II]?",
+          "example": "Wie viele Anwohner wären betroffen, wenn die nächste Apotheke schließen würde?",
+          "translation": "Скольких местных жителей затронуло бы закрытие ближайшей аптеки?",
           "examples": [
             {
-              "text": "**Wie viele Menschen wären betroffen, wenn das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Сколько людей это затронуло бы, если команде нужен ещё день для решения?"
+              "text": "**Wie viele Anwohner wären betroffen, wenn die nächste Apotheke schließen würde?**",
+              "translation_ru": "Скольких местных жителей затронуло бы закрытие ближайшей аптеки?"
             },
             {
-              "text": "**Wie viele Menschen wären betroffen, wenn der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Сколько людей это затронуло бы, если обновлённым планом ещё не поделились?"
+              "text": "**Wie viele Berufspendler wären betroffen, wenn die Brücke gesperrt würde?**",
+              "translation_ru": "Скольких людей, ездящих на работу, затронуло бы закрытие моста?"
             },
             {
-              "text": "**Wie viele Menschen wären betroffen, wenn wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Сколько людей это затронуло бы, если нам следует сравнить два варианта?"
+              "text": "**Wie viele Kinder wären betroffen, wenn es keine Nachmittagsbetreuung mehr gäbe?**",
+              "translation_ru": "Скольких детей затронула бы отмена продлёнки?"
             },
             {
-              "text": "**Wie viele Menschen wären betroffen, wenn der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Сколько людей это затронуло бы, если клиент попросил больше деталей?"
+              "text": "**Wie viele Mieter wären betroffen, wenn die Heizung eine Woche lang ausfiele?**",
+              "translation_ru": "Скольких жильцов затронула бы поломка отопления на неделю?"
             },
             {
-              "text": "**Wie viele Menschen wären betroffen, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Сколько людей это затронуло бы, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Wie viele Kunden wären betroffen, wenn die Bank ihre einzige Filiale im Ort aufgäbe?**",
+              "translation_ru": "Скольких клиентов затронуло бы закрытие единственного отделения банка в этом населённом пункте?"
             },
             {
-              "text": "**Wie viele Menschen wären betroffen, wenn die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Сколько людей это затронуло бы, если данные нужно проверить ещё раз?"
+              "text": "**Wie viele Beschäftigte wären betroffen, wenn der Schichtplan kurzfristig geändert würde?**",
+              "translation_ru": "Скольких работников затронуло бы изменение графика смен в последний момент?"
             },
             {
-              "text": "**Wie viele Menschen wären betroffen, wenn die Sitzung verschoben wurde?**",
-              "translation_ru": "Сколько людей это затронуло бы, если встречу перенесли?"
+              "text": "**Wie viele Familien wären betroffen, wenn die Busverbindung zum Schwimmbad wegfiele?**",
+              "translation_ru": "Скольких семей коснулась бы отмена автобусного сообщения с бассейном?"
             }
           ]
         }
       ],
       "formulas": [
-        "How many people would be affected if [the team needs another day to decide]?",
-        "Wie viele Menschen wären betroffen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "How many [people/group members] would be affected if [subject + past form]?",
+        "Wie viele [Personen] wären betroffen, wenn [Subjekt ... Konjunktiv II]?"
       ],
       "gen": {
         "status": "curated",
