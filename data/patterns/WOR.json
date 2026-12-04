@@ -576,85 +576,85 @@
       "id": "GRMWOR031",
       "group_id": "WOR",
       "set_id": "WOR",
-      "title_ru": "До конца встречи ведущий подведёт итог решения",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «до конца встречи ведущий подведёт итог решения» в живом контексте.",
+      "title_ru": "Обозначить срок через придаточное времени",
+      "metaphor_ru": "В английском после before при указании на будущее обычно используется настоящее время, а не will. В немецком после bevor личный глагол стоит в конце придаточного; если оно первое, главное предложение начинается с личного глагола.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Before the meeting ends, the chair will summarise the decision [the team was reviewing the new policy]",
-          "example": "Before the meeting ends, the chair will summarise the decision in a situation where the team was reviewing the new policy.",
-          "translation": "До конца встречи ведущий подведёт итог решения в ситуации, где команда проверяла новую политику.",
+          "formula": "Before [subject + present verb], [subject + future action / imperative].",
+          "example": "Before the frost sets in, we'll drain the outdoor pipes.",
+          "translation": "До наступления заморозков мы сольём воду из наружных труб.",
           "examples": [
             {
-              "text": "**Before the meeting ends, the chair will summarise the decision in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где команда проверяла новую политику."
+              "text": "Before the frost sets in, we'll drain the outdoor pipes.",
+              "translation_ru": "До наступления заморозков мы сольём воду из наружных труб."
             },
             {
-              "text": "**Before the meeting ends, the chair will summarise the decision in a situation where the partners needed a clear decision.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где партнёрам требовалось ясное решение."
+              "text": "Before you hand in your essay, read the introduction aloud.",
+              "translation_ru": "Прежде чем сдавать сочинение, прочитай введение вслух."
             },
             {
-              "text": "**Before the meeting ends, the chair will summarise the decision in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "Before the warranty expires, I'm going to have the battery replaced.",
+              "translation_ru": "Пока гарантия не истекла, я собираюсь заменить аккумулятор."
             },
             {
-              "text": "**Before the meeting ends, the chair will summarise the decision in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где доступные данные всё ещё были неполными."
+              "text": "Before anyone signs the petition, we should check who organised it.",
+              "translation_ru": "Прежде чем кто-либо подпишет петицию, нам стоит выяснить, кто её организовал."
             },
             {
-              "text": "**Before the meeting ends, the chair will summarise the decision in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где расписание изменили в последний момент."
+              "text": "Before the guests arrive, could you put some clean towels in the bathroom?",
+              "translation_ru": "Не мог бы ты положить чистые полотенца в ванную до прихода гостей?"
             },
             {
-              "text": "**Before the meeting ends, the chair will summarise the decision in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "Before we migrate the database, we'll test whether the backup can be restored.",
+              "translation_ru": "Перед переносом базы данных мы проверим, можно ли восстановить резервную копию."
             },
             {
-              "text": "**Before the meeting ends, the chair will summarise the decision in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где участники ждали объяснения."
+              "text": "Before she leaves for university, her grandmother wants to teach her a few family recipes.",
+              "translation_ru": "До её отъезда в университет бабушка хочет научить её готовить несколько семейных блюд."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen [das Team die neue Regelung prüfte]",
-          "example": "Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "До конца встречи ведущий подведёт итог решения в ситуации, где команда проверяла новую политику.",
+          "formula": "Bevor [Subjekt ... finites Verb], [finites Verb] [Subjekt] ... .",
+          "example": "Bevor der erste Frost kommt, werde ich die Wasserleitung im Garten entleeren.",
+          "translation": "До первых заморозков я солью воду из садового водопровода.",
           "examples": [
             {
-              "text": "**Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где команда проверяла новую политику."
+              "text": "Bevor der erste Frost kommt, werde ich die Wasserleitung im Garten entleeren.",
+              "translation_ru": "До первых заморозков я солью воду из садового водопровода."
             },
             {
-              "text": "**Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где партнёрам требовалось ясное решение."
+              "text": "Bevor du den Aufsatz abgibst, lies ihn noch einmal laut vor.",
+              "translation_ru": "Прежде чем сдавать сочинение, прочитай его ещё раз вслух."
             },
             {
-              "text": "**Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "Bevor die Garantie abläuft, lasse ich den Akku austauschen.",
+              "translation_ru": "Пока действует гарантия, я отдам устройство на замену аккумулятора."
             },
             {
-              "text": "**Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где доступные данные всё ещё были неполными."
+              "text": "Bevor wir die Unterschriften sammeln, sollten wir die Forderungen klar formulieren.",
+              "translation_ru": "Прежде чем собирать подписи, нам следует чётко сформулировать требования."
             },
             {
-              "text": "**Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где расписание изменили в последний момент."
+              "text": "Bevor deine Eltern ankommen, könntest du bitte das Gästezimmer lüften?",
+              "translation_ru": "Не мог бы ты проветрить гостевую комнату до приезда родителей?"
             },
             {
-              "text": "**Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "Bevor das neue System in Betrieb geht, wird die IT-Abteilung einen Ausfall simulieren.",
+              "translation_ru": "До запуска новой системы ИТ-отдел смоделирует сбой."
             },
             {
-              "text": "**Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "До конца встречи ведущий подведёт итог решения в ситуации, где участники ждали объяснения."
+              "text": "Bevor meine Schwester ins Ausland zieht, möchte sie ihre Lieblingsorte noch einmal besuchen.",
+              "translation_ru": "Перед переездом за границу моя сестра хочет ещё раз побывать в любимых местах."
             }
           ]
         }
       ],
       "formulas": [
-        "Before the meeting ends, the chair will summarise the decision [the team was reviewing the new policy]",
-        "Bevor die Sitzung endet, wird die Leitung die Entscheidung zusammenfassen [das Team die neue Regelung prüfte]"
+        "Before [subject + present verb], [subject + future action / imperative].",
+        "Bevor [Subjekt ... finites Verb], [finites Verb] [Subjekt] ... ."
       ],
       "gen": {
         "status": "curated",

@@ -101,85 +101,85 @@
       "id": "FUNGOA011",
       "group_id": "GOA",
       "set_id": "GOA",
-      "title_ru": "Цель состоит в том, чтобы выяснить, команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «цели и намерения» в живом контексте.",
+      "title_ru": "Сформулировать цель проверки как открытый вопрос",
+      "metaphor_ru": "Объясните, какую неопределённость должно снять действие. После английского whether используется порядок слов утверждения; немецкая конструкция darin bestehen требует инфинитива с zu, а в придаточном с ob личный глагол стоит в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The purpose is to find out whether [the team needs another day to decide].",
-          "example": "The purpose is to find out whether the team needs another day to decide.",
-          "translation": "Цель состоит в том, чтобы выяснить, команде нужен ещё день для решения.",
+          "formula": "The purpose [of activity] is/was to find out whether [subject + verb].",
+          "example": "The purpose of the trial is to find out whether the new bus route reduces travel time.",
+          "translation": "Цель испытания — выяснить, сокращает ли новый автобусный маршрут время в пути.",
           "examples": [
             {
-              "text": "**The purpose is to find out whether the team needs another day to decide.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, команде нужен ещё день для решения."
+              "text": "The purpose of the trial is to find out whether the new bus route reduces travel time.",
+              "translation_ru": "Цель испытания — выяснить, сокращает ли новый автобусный маршрут время в пути."
             },
             {
-              "text": "**The purpose is to find out whether the revised plan has not been shared yet.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, обновлённым планом ещё не поделились."
+              "text": "The purpose of the interview was to find out whether the applicant could explain complex ideas clearly.",
+              "translation_ru": "Цель собеседования заключалась в том, чтобы выяснить, умеет ли кандидат понятно объяснять сложные идеи."
             },
             {
-              "text": "**The purpose is to find out whether we should compare the two options.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, нам следует сравнить два варианта."
+              "text": "The purpose of this experiment is to find out whether seedlings grow faster under blue light.",
+              "translation_ru": "Цель этого эксперимента — выяснить, быстрее ли растут сеянцы под синим светом."
             },
             {
-              "text": "**The purpose is to find out whether the client asked for more detail.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, клиент попросил больше деталей."
+              "text": "The purpose of the inspection was to find out whether moisture had penetrated the insulation.",
+              "translation_ru": "Цель осмотра состояла в том, чтобы выяснить, проникла ли влага в утеплитель."
             },
             {
-              "text": "**The purpose is to find out whether the pilot may continue next month.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, пилотный проект может продолжиться в следующем месяце."
+              "text": "The purpose of the survey is to find out whether residents feel safe walking home at night.",
+              "translation_ru": "Цель опроса — выяснить, чувствуют ли жители себя в безопасности, возвращаясь домой ночью."
             },
             {
-              "text": "**The purpose is to find out whether the data need another check.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, данные нужно проверить ещё раз."
+              "text": "The purpose of the exercise is to find out whether you can paraphrase a passage without looking at it.",
+              "translation_ru": "Цель упражнения — выяснить, можешь ли ты пересказать отрывок своими словами, не глядя в текст."
             },
             {
-              "text": "**The purpose is to find out whether the meeting was moved.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, встречу перенесли."
+              "text": "The purpose of the audit was to find out whether personal data had been retained unnecessarily.",
+              "translation_ru": "Цель аудита заключалась в том, чтобы выяснить, не хранились ли персональные данные без необходимости."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Der Zweck besteht darin herauszufinden, ob [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Der Zweck besteht darin herauszufinden, ob das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Цель состоит в том, чтобы выяснить, команде нужен ещё день для решения.",
+          "formula": "Der Zweck [Genitivattribut] besteht/bestand darin, herauszufinden, ob [Subjekt ... finites Verb].",
+          "example": "Der Zweck der Testfahrt besteht darin, herauszufinden, ob die neue Buslinie den Schulweg verkürzt.",
+          "translation": "Цель пробной поездки — выяснить, сокращает ли новый автобусный маршрут дорогу до школы.",
           "examples": [
             {
-              "text": "**Der Zweck besteht darin herauszufinden, ob das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, команде нужен ещё день для решения."
+              "text": "Der Zweck der Testfahrt besteht darin, herauszufinden, ob die neue Buslinie den Schulweg verkürzt.",
+              "translation_ru": "Цель пробной поездки — выяснить, сокращает ли новый автобусный маршрут дорогу до школы."
             },
             {
-              "text": "**Der Zweck besteht darin herauszufinden, ob der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, обновлённым планом ещё не поделились."
+              "text": "Der Zweck des Gesprächs bestand darin, herauszufinden, ob die Bewerberin komplizierte Sachverhalte verständlich erklären kann.",
+              "translation_ru": "Цель беседы заключалась в том, чтобы выяснить, умеет ли кандидатка понятно объяснять сложные вопросы."
             },
             {
-              "text": "**Der Zweck besteht darin herauszufinden, ob wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, нам следует сравнить два варианта."
+              "text": "Der Zweck des Versuchs besteht darin, herauszufinden, ob die Pflanzen auch bei wenig Licht gedeihen.",
+              "translation_ru": "Цель эксперимента — выяснить, хорошо ли растут растения даже при слабом освещении."
             },
             {
-              "text": "**Der Zweck besteht darin herauszufinden, ob der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, клиент попросил больше деталей."
+              "text": "Der Zweck der Untersuchung bestand darin, herauszufinden, ob Feuchtigkeit ins Mauerwerk eingedrungen war.",
+              "translation_ru": "Цель обследования состояла в том, чтобы выяснить, проникла ли влага в кладку."
             },
             {
-              "text": "**Der Zweck besteht darin herauszufinden, ob das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, пилотный проект может продолжиться в следующем месяце."
+              "text": "Der Zweck der Befragung besteht darin, herauszufinden, ob ältere Menschen die Haltestelle ohne fremde Hilfe erreichen können.",
+              "translation_ru": "Цель опроса — выяснить, могут ли пожилые люди добраться до остановки без посторонней помощи."
             },
             {
-              "text": "**Der Zweck besteht darin herauszufinden, ob die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, данные нужно проверить ещё раз."
+              "text": "Der Zweck der Übung besteht darin, herauszufinden, ob du einen Einwand spontan formulieren kannst.",
+              "translation_ru": "Цель упражнения — выяснить, можешь ли ты сформулировать возражение без подготовки."
             },
             {
-              "text": "**Der Zweck besteht darin herauszufinden, ob die Sitzung verschoben wurde.**",
-              "translation_ru": "Цель состоит в том, чтобы выяснить, встречу перенесли."
+              "text": "Der Zweck der Prüfung bestand darin, herauszufinden, ob personenbezogene Daten länger als nötig gespeichert worden waren.",
+              "translation_ru": "Цель проверки заключалась в том, чтобы выяснить, не хранились ли персональные данные дольше необходимого."
             }
           ]
         }
       ],
       "formulas": [
-        "The purpose is to find out whether [the team needs another day to decide].",
-        "Der Zweck besteht darin herauszufinden, ob [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "The purpose [of activity] is/was to find out whether [subject + verb].",
+        "Der Zweck [Genitivattribut] besteht/bestand darin, herauszufinden, ob [Subjekt ... finites Verb]."
       ],
       "gen": {
         "status": "curated",

@@ -291,85 +291,85 @@
       "id": "QSTQCNF031",
       "group_id": "QCNF",
       "set_id": "QCNF",
-      "title_ru": "Есть ли сомнения, что команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Есть ли сомнения, что команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Проверить, остались ли сомнения в утверждении",
+      "metaphor_ru": "Спросите о наличии сомнений, а не просто о согласии собеседника. Английская конструкция there is any doubt that и немецкая gibt es Zweifel daran, dass вводят утверждение, достоверность которого обсуждается. В немецком придаточном личный глагол стоит в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Is there any doubt that [the team needs another day to decide]?",
-          "example": "Is there any doubt that the team needs another day to decide?",
-          "translation": "Есть ли сомнения, что команде нужен ещё день для решения?",
+          "formula": "Is/Was there any doubt that [claim]?",
+          "example": "Is there any doubt that the signatures on the lease are genuine?",
+          "translation": "Есть ли сомнения в подлинности подписей на договоре аренды?",
           "examples": [
             {
-              "text": "**Is there any doubt that the team needs another day to decide?**",
-              "translation_ru": "Есть ли сомнения, что команде нужен ещё день для решения?"
+              "text": "Is there any doubt that the signatures on the lease are genuine?",
+              "translation_ru": "Есть ли сомнения в подлинности подписей на договоре аренды?"
             },
             {
-              "text": "**Is there any doubt that the revised plan has not been shared yet?**",
-              "translation_ru": "Есть ли сомнения, что обновлённым планом ещё не поделились?"
+              "text": "Was there any doubt that the fire started in the kitchen?",
+              "translation_ru": "Были ли сомнения в том, что пожар начался на кухне?"
             },
             {
-              "text": "**Is there any doubt that we should compare the two options?**",
-              "translation_ru": "Есть ли сомнения, что нам следует сравнить два варианта?"
+              "text": "Is there any doubt that the charity has permission to use the donated land?",
+              "translation_ru": "Есть ли сомнения в том, что у благотворительной организации есть разрешение пользоваться подаренным участком?"
             },
             {
-              "text": "**Is there any doubt that the client asked for more detail?**",
-              "translation_ru": "Есть ли сомнения, что клиент попросил больше деталей?"
+              "text": "Was there any doubt that the pupil understood the instructions before the exam began?",
+              "translation_ru": "Были ли сомнения в том, что ученик понял инструкции до начала экзамена?"
             },
             {
-              "text": "**Is there any doubt that the pilot may continue next month?**",
-              "translation_ru": "Есть ли сомнения, что пилотный проект может продолжиться в следующем месяце?"
+              "text": "Is there any doubt that both copies contain the same missing paragraph?",
+              "translation_ru": "Есть ли сомнения в том, что в обоих экземплярах пропущен один и тот же абзац?"
             },
             {
-              "text": "**Is there any doubt that the data need another check?**",
-              "translation_ru": "Есть ли сомнения, что данные нужно проверить ещё раз?"
+              "text": "Was there any doubt that the noise was coming from the ventilation system?",
+              "translation_ru": "Были ли сомнения в том, что шум исходил от вентиляционной системы?"
             },
             {
-              "text": "**Is there any doubt that the meeting was moved?**",
-              "translation_ru": "Есть ли сомнения, что встречу перенесли?"
+              "text": "Is there any doubt that the revised timetable gives passengers enough time to change trains?",
+              "translation_ru": "Есть ли сомнения в том, что обновлённое расписание оставляет пассажирам достаточно времени на пересадку?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Gibt es Zweifel daran, dass [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Gibt es Zweifel daran, dass das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Есть ли сомнения, что команде нужен ещё день для решения?",
+          "formula": "Gibt/Gab es Zweifel daran, dass [Aussage ... finites Verb]?",
+          "example": "Gibt es Zweifel daran, dass die Unterschriften auf dem Mietvertrag echt sind?",
+          "translation": "Есть ли сомнения в подлинности подписей на договоре аренды?",
           "examples": [
             {
-              "text": "**Gibt es Zweifel daran, dass das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Есть ли сомнения, что команде нужен ещё день для решения?"
+              "text": "Gibt es Zweifel daran, dass die Unterschriften auf dem Mietvertrag echt sind?",
+              "translation_ru": "Есть ли сомнения в подлинности подписей на договоре аренды?"
             },
             {
-              "text": "**Gibt es Zweifel daran, dass der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Есть ли сомнения, что обновлённым планом ещё не поделились?"
+              "text": "Gab es Zweifel daran, dass der Brand im Keller ausgebrochen war?",
+              "translation_ru": "Были ли сомнения в том, что пожар начался в подвале?"
             },
             {
-              "text": "**Gibt es Zweifel daran, dass wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Есть ли сомнения, что нам следует сравнить два варианта?"
+              "text": "Gibt es Zweifel daran, dass der Verein das Grundstück nutzen darf?",
+              "translation_ru": "Есть ли сомнения в том, что объединение имеет право пользоваться участком?"
             },
             {
-              "text": "**Gibt es Zweifel daran, dass der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Есть ли сомнения, что клиент попросил больше деталей?"
+              "text": "Gab es Zweifel daran, dass die Schülerin die Aufgabenstellung verstanden hatte?",
+              "translation_ru": "Были ли сомнения в том, что ученица поняла задание?"
             },
             {
-              "text": "**Gibt es Zweifel daran, dass das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Есть ли сомнения, что пилотный проект может продолжиться в следующем месяце?"
+              "text": "Gibt es Zweifel daran, dass beide Dateien dieselben Messwerte enthalten?",
+              "translation_ru": "Есть ли сомнения в том, что оба файла содержат одни и те же результаты измерений?"
             },
             {
-              "text": "**Gibt es Zweifel daran, dass die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Есть ли сомнения, что данные нужно проверить ещё раз?"
+              "text": "Gab es Zweifel daran, dass die Geräusche von der Lüftungsanlage kamen?",
+              "translation_ru": "Были ли сомнения в том, что шум исходил от вентиляционной системы?"
             },
             {
-              "text": "**Gibt es Zweifel daran, dass die Sitzung verschoben wurde?**",
-              "translation_ru": "Есть ли сомнения, что встречу перенесли?"
+              "text": "Gibt es Zweifel daran, dass die neue Verbindung genügend Zeit zum Umsteigen lässt?",
+              "translation_ru": "Есть ли сомнения в том, что новый маршрут оставляет достаточно времени на пересадку?"
             }
           ]
         }
       ],
       "formulas": [
-        "Is there any doubt that [the team needs another day to decide]?",
-        "Gibt es Zweifel daran, dass [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Is/Was there any doubt that [claim]?",
+        "Gibt/Gab es Zweifel daran, dass [Aussage ... finites Verb]?"
       ],
       "gen": {
         "status": "curated",
