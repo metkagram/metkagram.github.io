@@ -481,85 +481,85 @@
       "id": "GRMPRP026",
       "group_id": "PRP",
       "set_id": "PRP",
-      "title_ru": "Он отвечает за точность данных",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «он отвечает за точность данных» в живом контексте.",
+      "title_ru": "Указать, за что кто-либо отвечает",
+      "metaphor_ru": "После responsible for употребляйте существительное или форму на -ing, а не инфинитив с to. В немецком für требует Akkusativ; перед инфинитивом с zu или придаточным с dass используйте dafür verantwortlich. Это ответственность за выполнение задачи, а не обязательно вина за случившееся.",
       "langs": [
         {
           "lang": "en",
-          "formula": "He is responsible for ensuring that the data are accurate [the team was reviewing the new policy]",
-          "example": "He is responsible for ensuring that the data are accurate in a situation where the team was reviewing the new policy.",
-          "translation": "Он отвечает за точность данных в ситуации, где команда проверяла новую политику.",
+          "formula": "[Subject] be responsible for [noun / V-ing].",
+          "example": "The landlord is responsible for maintaining the communal staircase.",
+          "translation": "За содержание общей лестницы отвечает арендодатель.",
           "examples": [
             {
-              "text": "**He is responsible for ensuring that the data are accurate in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где команда проверяла новую политику."
+              "text": "**The landlord is responsible for maintaining the communal staircase.**",
+              "translation_ru": "За содержание общей лестницы отвечает арендодатель."
             },
             {
-              "text": "**He is responsible for ensuring that the data are accurate in a situation where the partners needed a clear decision.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**I was responsible for making sure that nobody was left off the guest list.**",
+              "translation_ru": "Я отвечал за то, чтобы никого не забыли включить в список гостей."
             },
             {
-              "text": "**He is responsible for ensuring that the data are accurate in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**Who will be responsible for updating the evacuation instructions?**",
+              "translation_ru": "Кто будет отвечать за обновление инструкций по эвакуации?"
             },
             {
-              "text": "**He is responsible for ensuring that the data are accurate in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**You're not responsible for resolving every disagreement between your parents.**",
+              "translation_ru": "Ты не обязан улаживать все разногласия между родителями."
             },
             {
-              "text": "**He is responsible for ensuring that the data are accurate in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где расписание изменили в последний момент."
+              "text": "**Each student is responsible for citing the sources they use.**",
+              "translation_ru": "Каждый студент отвечает за указание использованных им источников."
             },
             {
-              "text": "**He is responsible for ensuring that the data are accurate in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**The museum's volunteers are responsible for welcoming visitors with disabilities.**",
+              "translation_ru": "Волонтёры музея отвечают за приём посетителей с инвалидностью."
             },
             {
-              "text": "**He is responsible for ensuring that the data are accurate in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где участники ждали объяснения."
+              "text": "**Our supplier should be responsible for replacing faulty equipment under warranty.**",
+              "translation_ru": "Наш поставщик должен отвечать за замену неисправного оборудования по гарантии."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Er ist dafür verantwortlich, dass die Daten korrekt sind [das Team die neue Regelung prüfte]",
-          "example": "Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "Он отвечает за точность данных в ситуации, где команда проверяла новую политику.",
+          "formula": "[Subjekt] ist für [Akkusativ] verantwortlich / ist dafür verantwortlich, [zu-Infinitiv / dass-Satz].",
+          "example": "Die Hausverwaltung ist für die Reinigung des Treppenhauses verantwortlich.",
+          "translation": "За уборку лестничной клетки отвечает управляющая компания.",
           "examples": [
             {
-              "text": "**Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где команда проверяла новую политику."
+              "text": "**Die Hausverwaltung ist für die Reinigung des Treppenhauses verantwortlich.**",
+              "translation_ru": "За уборку лестничной клетки отвечает управляющая компания."
             },
             {
-              "text": "**Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**Ich war dafür verantwortlich, dass die Kinder sicher nach Hause kamen.**",
+              "translation_ru": "Я отвечал за то, чтобы дети благополучно добрались домой."
             },
             {
-              "text": "**Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**Wer wird dafür verantwortlich sein, die Zugriffsrechte regelmäßig zu überprüfen?**",
+              "translation_ru": "Кто будет отвечать за регулярную проверку прав доступа?"
             },
             {
-              "text": "**Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**Du bist nicht dafür verantwortlich, es allen recht zu machen.**",
+              "translation_ru": "Ты не обязан угождать всем."
             },
             {
-              "text": "**Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где расписание изменили в последний момент."
+              "text": "**Für die korrekte Angabe der Quellen ist jede Autorin selbst verantwortlich.**",
+              "translation_ru": "Каждый автор сам отвечает за правильное указание источников."
             },
             {
-              "text": "**Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**Die Ehrenamtlichen sind dafür verantwortlich, neue Mitglieder einzuarbeiten.**",
+              "translation_ru": "Волонтёры отвечают за обучение новых участников."
             },
             {
-              "text": "**Er ist dafür verantwortlich, dass die Daten korrekt sind in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "Он отвечает за точность данных в ситуации, где участники ждали объяснения."
+              "text": "**Bei einem Garantiefall sollte der Händler für den Austausch des defekten Geräts verantwortlich sein.**",
+              "translation_ru": "В гарантийном случае за замену неисправного устройства должен отвечать продавец."
             }
           ]
         }
       ],
       "formulas": [
-        "He is responsible for ensuring that the data are accurate [the team was reviewing the new policy]",
-        "Er ist dafür verantwortlich, dass die Daten korrekt sind [das Team die neue Regelung prüfte]"
+        "[Subject] be responsible for [noun / V-ing].",
+        "[Subjekt] ist für [Akkusativ] verantwortlich / ist dafür verantwortlich, [zu-Infinitiv / dass-Satz]."
       ],
       "gen": {
         "status": "curated",
@@ -576,85 +576,85 @@
       "id": "GRMPRP031",
       "group_id": "PRP",
       "set_id": "PRP",
-      "title_ru": "Нам нужно сосредоточиться на том, что можно улучшить",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «нам нужно сосредоточиться на том, что можно улучшить» в живом контексте.",
+      "title_ru": "Направить внимание на главное",
+      "metaphor_ru": "После focus on можно назвать объект внимания существительным, формой на -ing или придаточным с вопросительным словом. Немецкое sich auf etwas konzentrieren требует возвратного местоимения и Akkusativ; перед инфинитивной группой употребляется darauf, а перед относительным придаточным — auf das, was.",
       "langs": [
         {
           "lang": "en",
-          "formula": "We need to focus on what can be improved [the team was reviewing the new policy]",
-          "example": "We need to focus on what can be improved in a situation where the team was reviewing the new policy.",
-          "translation": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где команда проверяла новую политику.",
+          "formula": "[Subject] focus(es)/focused on [noun / V-ing / embedded wh-clause].",
+          "example": "Let's focus on what we can change instead of blaming each other.",
+          "translation": "Давайте сосредоточимся на том, что мы можем изменить, вместо взаимных обвинений.",
           "examples": [
             {
-              "text": "**We need to focus on what can be improved in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где команда проверяла новую политику."
+              "text": "**Let's focus on what we can change instead of blaming each other.**",
+              "translation_ru": "Давайте сосредоточимся на том, что мы можем изменить, вместо взаимных обвинений."
             },
             {
-              "text": "**We need to focus on what can be improved in a situation where the partners needed a clear decision.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**During the interview, she focused on explaining how she had handled setbacks.**",
+              "translation_ru": "На собеседовании она уделила особое внимание тому, как справлялась с неудачами."
             },
             {
-              "text": "**We need to focus on what can be improved in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**The next lesson will focus on linking ideas smoothly in spoken English.**",
+              "translation_ru": "На следующем занятии мы сосредоточимся на том, как плавно связывать мысли в устной английской речи."
             },
             {
-              "text": "**We need to focus on what can be improved in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**Don't focus solely on the number of downloads when you assess an app.**",
+              "translation_ru": "Оценивая приложение, не ориентируйся исключительно на количество скачиваний."
             },
             {
-              "text": "**We need to focus on what can be improved in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где расписание изменили в последний момент."
+              "text": "**Why are we focusing on who made the mistake rather than how to prevent another one?**",
+              "translation_ru": "Почему мы сосредоточились на том, кто допустил ошибку, а не на том, как избежать следующей?"
             },
             {
-              "text": "**We need to focus on what can be improved in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**After the move, I focused on getting to know the neighbourhood.**",
+              "translation_ru": "После переезда я сосредоточился на знакомстве с районом."
             },
             {
-              "text": "**We need to focus on what can be improved in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где участники ждали объяснения."
+              "text": "**The report focuses on barriers that prevent older people from using public transport.**",
+              "translation_ru": "В докладе основное внимание уделяется препятствиям, мешающим пожилым людям пользоваться общественным транспортом."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wir müssen uns auf das konzentrieren, was verbessert werden kann [das Team die neue Regelung prüfte]",
-          "example": "Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где команда проверяла новую политику.",
+          "formula": "[Subjekt] konzentriert sich auf [Akkusativ] / darauf, [zu-Infinitiv] / auf das, was [Nebensatz].",
+          "example": "Konzentrieren wir uns auf das, was wir tatsächlich beeinflussen können.",
+          "translation": "Давайте сосредоточимся на том, на что действительно можем повлиять.",
           "examples": [
             {
-              "text": "**Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где команда проверяла новую политику."
+              "text": "**Konzentrieren wir uns auf das, was wir tatsächlich beeinflussen können.**",
+              "translation_ru": "Давайте сосредоточимся на том, на что действительно можем повлиять."
             },
             {
-              "text": "**Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**Bei der Probe konzentrierte sich der Chor darauf, gemeinsam im richtigen Tempo zu bleiben.**",
+              "translation_ru": "На репетиции хор сосредоточился на том, чтобы всем вместе держать нужный темп."
             },
             {
-              "text": "**Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**In den nächsten Wochen werde ich mich darauf konzentrieren, flüssiger Deutsch zu sprechen.**",
+              "translation_ru": "В ближайшие недели я сосредоточусь на том, чтобы говорить по-немецки свободнее."
             },
             {
-              "text": "**Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**Konzentrier dich nicht nur auf die Mängel der Wohnung, sondern auch auf ihre Vorzüge.**",
+              "translation_ru": "Обращай внимание не только на недостатки квартиры, но и на её достоинства."
             },
             {
-              "text": "**Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где расписание изменили в последний момент."
+              "text": "**Warum konzentriert ihr euch auf die Schuldfrage statt auf mögliche Lösungen?**",
+              "translation_ru": "Почему вы сосредоточились на поиске виноватых, а не на возможных решениях?"
             },
             {
-              "text": "**Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**Nach der Verletzung konzentrierte sie sich darauf, ihre Beweglichkeit wiederzuerlangen.**",
+              "translation_ru": "После травмы она сосредоточилась на восстановлении подвижности."
             },
             {
-              "text": "**Wir müssen uns auf das konzentrieren, was verbessert werden kann in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "Нам нужно сосредоточиться на том, что можно улучшить в ситуации, где участники ждали объяснения."
+              "text": "**Die Untersuchung konzentriert sich auf Hindernisse beim Zugang zu medizinischer Versorgung.**",
+              "translation_ru": "В исследовании основное внимание уделяется препятствиям, затрудняющим доступ к медицинской помощи."
             }
           ]
         }
       ],
       "formulas": [
-        "We need to focus on what can be improved [the team was reviewing the new policy]",
-        "Wir müssen uns auf das konzentrieren, was verbessert werden kann [das Team die neue Regelung prüfte]"
+        "[Subject] focus(es)/focused on [noun / V-ing / embedded wh-clause].",
+        "[Subjekt] konzentriert sich auf [Akkusativ] / darauf, [zu-Infinitiv] / auf das, was [Nebensatz]."
       ],
       "gen": {
         "status": "curated",
@@ -671,85 +671,85 @@
       "id": "GRMPRP036",
       "group_id": "PRP",
       "set_id": "PRP",
-      "title_ru": "Решение привело к более прозрачному процессу",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «решение привело к более прозрачному процессу» в живом контексте.",
+      "title_ru": "Назвать результат или последствие",
+      "metaphor_ru": "Result in вводит следствие, а не причину: после in стоит существительное или форма на -ing. В немецком führen zu требует Dativ. Не путайте английские result in (приводить к) и result from (возникать вследствие).",
       "langs": [
         {
           "lang": "en",
-          "formula": "The decision resulted in a more transparent process [the team was reviewing the new policy]",
-          "example": "The decision resulted in a more transparent process in a situation where the team was reviewing the new policy.",
-          "translation": "Решение привело к более прозрачному процессу в ситуации, где команда проверяла новую политику.",
+          "formula": "[Cause] result(s)/resulted in [outcome: noun / V-ing].",
+          "example": "The road closure resulted in lengthy delays for commuters.",
+          "translation": "Перекрытие дороги привело к длительным задержкам у тех, кто ездит на работу.",
           "examples": [
             {
-              "text": "**The decision resulted in a more transparent process in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где команда проверяла новую политику."
+              "text": "**The road closure resulted in lengthy delays for commuters.**",
+              "translation_ru": "Перекрытие дороги привело к длительным задержкам у тех, кто ездит на работу."
             },
             {
-              "text": "**The decision resulted in a more transparent process in a situation where the partners needed a clear decision.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**Leaving the dough to rest overnight can result in a much richer flavour.**",
+              "translation_ru": "Если оставить тесто на ночь, вкус может стать гораздо насыщеннее."
             },
             {
-              "text": "**The decision resulted in a more transparent process in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**The misunderstanding didn't result in a lasting rift between them.**",
+              "translation_ru": "Недопонимание не привело к длительному разладу между ними."
             },
             {
-              "text": "**The decision resulted in a more transparent process in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**A sudden loss of power may result in unsaved changes being lost.**",
+              "translation_ru": "Внезапное отключение питания может привести к потере несохранённых изменений."
             },
             {
-              "text": "**The decision resulted in a more transparent process in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где расписание изменили в последний момент."
+              "text": "**Would extending the library's opening hours result in higher attendance?**",
+              "translation_ru": "Приведёт ли продление часов работы библиотеки к росту посещаемости?"
             },
             {
-              "text": "**The decision resulted in a more transparent process in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**Years of neglect had resulted in extensive damage to the roof.**",
+              "translation_ru": "Многолетнее отсутствие ухода привело к серьёзным повреждениям крыши."
             },
             {
-              "text": "**The decision resulted in a more transparent process in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где участники ждали объяснения."
+              "text": "**The new refund policy has resulted in fewer complaints from customers.**",
+              "translation_ru": "Новые правила возврата привели к уменьшению числа жалоб покупателей."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Die Entscheidung führte zu einem transparenteren Verfahren [das Team die neue Regelung prüfte]",
-          "example": "Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "Решение привело к более прозрачному процессу в ситуации, где команда проверяла новую политику.",
+          "formula": "[Ursache] führt/führte zu [Folge im Dativ].",
+          "example": "Die Umleitung führte zu langen Staus in den Wohngebieten.",
+          "translation": "Объезд привёл к длинным пробкам в жилых кварталах.",
           "examples": [
             {
-              "text": "**Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где команда проверяла новую политику."
+              "text": "**Die Umleitung führte zu langen Staus in den Wohngebieten.**",
+              "translation_ru": "Объезд привёл к длинным пробкам в жилых кварталах."
             },
             {
-              "text": "**Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где партнёрам требовалось ясное решение."
+              "text": "**Regelmäßige Rückmeldungen können zu spürbaren Fortschritten beim Lernen führen.**",
+              "translation_ru": "Регулярная обратная связь может привести к заметному прогрессу в обучении."
             },
             {
-              "text": "**Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "**Der Streit führte nicht zum Abbruch der Zusammenarbeit.**",
+              "translation_ru": "Спор не привёл к прекращению сотрудничества."
             },
             {
-              "text": "**Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где доступные данные всё ещё были неполными."
+              "text": "**Ein falsch eingestellter Sensor kann zu unnötigen Fehlalarmen führen.**",
+              "translation_ru": "Неправильно настроенный датчик может приводить к лишним ложным срабатываниям."
             },
             {
-              "text": "**Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где расписание изменили в последний момент."
+              "text": "**Würde eine bessere Beleuchtung zu weniger Unfällen an der Kreuzung führen?**",
+              "translation_ru": "Привело бы улучшение освещения к уменьшению числа аварий на перекрёстке?"
             },
             {
-              "text": "**Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "**Jahrelanger Wassermangel hatte zu erheblichen Ernteausfällen geführt.**",
+              "translation_ru": "Многолетняя нехватка воды привела к значительным потерям урожая."
             },
             {
-              "text": "**Die Entscheidung führte zu einem transparenteren Verfahren in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "Решение привело к более прозрачному процессу в ситуации, где участники ждали объяснения."
+              "text": "**Die Einführung eines Pfandsystems hat zu einem Rückgang der Abfallmenge geführt.**",
+              "translation_ru": "Введение залоговой системы привело к сокращению количества отходов."
             }
           ]
         }
       ],
       "formulas": [
-        "The decision resulted in a more transparent process [the team was reviewing the new policy]",
-        "Die Entscheidung führte zu einem transparenteren Verfahren [das Team die neue Regelung prüfte]"
+        "[Cause] result(s)/resulted in [outcome: noun / V-ing].",
+        "[Ursache] führt/führte zu [Folge im Dativ]."
       ],
       "gen": {
         "status": "curated",

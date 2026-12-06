@@ -6,85 +6,85 @@
       "id": "FUNRSK001",
       "group_id": "RSK",
       "set_id": "RSK",
-      "title_ru": "Есть риск, что команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «риск и меры предосторожности» в живом контексте.",
+      "title_ru": "Обозначить возможный нежелательный исход",
+      "metaphor_ru": "There is a risk that и es besteht das Risiko, dass вводят возможное нежелательное событие, а не установленный факт. Меняйте степень риска, время и модальность; в немецком придаточном с dass спрягаемый глагол стоит в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "There is a risk that [the team needs another day to decide].",
-          "example": "There is a risk that the team needs another day to decide.",
-          "translation": "Есть риск, что команде нужен ещё день для решения.",
+          "formula": "There is/was/may be a risk that [subject + finite verb]. / There is [little / considerable] risk that [clause]. / Is there a risk that [clause]?",
+          "example": "There is a risk that the damp will spread to the adjoining room if we leave the leak unattended.",
+          "translation": "Есть риск, что сырость распространится на соседнюю комнату, если не устранить протечку.",
           "examples": [
             {
-              "text": "**There is a risk that the team needs another day to decide.**",
-              "translation_ru": "Есть риск, что команде нужен ещё день для решения."
+              "text": "**There is a risk that the damp will spread to the adjoining room if we leave the leak unattended.**",
+              "translation_ru": "Есть риск, что сырость распространится на соседнюю комнату, если не устранить протечку."
             },
             {
-              "text": "**There is a risk that the revised plan has not been shared yet.**",
-              "translation_ru": "Есть риск, что обновлённым планом ещё не поделились."
+              "text": "**There was a real risk that the witness would be identified from the published details.**",
+              "translation_ru": "Существовал реальный риск, что по опубликованным подробностям установят личность свидетеля."
             },
             {
-              "text": "**There is a risk that we should compare the two options.**",
-              "translation_ru": "Есть риск, что нам следует сравнить два варианта."
+              "text": "**There may be a risk that children mistake the detergent capsules for sweets.**",
+              "translation_ru": "Есть вероятность, что дети примут капсулы для стирки за конфеты."
             },
             {
-              "text": "**There is a risk that the client asked for more detail.**",
-              "translation_ru": "Есть риск, что клиент попросил больше деталей."
+              "text": "**Is there a risk that the update will overwrite our custom settings?**",
+              "translation_ru": "Есть ли риск, что обновление перезапишет наши пользовательские настройки?"
             },
             {
-              "text": "**There is a risk that the pilot may continue next month.**",
-              "translation_ru": "Есть риск, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**There is little risk that the seedlings will dry out in the shade.**",
+              "translation_ru": "В тени риск пересыхания рассады невелик."
             },
             {
-              "text": "**There is a risk that the data need another check.**",
-              "translation_ru": "Есть риск, что данные нужно проверить ещё раз."
+              "text": "**There is a risk that people will interpret your silence as consent.**",
+              "translation_ru": "Есть риск, что люди истолкуют твоё молчание как согласие."
             },
             {
-              "text": "**There is a risk that the meeting was moved.**",
-              "translation_ru": "Есть риск, что встречу перенесли."
+              "text": "**There was a risk that the last train might leave before the concert ended.**",
+              "translation_ru": "Был риск, что последний поезд уйдёт до окончания концерта."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Es besteht das Risiko, dass [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Es besteht das Risiko, dass das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Есть риск, что команде нужен ещё день для решения.",
+          "formula": "Es besteht/bestand das Risiko, dass [Subjekt ... Verb am Ende]. / Es besteht ein [Adjektiv] Risiko, dass [Nebensatz]. / Es könnte das Risiko bestehen, dass [Nebensatz].",
+          "example": "Es besteht das Risiko, dass sich der Schimmel hinter den Möbeln weiter ausbreitet.",
+          "translation": "Есть риск, что плесень за мебелью продолжит распространяться.",
           "examples": [
             {
-              "text": "**Es besteht das Risiko, dass das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Есть риск, что команде нужен ещё день для решения."
+              "text": "**Es besteht das Risiko, dass sich der Schimmel hinter den Möbeln weiter ausbreitet.**",
+              "translation_ru": "Есть риск, что плесень за мебелью продолжит распространяться."
             },
             {
-              "text": "**Es besteht das Risiko, dass der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Есть риск, что обновлённым планом ещё не поделились."
+              "text": "**Es bestand ein erhebliches Risiko, dass die vertraulichen Angaben an die Öffentlichkeit gelangen würden.**",
+              "translation_ru": "Существовал значительный риск, что конфиденциальные сведения станут общедоступными."
             },
             {
-              "text": "**Es besteht das Risiko, dass wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Есть риск, что нам следует сравнить два варианта."
+              "text": "**Ohne eine klare Kennzeichnung könnte das Risiko bestehen, dass Fahrgäste am falschen Bahnsteig warten.**",
+              "translation_ru": "Без понятных указателей есть риск, что пассажиры будут ждать не на той платформе."
             },
             {
-              "text": "**Es besteht das Risiko, dass der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Есть риск, что клиент попросил больше деталей."
+              "text": "**Besteht das Risiko, dass beim Zurücksetzen des Geräts persönliche Daten verloren gehen?**",
+              "translation_ru": "Есть ли риск, что при сбросе устройства будут потеряны личные данные?"
             },
             {
-              "text": "**Es besteht das Risiko, dass das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Есть риск, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**Bei kühler Lagerung besteht nur ein geringes Risiko, dass die Schokolade schmilzt.**",
+              "translation_ru": "При хранении в прохладном месте риск того, что шоколад растает, невелик."
             },
             {
-              "text": "**Es besteht das Risiko, dass die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Есть риск, что данные нужно проверить ещё раз."
+              "text": "**Es besteht das Risiko, dass die Kinder die Kritik als persönliche Ablehnung auffassen.**",
+              "translation_ru": "Есть риск, что дети воспримут критику как отвержение их самих."
             },
             {
-              "text": "**Es besteht das Risiko, dass die Sitzung verschoben wurde.**",
-              "translation_ru": "Есть риск, что встречу перенесли."
+              "text": "**Es bestand das Risiko, dass die Fähre wegen des dichten Nebels ausfallen würde.**",
+              "translation_ru": "Был риск, что рейс парома отменят из-за густого тумана."
             }
           ]
         }
       ],
       "formulas": [
-        "There is a risk that [the team needs another day to decide].",
-        "Es besteht das Risiko, dass [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "There is/was/may be a risk that [subject + finite verb]. / There is [little / considerable] risk that [clause]. / Is there a risk that [clause]?",
+        "Es besteht/bestand das Risiko, dass [Subjekt ... Verb am Ende]. / Es besteht ein [Adjektiv] Risiko, dass [Nebensatz]. / Es könnte das Risiko bestehen, dass [Nebensatz]."
       ],
       "gen": {
         "status": "curated",
@@ -291,85 +291,85 @@
       "id": "FUNRSK031",
       "group_id": "RSK",
       "set_id": "RSK",
-      "title_ru": "План действий на случай непредвиденных обстоятельств нужен, если команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «риск и меры предосторожности» в живом контексте.",
+      "title_ru": "Обосновать необходимость запасного плана",
+      "metaphor_ru": "Условие с if или wenn объясняет, почему заранее нужен запасной план, а не просто констатирует риск. Для обычной возможной ситуации выбирайте настоящее время в английском if-придаточном, а в немецком ставьте спрягаемый глагол в конец придаточного. Contingency plan не обязательно аварийный план: в быту часто уместен запасной вариант.",
       "langs": [
         {
           "lang": "en",
-          "formula": "A contingency plan is needed if [the team needs another day to decide].",
-          "example": "A contingency plan is needed if the team needs another day to decide.",
-          "translation": "План действий на случай непредвиденных обстоятельств нужен, если команде нужен ещё день для решения.",
+          "formula": "If [condition], [subject] need(s)/will need/may need a contingency plan. / [Subject] need(s) a contingency plan if [condition].",
+          "example": "If the ferry is our only way off the island, we'll need a contingency plan.",
+          "translation": "Если паром — наш единственный способ покинуть остров, нам понадобится запасной план.",
           "examples": [
             {
-              "text": "**A contingency plan is needed if the team needs another day to decide.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если команде нужен ещё день для решения."
+              "text": "**If the ferry is our only way off the island, we'll need a contingency plan.**",
+              "translation_ru": "Если паром — наш единственный способ покинуть остров, нам понадобится запасной план."
             },
             {
-              "text": "**A contingency plan is needed if the revised plan has not been shared yet.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если обновлённым планом ещё не поделились."
+              "text": "**The school needs a contingency plan if the heating system cannot be repaired before winter.**",
+              "translation_ru": "Школе нужен запасной план, если отопление не удастся починить до зимы."
             },
             {
-              "text": "**A contingency plan is needed if we should compare the two options.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если нам следует сравнить два варианта."
+              "text": "**If the outdoor venue has no shelter, do we need a contingency plan for heavy rain?**",
+              "translation_ru": "Если на площадке под открытым небом нет укрытия, нужен ли нам запасной план на случай сильного дождя?"
             },
             {
-              "text": "**A contingency plan is needed if the client asked for more detail.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если клиент попросил больше деталей."
+              "text": "**We don't need a separate contingency plan if the existing backup procedure covers this scenario.**",
+              "translation_ru": "Нам не нужен отдельный запасной план, если действующая резервная процедура уже предусматривает этот сценарий."
             },
             {
-              "text": "**A contingency plan is needed if the pilot may continue next month.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**If nobody else is trained to operate the equipment, the workshop will need a contingency plan for staff absences.**",
+              "translation_ru": "Если никто другой не обучен работе с оборудованием, мастерской понадобится план на случай отсутствия сотрудников."
             },
             {
-              "text": "**A contingency plan is needed if the data need another check.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если данные нужно проверить ещё раз."
+              "text": "**If your internet connection is unreliable, you may need a contingency plan for the remote exam.**",
+              "translation_ru": "Если у тебя нестабильное интернет-соединение, может понадобиться запасной план для дистанционного экзамена."
             },
             {
-              "text": "**A contingency plan is needed if the meeting was moved.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если встречу перенесли."
+              "text": "**The festival organisers need a contingency plan if the main performer has to withdraw at short notice.**",
+              "translation_ru": "Организаторам фестиваля нужен запасной план, если главный артист будет вынужден отказаться от выступления в последний момент."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Ein Notfallplan wird benötigt, wenn [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Ein Notfallplan wird benötigt, wenn das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "План действий на случай непредвиденных обстоятельств нужен, если команде нужен ещё день для решения.",
+          "formula": "Wenn [Bedingung, Verb am Ende], braucht [Subjekt] einen Notfallplan / einen Plan B. / [Subjekt] braucht einen Notfallplan, wenn [Bedingung].",
+          "example": "Wenn die einzige Zufahrtsstraße im Winter gesperrt werden kann, brauchen wir einen Notfallplan.",
+          "translation": "Если единственную подъездную дорогу зимой могут перекрыть, нам нужен план на непредвиденный случай.",
           "examples": [
             {
-              "text": "**Ein Notfallplan wird benötigt, wenn das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если команде нужен ещё день для решения."
+              "text": "**Wenn die einzige Zufahrtsstraße im Winter gesperrt werden kann, brauchen wir einen Notfallplan.**",
+              "translation_ru": "Если единственную подъездную дорогу зимой могут перекрыть, нам нужен план на непредвиденный случай."
             },
             {
-              "text": "**Ein Notfallplan wird benötigt, wenn der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если обновлённым планом ещё не поделились."
+              "text": "**Die Kita braucht einen Plan B, wenn der geplante Ausflug bei schlechtem Wetter nicht stattfinden kann.**",
+              "translation_ru": "Детскому саду нужен запасной вариант, если из-за плохой погоды запланированная прогулка не состоится."
             },
             {
-              "text": "**Ein Notfallplan wird benötigt, wenn wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если нам следует сравнить два варианта."
+              "text": "**Wenn der Aufzug längere Zeit außer Betrieb sein könnte, brauchen die Bewohner einen Notfallplan für Menschen mit eingeschränkter Mobilität.**",
+              "translation_ru": "Если лифт может надолго выйти из строя, жильцам нужен план помощи людям с ограниченной подвижностью."
             },
             {
-              "text": "**Ein Notfallplan wird benötigt, wenn der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если клиент попросил больше деталей."
+              "text": "**Brauchen wir wirklich einen zusätzlichen Notfallplan, wenn der vorhandene bereits alle relevanten Fälle abdeckt?**",
+              "translation_ru": "Действительно ли нам нужен дополнительный план на случай ЧП, если существующий уже охватывает все существенные ситуации?"
             },
             {
-              "text": "**Ein Notfallplan wird benötigt, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**Wenn du kurz vor der Prüfung umziehen musst, brauchst du einen Plan B für deine Lernzeiten.**",
+              "translation_ru": "Если тебе придётся переезжать незадолго до экзамена, нужен запасной вариант организации занятий."
             },
             {
-              "text": "**Ein Notfallplan wird benötigt, wenn die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если данные нужно проверить ещё раз."
+              "text": "**Der Veranstalter braucht einen Plan B, wenn die Dolmetscherin nicht rechtzeitig anreisen kann.**",
+              "translation_ru": "Организатору нужен запасной вариант, если переводчица не сможет приехать вовремя."
             },
             {
-              "text": "**Ein Notfallplan wird benötigt, wenn die Sitzung verschoben wurde.**",
-              "translation_ru": "План действий на случай непредвиденных обстоятельств нужен, если встречу перенесли."
+              "text": "**Wenn bei einem Stromausfall die Kühlung nicht gewährleistet ist, braucht die Apotheke einen Notfallplan für temperaturempfindliche Medikamente.**",
+              "translation_ru": "Если при отключении электричества охлаждение не гарантировано, аптеке нужен план на случай ЧП для препаратов, чувствительных к температуре."
             }
           ]
         }
       ],
       "formulas": [
-        "A contingency plan is needed if [the team needs another day to decide].",
-        "Ein Notfallplan wird benötigt, wenn [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "If [condition], [subject] need(s)/will need/may need a contingency plan. / [Subject] need(s) a contingency plan if [condition].",
+        "Wenn [Bedingung, Verb am Ende], braucht [Subjekt] einen Notfallplan / einen Plan B. / [Subjekt] braucht einen Notfallplan, wenn [Bedingung]."
       ],
       "gen": {
         "status": "curated",
