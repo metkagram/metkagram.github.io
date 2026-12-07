@@ -6,85 +6,85 @@
       "id": "FUNRQT001",
       "group_id": "RQT",
       "set_id": "RQT",
-      "title_ru": "Не могли бы вы подтвердить, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: использовать функцию «просьбы и дальнейшие действия» в живом контексте.",
+      "title_ru": "Запросить подтверждение факта",
+      "metaphor_ru": "Confirm whether и bestätigen, ob запрашивают проверку открытого вопроса; confirm that и bestätigen, dass предполагают конкретный факт, который нужно подтвердить. Используйте косвенный порядок слов в английском и конечную позицию спрягаемого глагола в немецком.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Could you confirm whether [the team needs another day to decide]?",
-          "example": "Could you confirm whether the team needs another day to decide?",
-          "translation": "Не могли бы вы подтвердить, команде нужен ещё день для решения?",
+          "formula": "Could / Can [subject] confirm whether [subject + verb]? / Could / Can [subject] confirm that [claim]?",
+          "example": "Could you confirm whether the deposit is refundable if we cancel before Friday?",
+          "translation": "Не могли бы вы уточнить, вернут ли залог, если мы отменим бронирование до пятницы?",
           "examples": [
             {
-              "text": "**Could you confirm whether the team needs another day to decide?**",
-              "translation_ru": "Не могли бы вы подтвердить, команде нужен ещё день для решения?"
+              "text": "**Could you confirm whether the deposit is refundable if we cancel before Friday?**",
+              "translation_ru": "Не могли бы вы уточнить, вернут ли залог, если мы отменим бронирование до пятницы?"
             },
             {
-              "text": "**Could you confirm whether the revised plan has not been shared yet?**",
-              "translation_ru": "Не могли бы вы подтвердить, обновлённым планом ещё не поделились?"
+              "text": "**Can you confirm that the replacement key has been left with the caretaker?**",
+              "translation_ru": "Можете подтвердить, что запасной ключ оставили у смотрителя дома?"
             },
             {
-              "text": "**Could you confirm whether we should compare the two options?**",
-              "translation_ru": "Не могли бы вы подтвердить, нам следует сравнить два варианта?"
+              "text": "**Could the receptionist confirm whether the entrance is accessible without using stairs?**",
+              "translation_ru": "Мог бы администратор подтвердить, можно ли попасть внутрь, не поднимаясь по лестнице?"
             },
             {
-              "text": "**Could you confirm whether the client asked for more detail?**",
-              "translation_ru": "Не могли бы вы подтвердить, клиент попросил больше деталей?"
+              "text": "**Can you confirm whether the original recording still exists?**",
+              "translation_ru": "Можете уточнить, сохранилась ли исходная запись?"
             },
             {
-              "text": "**Could you confirm whether the pilot may continue next month?**",
-              "translation_ru": "Не могли бы вы подтвердить, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Could you confirm that the document contains no personal details before we share it?**",
+              "translation_ru": "Не могли бы вы подтвердить, что в документе нет персональных данных, прежде чем мы им поделимся?"
             },
             {
-              "text": "**Could you confirm whether the data need another check?**",
-              "translation_ru": "Не могли бы вы подтвердить, данные нужно проверить ещё раз?"
+              "text": "**Could the school confirm whether siblings are given priority for admission?**",
+              "translation_ru": "Могла бы школа уточнить, имеют ли братья и сёстры учащихся преимущество при зачислении?"
             },
             {
-              "text": "**Could you confirm whether the meeting was moved?**",
-              "translation_ru": "Не могли бы вы подтвердить, встречу перенесли?"
+              "text": "**Can your colleague confirm that the fault also occurs with the older version of the software?**",
+              "translation_ru": "Может ли ваш коллега подтвердить, что ошибка возникает и в более старой версии программы?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Könnten Sie bestätigen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Könnten Sie bestätigen, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Не могли бы вы подтвердить, команде нужен ещё день для решения?",
+          "formula": "Könnte(n) / Kann / Können [Subjekt] bestätigen, ob [Nebensatz]? / ... bestätigen, dass [Nebensatz]?",
+          "example": "Könnten Sie bestätigen, ob die Anzahlung bei einer Stornierung bis Freitag erstattet wird?",
+          "translation": "Не могли бы вы уточнить, вернут ли предоплату при отмене бронирования до пятницы?",
           "examples": [
             {
-              "text": "**Könnten Sie bestätigen, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Не могли бы вы подтвердить, команде нужен ещё день для решения?"
+              "text": "**Könnten Sie bestätigen, ob die Anzahlung bei einer Stornierung bis Freitag erstattet wird?**",
+              "translation_ru": "Не могли бы вы уточнить, вернут ли предоплату при отмене бронирования до пятницы?"
             },
             {
-              "text": "**Könnten Sie bestätigen, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Не могли бы вы подтвердить, обновлённым планом ещё не поделились?"
+              "text": "**Kannst du bestätigen, dass der Ersatzschlüssel beim Hausmeister hinterlegt wurde?**",
+              "translation_ru": "Можешь подтвердить, что запасной ключ оставили у смотрителя дома?"
             },
             {
-              "text": "**Könnten Sie bestätigen, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Не могли бы вы подтвердить, нам следует сравнить два варианта?"
+              "text": "**Können Sie bestätigen, dass der Eingang stufenlos zugänglich ist?**",
+              "translation_ru": "Можете подтвердить, что у входа нет ступенек и он доступен?"
             },
             {
-              "text": "**Könnten Sie bestätigen, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Не могли бы вы подтвердить, клиент попросил больше деталей?"
+              "text": "**Könntest du bestätigen, ob die Originalaufnahme noch vorhanden ist?**",
+              "translation_ru": "Не мог бы ты уточнить, сохранилась ли исходная запись?"
             },
             {
-              "text": "**Könnten Sie bestätigen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Не могли бы вы подтвердить, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Können Sie bestätigen, dass die Datei keine personenbezogenen Daten enthält?**",
+              "translation_ru": "Можете подтвердить, что файл не содержит персональных данных?"
             },
             {
-              "text": "**Könnten Sie bestätigen, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Не могли бы вы подтвердить, данные нужно проверить ещё раз?"
+              "text": "**Könnte die Schule bestätigen, ob Geschwisterkinder bei der Aufnahme bevorzugt werden?**",
+              "translation_ru": "Могла бы школа уточнить, имеют ли братья и сёстры учащихся преимущество при зачислении?"
             },
             {
-              "text": "**Könnten Sie bestätigen, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "Не могли бы вы подтвердить, встречу перенесли?"
+              "text": "**Kann dein Kollege bestätigen, dass der Fehler auch mit der älteren Programmversion auftritt?**",
+              "translation_ru": "Может ли твой коллега подтвердить, что ошибка возникает и в более старой версии программы?"
             }
           ]
         }
       ],
       "formulas": [
-        "Could you confirm whether [the team needs another day to decide]?",
-        "Könnten Sie bestätigen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Could / Can [subject] confirm whether [subject + verb]? / Could / Can [subject] confirm that [claim]?",
+        "Könnte(n) / Kann / Können [Subjekt] bestätigen, ob [Nebensatz]? / ... bestätigen, dass [Nebensatz]?"
       ],
       "gen": {
         "status": "curated",

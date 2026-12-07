@@ -5,85 +5,85 @@
     {
       "id": "PAS001",
       "group_id": "PAS",
-      "title_ru": "Было решено / Было согласовано, что…",
-      "metaphor_ru": "Как печать на документе — никто не видит, кто её поставил, но решение уже официально зафиксировано. Откатить назад нельзя.",
+      "title_ru": "Сообщить о принятом решении без указания исполнителя",
+      "metaphor_ru": "Безличный пассив выдвигает на первый план решение или договорённость, а не того, кто их принял. После decided/agreed можно употребить that-придаточное или инфинитив с to; немецкие соответствия — dass-придаточное и инфинитив с zu. Решение не обязательно необратимо.",
       "langs": [
         {
           "lang": "en",
-          "formula": "It was decided/agreed (that) + subject + verb",
-          "example": "It was decided that the strategy meeting would take place in June.",
-          "translation": "Поставили печать: стратегическая встреча пройдёт в июне.",
+          "formula": "It was / has been decided or agreed that [clause] / to [verb]. / Was it decided or agreed to [verb]?",
+          "example": "It was agreed that residents would have access to the courtyard during the repairs.",
+          "translation": "Договорились, что жильцы смогут пользоваться двором во время ремонта.",
           "examples": [
             {
-              "text": "It was **agreed** to **cancel** the **event**.",
-              "translation_ru": "Было согласовано отменить мероприятие."
+              "text": "**It was agreed that residents would have access to the courtyard during the repairs.**",
+              "translation_ru": "Договорились, что жильцы смогут пользоваться двором во время ремонта."
             },
             {
-              "text": "Was it **decided** to **hire** more **staff**?",
-              "translation_ru": "Было ли решено нанять больше сотрудников?"
+              "text": "**It was decided to leave the fallen tree in place as a habitat for insects.**",
+              "translation_ru": "Решили оставить упавшее дерево на месте, чтобы оно служило средой обитания для насекомых."
             },
             {
-              "text": "It was **agreed** that **you** should **lead** the **team**.",
-              "translation_ru": "Было согласовано, что ты должен возглавить команду."
+              "text": "**Was it agreed to reimburse volunteers for their travel expenses?**",
+              "translation_ru": "Договорились ли возместить волонтёрам расходы на дорогу?"
             },
             {
-              "text": "It was **decided** not to **proceed** with the **merger**.",
-              "translation_ru": "Было решено не продолжать слияние."
+              "text": "**It has been decided that the archive will remain closed until the damaged documents are dry.**",
+              "translation_ru": "Принято решение не открывать архив, пока повреждённые документы не высохнут."
             },
             {
-              "text": "Was it **agreed** to **extend** the **deadline**?",
-              "translation_ru": "Было ли согласовано продлить срок?"
+              "text": "**It was agreed not to publish the interview without the participant's consent.**",
+              "translation_ru": "Договорились не публиковать интервью без согласия участника."
             },
             {
-              "text": "It was **decided** that **he** will **attend** the **conference**.",
-              "translation_ru": "Было решено, что он посетит конференцию."
+              "text": "**It was decided that each child could choose which book to discuss.**",
+              "translation_ru": "Решили, что каждый ребёнок сможет сам выбрать книгу для обсуждения."
             },
             {
-              "text": "It was **agreed** to **postpone** the **meeting**.",
-              "translation_ru": "Было согласовано отложить встречу."
+              "text": "**It was agreed to restore the previous settings if the update caused further outages.**",
+              "translation_ru": "Договорились восстановить прежние настройки, если обновление вызовет новые сбои."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Es wurde beschlossen/vereinbart, dass + Nebensatz",
-          "example": "Es wurde beschlossen, dass das Strategiemeeting im Juni stattfinden wird.",
-          "translation": "Решили официально: стратегическая встреча будет в июне.",
+          "formula": "Es wurde / ist beschlossen oder vereinbart (worden), dass [Nebensatz] / [zu + Infinitiv]. / Wurde vereinbart, [zu + Infinitiv]?",
+          "example": "Es wurde vereinbart, dass die Bewohner den Innenhof während der Bauarbeiten nutzen dürfen.",
+          "translation": "Договорились, что жильцы смогут пользоваться двором во время строительных работ.",
           "examples": [
             {
-              "text": "Es wurde **vereinbart**, die **Veranstaltung** zu **stornieren**.",
-              "translation_ru": "Было согласовано отменить мероприятие."
+              "text": "**Es wurde vereinbart, dass die Bewohner den Innenhof während der Bauarbeiten nutzen dürfen.**",
+              "translation_ru": "Договорились, что жильцы смогут пользоваться двором во время строительных работ."
             },
             {
-              "text": "Wurde **beschlossen**, mehr **Personal** einzustellen?",
-              "translation_ru": "Было ли решено нанять больше сотрудников?"
+              "text": "**Es wurde beschlossen, den umgestürzten Baum als Lebensraum für Insekten liegen zu lassen.**",
+              "translation_ru": "Решили оставить упавшее дерево на месте как среду обитания для насекомых."
             },
             {
-              "text": "Es wurde **vereinbart**, dass **du** das **Team** **führst**.",
-              "translation_ru": "Было согласовано, что ты возглавишь команду."
+              "text": "**Wurde vereinbart, den Ehrenamtlichen die Fahrtkosten zu erstatten?**",
+              "translation_ru": "Договорились ли возместить волонтёрам расходы на дорогу?"
             },
             {
-              "text": "Es wurde **beschlossen**, die **Fusion** nicht **fortzusetzen**.",
-              "translation_ru": "Было решено не продолжать слияние."
+              "text": "**Es ist beschlossen worden, dass die Ausstellung erst nach der Sanierung wieder eröffnet wird.**",
+              "translation_ru": "Принято решение вновь открыть выставку только после ремонта."
             },
             {
-              "text": "Wurde **vereinbart**, die **Frist** zu **verlängern**?",
-              "translation_ru": "Было ли согласовано продлить срок?"
+              "text": "**Es wurde vereinbart, keine Tonaufnahmen ohne Einwilligung der Beteiligten zu veröffentlichen.**",
+              "translation_ru": "Договорились не публиковать аудиозаписи без согласия участников."
             },
             {
-              "text": "Es wurde **beschlossen**, dass **er** die **Konferenz** **besucht**.",
-              "translation_ru": "Было решено, что он посетит конференцию."
+              "text": "**Es wurde beschlossen, dass jedes Kind sein eigenes Lesetempo bestimmen darf.**",
+              "translation_ru": "Решили, что каждый ребёнок сможет сам определять свой темп чтения."
             },
             {
-              "text": "Es wurde **vereinbart**, das **Meeting** zu **verschieben**.",
-              "translation_ru": "Было согласовано отложить встречу."
+              "text": "**Es wurde vereinbart, bei weiteren Störungen auf die vorherige Version zurückzugehen.**",
+              "translation_ru": "Договорились вернуться к предыдущей версии в случае новых сбоев."
             }
           ]
         }
       ],
       "formulas": [
-        "It was decided/agreed (that) + subject + verb",
-        "Es wurde beschlossen/vereinbart, dass + Nebensatz"
+        "It was / has been decided or agreed that [clause] / to [verb]. / Was it decided or agreed to [verb]?",
+        "Es wurde / ist beschlossen oder vereinbart (worden), dass [Nebensatz] / [zu + Infinitiv]. / Wurde vereinbart, [zu + Infinitiv]?"
       ],
       "gen": {
         "status": "generated",
