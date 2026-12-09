@@ -102,11 +102,11 @@
       "group_id": "FBK",
       "set_id": "FBK",
       "title_ru": "Назвать аспект, который стоит улучшить",
-      "metaphor_ru": "Конструкция позволяет дать предметную обратную связь, не оценивая человека целиком. После is в английском назовите аспект существительным или оборотом с формой на -ing; выражение for improvement устойчиво. Немецкое bei требует дательного падежа; Verbesserungsbedarf besteht bei подходит для нейтральной деловой и учебной обратной связи. Отличайте обозначение области улучшения от предложения конкретного исправления.",
+      "metaphor_ru": "Конструкция позволяет дать предметную обратную связь, не оценивая человека целиком. После is в английском назовите аспект существительным, оборотом с формой на -ing или придаточным с how; выражение for improvement устойчиво. Немецкое bei требует дательного падежа; Verbesserungsbedarf besteht bei подходит для нейтральной деловой и учебной обратной связи. Отличайте обозначение области улучшения от предложения конкретного исправления.",
       "langs": [
         {
           "lang": "en",
-          "formula": "One area for improvement is [noun phrase / gerund phrase].",
+          "formula": "One area for improvement (in [work]) is [noun phrase / -ing clause / how-clause].",
           "example": "One area for improvement is the way we welcome newcomers to the club.",
           "translation": "Один из аспектов, который стоит улучшить, — то, как мы принимаем новых участников клуба.",
           "examples": [
@@ -123,8 +123,8 @@
               "translation_ru": "В твоём эссе стоит, в частности, улучшить переход между двумя противоположными аргументами."
             },
             {
-              "text": "**One area for improvement is the storage of cleaning products within reach of children.**",
-              "translation_ru": "Один из аспектов, который стоит улучшить, — хранение чистящих средств там, где до них могут добраться дети."
+              "text": "**One area for improvement is the safe storage of household cleaning products.**",
+              "translation_ru": "Один из аспектов, который стоит улучшить, — безопасное хранение бытовых чистящих средств."
             },
             {
               "text": "**One area for improvement is handling unexpected interruptions during the recording.**",
@@ -178,7 +178,7 @@
         }
       ],
       "formulas": [
-        "One area for improvement is [noun phrase / gerund phrase].",
+        "One area for improvement (in [work]) is [noun phrase / -ing clause / how-clause].",
         "Verbesserungsbedarf besteht bei [Dativ]. / Bei [Dativ] besteht noch Verbesserungsbedarf."
       ],
       "gen": {
