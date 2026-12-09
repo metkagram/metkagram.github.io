@@ -101,85 +101,85 @@
       "id": "QSTQPUR011",
       "group_id": "QPUR",
       "set_id": "QPUR",
-      "title_ru": "Почему нам может быть важно знать, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Почему нам может быть важно знать, команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Спросить, зачем нужна информация",
+      "metaphor_ru": "Вопрос выясняет, какую практическую пользу даст знание некоторого факта, а не сам факт. Английское might смягчает вопрос, после whether используется прямой порядок слов без вопросительной инверсии. В немецком ob вводит косвенный вопрос с глаголом в конце; конструкция für jemanden wichtig sein требует винительного падежа после für.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Why might we want to know whether [the team needs another day to decide]?",
-          "example": "Why might we want to know whether the team needs another day to decide?",
-          "translation": "Почему нам может быть важно знать, команде нужен ещё день для решения?",
+          "formula": "Why might [subject] want to know whether [clause]?",
+          "example": "Why might a tenant want to know whether the landlord lives nearby?",
+          "translation": "Зачем арендатору может понадобиться знать, живёт ли арендодатель поблизости?",
           "examples": [
             {
-              "text": "**Why might we want to know whether the team needs another day to decide?**",
-              "translation_ru": "Почему нам может быть важно знать, команде нужен ещё день для решения?"
+              "text": "**Why might a tenant want to know whether the landlord lives nearby?**",
+              "translation_ru": "Зачем арендатору может понадобиться знать, живёт ли арендодатель поблизости?"
             },
             {
-              "text": "**Why might we want to know whether the revised plan has not been shared yet?**",
-              "translation_ru": "Почему нам может быть важно знать, обновлённым планом ещё не поделились?"
+              "text": "**Why might we want to know whether the survey included people without internet access?**",
+              "translation_ru": "Зачем нам может понадобиться знать, участвовали ли в опросе люди без доступа к интернету?"
             },
             {
-              "text": "**Why might we want to know whether we should compare the two options?**",
-              "translation_ru": "Почему нам может быть важно знать, нам следует сравнить два варианта?"
+              "text": "**Why might a coach want to know whether an athlete has fully recovered from an injury?**",
+              "translation_ru": "Зачем тренеру может понадобиться знать, полностью ли спортсмен восстановился после травмы?"
             },
             {
-              "text": "**Why might we want to know whether the client asked for more detail?**",
-              "translation_ru": "Почему нам может быть важно знать, клиент попросил больше деталей?"
+              "text": "**Why might you want to know whether your password has appeared in a data breach?**",
+              "translation_ru": "Зачем тебе может понадобиться знать, попал ли твой пароль в утечку данных?"
             },
             {
-              "text": "**Why might we want to know whether the pilot may continue next month?**",
-              "translation_ru": "Почему нам может быть важно знать, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Why might a translator want to know whether a remark was meant ironically?**",
+              "translation_ru": "Зачем переводчику может понадобиться знать, была ли реплика ироничной?"
             },
             {
-              "text": "**Why might we want to know whether the data need another check?**",
-              "translation_ru": "Почему нам может быть важно знать, данные нужно проверить ещё раз?"
+              "text": "**Why might parents want to know whether the playground is supervised after school?**",
+              "translation_ru": "Зачем родителям может понадобиться знать, присматривает ли кто-нибудь за площадкой после школы?"
             },
             {
-              "text": "**Why might we want to know whether the meeting was moved?**",
-              "translation_ru": "Почему нам может быть важно знать, встречу перенесли?"
+              "text": "**Why might a cook want to know whether the guests have any food allergies?**",
+              "translation_ru": "Зачем повару может понадобиться знать, есть ли у гостей пищевая аллергия?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Warum könnten wir wissen wollen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Warum könnten wir wissen wollen, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Почему нам может быть важно знать, команде нужен ещё день для решения?",
+          "formula": "Warum könnte es für [Akkusativ] wichtig sein, zu wissen, ob [Nebensatz]? / Warum ist es für [Akkusativ] wichtig, zu wissen, ob [Nebensatz]?",
+          "example": "Warum könnte es für Käufer wichtig sein, zu wissen, ob das Haus unter Denkmalschutz steht?",
+          "translation": "Почему покупателям может быть важно знать, находится ли дом под охраной как памятник архитектуры?",
           "examples": [
             {
-              "text": "**Warum könnten wir wissen wollen, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Почему нам может быть важно знать, команде нужен ещё день для решения?"
+              "text": "**Warum könnte es für Käufer wichtig sein, zu wissen, ob das Haus unter Denkmalschutz steht?**",
+              "translation_ru": "Почему покупателям может быть важно знать, находится ли дом под охраной как памятник архитектуры?"
             },
             {
-              "text": "**Warum könnten wir wissen wollen, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Почему нам может быть важно знать, обновлённым планом ещё не поделились?"
+              "text": "**Warum ist es für die Ärztin wichtig, zu wissen, ob der Patient das Medikament regelmäßig einnimmt?**",
+              "translation_ru": "Почему врачу важно знать, регулярно ли пациент принимает лекарство?"
             },
             {
-              "text": "**Warum könnten wir wissen wollen, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Почему нам может быть важно знать, нам следует сравнить два варианта?"
+              "text": "**Warum könnte es für uns wichtig sein, zu wissen, ob der Verein auch Nichtmitglieder aufnimmt?**",
+              "translation_ru": "Почему нам может быть важно знать, принимает ли объединение людей, не являющихся его членами?"
             },
             {
-              "text": "**Warum könnten wir wissen wollen, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Почему нам может быть важно знать, клиент попросил больше деталей?"
+              "text": "**Warum ist es für dich wichtig, zu wissen, ob der Kurs als Bildungsurlaub anerkannt wird?**",
+              "translation_ru": "Почему тебе важно знать, признаётся ли курс основанием для учебного отпуска?"
             },
             {
-              "text": "**Warum könnten wir wissen wollen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Почему нам может быть важно знать, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Warum könnte es für die Redaktion wichtig sein, zu wissen, ob das Foto nachträglich bearbeitet wurde?**",
+              "translation_ru": "Почему редакции может быть важно знать, редактировалась ли фотография после съёмки?"
             },
             {
-              "text": "**Warum könnten wir wissen wollen, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Почему нам может быть важно знать, данные нужно проверить ещё раз?"
+              "text": "**Warum ist es für Pendler wichtig, zu wissen, ob die Monatskarte auch im Nachtbus gilt?**",
+              "translation_ru": "Почему пассажирам, регулярно ездящим на работу, важно знать, действует ли месячный проездной и в ночном автобусе?"
             },
             {
-              "text": "**Warum könnten wir wissen wollen, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "Почему нам может быть важно знать, встречу перенесли?"
+              "text": "**Warum könnte es für die Entwickler wichtig sein, zu wissen, ob die Anwendung ohne Netzverbindung funktioniert?**",
+              "translation_ru": "Почему разработчикам может быть важно знать, работает ли приложение без подключения к сети?"
             }
           ]
         }
       ],
       "formulas": [
-        "Why might we want to know whether [the team needs another day to decide]?",
-        "Warum könnten wir wissen wollen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Why might [subject] want to know whether [clause]?",
+        "Warum könnte es für [Akkusativ] wichtig sein, zu wissen, ob [Nebensatz]? / Warum ist es für [Akkusativ] wichtig, zu wissen, ob [Nebensatz]?"
       ],
       "gen": {
         "status": "curated",
