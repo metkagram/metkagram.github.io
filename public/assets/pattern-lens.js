@@ -69,6 +69,7 @@ if (dataNode && root) {
 
   const literalSegments = (formula = "") => {
     const stop = new Set(reasoningRules?.stop_segments || []);
+    const seen = new Set();
     return String(formula)
       .replaceAll("**", "")
       .split(/\[[^\]]+\]|\{[^}]+\}|<[^>]+>/g)
@@ -79,8 +80,19 @@ if (dataNode && root) {
         .trim())
       .filter((part) => {
         const normalized = normalize(part);
-        return normalized && !stop.has(normalized) && /[\p{L}\p{N}]/u.test(normalized);
+        // Formula notation and repeated alternatives are not independent cues.
+        if (normalized.length < 2 || stop.has(normalized) || seen.has(normalized) || !/[\p{L}\p{N}]/u.test(normalized)) return false;
+        seen.add(normalized);
+        return true;
       });
+  };
+
+  // Keep lexical boundaries aligned with the build-time Lens ranker.
+  const literalPattern = (segment, flags = "u") => {
+    const escaped = normalize(segment)
+      .replace(/[.*+?^$(){}|[\]\\]/g, "\\$&")
+      .replaceAll(" ", "\\s+");
+    return new RegExp("(?<![\\p{L}\\p{M}\\p{N}_])" + escaped + "(?![\\p{L}\\p{M}\\p{N}_])", flags);
   };
 
   const recordFor = (pattern) => pattern.langs.find((item) => item.lang === language);
@@ -133,7 +145,7 @@ if (dataNode && root) {
         const lang = recordFor(pattern);
         if (!lang) return null;
         const segments = literalSegments(lang.formula);
-        const hits = segments.filter((segment) => normalizedText.includes(normalize(segment)));
+        const hits = segments.filter((segment) => literalPattern(segment).test(normalizedText));
         const examples = [lang.example, ...(lang.examples || []).map((item) => item.text)].filter(Boolean);
         const exampleMatch = examples.some((example) => {
           const normalized = normalize(example);
@@ -167,16 +179,12 @@ if (dataNode && root) {
     if (!hits.length) return `<p class="lens-annotated-sentence">${escapeHtml(input)}</p>`;
     const ordered = [...hits].sort((a, b) => b.length - a.length);
     const ranges = [];
-    const lower = input.toLocaleLowerCase();
+    const source = input.replace(/[’‘]/g, "'");
     for (const hit of ordered) {
-      const needle = hit.toLocaleLowerCase();
-      let from = 0;
-      while (from < lower.length) {
-        const index = lower.indexOf(needle, from);
-        if (index < 0) break;
-        const end = index + needle.length;
+      for (const match of source.matchAll(literalPattern(hit, "giu"))) {
+        const index = match.index;
+        const end = index + match[0].length;
         if (!ranges.some((range) => index < range.end && end > range.start)) ranges.push({ start: index, end });
-        from = end;
       }
     }
     ranges.sort((a, b) => a.start - b.start);
