@@ -378,85 +378,85 @@
       "id": "GRMREL021",
       "group_id": "REL",
       "set_id": "REL",
-      "title_ru": "Это принцип, по которому мы оцениваем варианты",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «это принцип, по которому мы оцениваем варианты» в живом контексте.",
+      "title_ru": "Относительное придаточное с предлогом",
+      "metaphor_ru": "В английском предлог может стоять перед which (более формальный регистр); в немецком он ставится перед относительным местоимением, падеж которого определяет предлог, а род и число — определяемое существительное. Глагол немецкого придаточного стоит в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "This is the principle by which we assess the options [the team was reviewing the new policy]",
-          "example": "This is the principle by which we assess the options in a situation where the team was reviewing the new policy.",
-          "translation": "Это принцип, по которому мы оцениваем варианты в ситуации, где команда проверяла новую политику.",
+          "formula": "[noun phrase] + [preposition] which [subject + verb ...]",
+          "example": "We need a clear standard against which we can assess the quality of the repairs.",
+          "translation": "Нам нужен чёткий стандарт, по которому можно оценить качество ремонта.",
           "examples": [
             {
-              "text": "**This is the principle by which we assess the options in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где команда проверяла новую политику."
+              "text": "We need a clear standard against which we can assess the quality of the repairs.",
+              "translation_ru": "Нам нужен чёткий стандарт, по которому можно оценить качество ремонта."
             },
             {
-              "text": "**This is the principle by which we assess the options in a situation where the partners needed a clear decision.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где партнёрам требовалось ясное решение."
+              "text": "The narrow path along which we walked was lined with chestnut trees.",
+              "translation_ru": "Узкая тропинка, по которой мы шли, была обсажена каштанами."
             },
             {
-              "text": "**This is the principle by which we assess the options in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "Nobody explained the circumstances under which the permit could be withdrawn.",
+              "translation_ru": "Никто не объяснил, при каких обстоятельствах разрешение могут отозвать."
             },
             {
-              "text": "**This is the principle by which we assess the options in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где доступные данные всё ещё были неполными."
+              "text": "She showed me the instrument with which she measures humidity in the cellar.",
+              "translation_ru": "Она показала мне прибор, которым измеряет влажность в подвале."
             },
             {
-              "text": "**This is the principle by which we assess the options in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где расписание изменили в последний момент."
+              "text": "The village in which my grandparents grew up no longer has a school.",
+              "translation_ru": "В деревне, где выросли мои бабушка и дедушка, больше нет школы."
             },
             {
-              "text": "**This is the principle by which we assess the options in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "Is there a limit beyond which further training becomes counterproductive?",
+              "translation_ru": "Есть ли предел, после которого дальнейшие тренировки начинают приносить вред?"
             },
             {
-              "text": "**This is the principle by which we assess the options in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где участники ждали объяснения."
+              "text": "They disagreed about the basis on which the scholarship had been awarded.",
+              "translation_ru": "Они разошлись во мнениях о том, на каком основании была присуждена стипендия."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Dies ist der Grundsatz, nach dem wir die Optionen bewerten [das Team die neue Regelung prüfte]",
-          "example": "Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "Это принцип, по которому мы оцениваем варианты в ситуации, где команда проверяла новую политику.",
+          "formula": "[Nomen], [Präposition + Relativpronomen] [Nebensatz mit Verb am Ende], ...",
+          "example": "Uns fehlt ein Maßstab, an dem wir den Erfolg der Maßnahme messen können.",
+          "translation": "Нам не хватает критерия, по которому можно оценить успех этой меры.",
           "examples": [
             {
-              "text": "**Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где команда проверяла новую политику."
+              "text": "Uns fehlt ein Maßstab, an dem wir den Erfolg der Maßnahme messen können.",
+              "translation_ru": "Нам не хватает критерия, по которому можно оценить успех этой меры."
             },
             {
-              "text": "**Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где партнёрам требовалось ясное решение."
+              "text": "Die Brücke, über die früher die Straßenbahn fuhr, wird gerade saniert.",
+              "translation_ru": "Мост, по которому раньше ходил трамвай, сейчас ремонтируют."
             },
             {
-              "text": "**Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "Kennst du die Bedingungen, unter denen der Vermieter die Kaution einbehalten darf?",
+              "translation_ru": "Ты знаешь, при каких условиях арендодатель вправе удержать залог?"
             },
             {
-              "text": "**Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где доступные данные всё ещё были неполными."
+              "text": "Das ist die Zange, mit der ich die verbogenen Drähte zurechtbiege.",
+              "translation_ru": "Вот клещи, которыми я выпрямляю погнутую проволоку."
             },
             {
-              "text": "**Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где расписание изменили в последний момент."
+              "text": "Die Bibliothek, in der ich für das Examen gelernt habe, schließt demnächst.",
+              "translation_ru": "Библиотека, в которой я готовился к экзамену, скоро закроется."
             },
             {
-              "text": "**Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "Der Zeitpunkt, ab dem die neuen Vorschriften gelten, steht noch nicht fest.",
+              "translation_ru": "Дата, с которой начнут действовать новые правила, ещё не определена."
             },
             {
-              "text": "**Dies ist der Grundsatz, nach dem wir die Optionen bewerten in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "Это принцип, по которому мы оцениваем варианты в ситуации, где участники ждали объяснения."
+              "text": "Das sind die Kriterien, nach denen die Jury die Entwürfe beurteilt.",
+              "translation_ru": "Вот критерии, по которым жюри оценивает проекты."
             }
           ]
         }
       ],
       "formulas": [
-        "This is the principle by which we assess the options [the team was reviewing the new policy]",
-        "Dies ist der Grundsatz, nach dem wir die Optionen bewerten [das Team die neue Regelung prüfte]"
+        "[noun phrase] + [preposition] which [subject + verb ...]",
+        "[Nomen], [Präposition + Relativpronomen] [Nebensatz mit Verb am Ende], ..."
       ],
       "gen": {
         "status": "curated",
@@ -473,85 +473,85 @@
       "id": "GRMREL026",
       "group_id": "REL",
       "set_id": "REL",
-      "title_ru": "Команда нашла решение, которое можно быстро внедрить",
-      "metaphor_ru": "Грамматическая задача: выбрать конструкцию «команда нашла решение, которое можно быстро внедрить» в живом контексте.",
+      "title_ru": "Относительное придаточное с модальным глаголом в пассиве",
+      "metaphor_ru": "Конструкция характеризует предмет через действие, которое с ним можно, нужно или нельзя выполнить. В английском после модального глагола используется be и причастие прошедшего времени, в немецком — Partizip II, werden и модальный глагол в конце придаточного.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The team found a solution that could be implemented quickly [the team was reviewing the new policy]",
-          "example": "The team found a solution that could be implemented quickly in a situation where the team was reviewing the new policy.",
-          "translation": "Команда нашла решение, которое можно быстро внедрить в ситуации, где команда проверяла новую политику.",
+          "formula": "[noun] that/which [modal] be [past participle]",
+          "example": "I'd rather buy a jacket that can be repaired than replace it every winter.",
+          "translation": "Я бы предпочёл купить куртку, которую можно починить, а не менять её каждую зиму.",
           "examples": [
             {
-              "text": "**The team found a solution that could be implemented quickly in a situation where the team was reviewing the new policy.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где команда проверяла новую политику."
+              "text": "I'd rather buy a jacket that can be repaired than replace it every winter.",
+              "translation_ru": "Я бы предпочёл купить куртку, которую можно починить, а не менять её каждую зиму."
             },
             {
-              "text": "**The team found a solution that could be implemented quickly in a situation where the partners needed a clear decision.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где партнёрам требовалось ясное решение."
+              "text": "The archive contains letters that must not be published without consent.",
+              "translation_ru": "В архиве хранятся письма, которые нельзя публиковать без согласия."
             },
             {
-              "text": "**The team found a solution that could be implemented quickly in a situation where the pilot was entering its final phase.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "We found a route that could be covered on foot before dark.",
+              "translation_ru": "Мы нашли маршрут, который можно было пройти пешком до темноты."
             },
             {
-              "text": "**The team found a solution that could be implemented quickly in a situation where the available evidence was still incomplete.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где доступные данные всё ещё были неполными."
+              "text": "Is there any evidence that could be independently verified?",
+              "translation_ru": "Есть ли какие-нибудь доказательства, которые можно было бы проверить независимо?"
             },
             {
-              "text": "**The team found a solution that could be implemented quickly in a situation where the timetable had changed at short notice.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где расписание изменили в последний момент."
+              "text": "Please highlight the passages that should be revised before submission.",
+              "translation_ru": "Пожалуйста, выдели фрагменты, которые стоит переработать перед сдачей."
             },
             {
-              "text": "**The team found a solution that could be implemented quickly in a situation where the reviewers were comparing two alternatives.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "The manufacturer recalled batteries that might be damaged during charging.",
+              "translation_ru": "Производитель отозвал аккумуляторы, которые могли повредиться при зарядке."
             },
             {
-              "text": "**The team found a solution that could be implemented quickly in a situation where the participants were waiting for an explanation.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где участники ждали объяснения."
+              "text": "They need a venue that can be reached by public transport after midnight.",
+              "translation_ru": "Им нужна площадка, куда можно добраться на общественном транспорте после полуночи."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Das Team fand eine Lösung, die schnell umgesetzt werden konnte [das Team die neue Regelung prüfte]",
-          "example": "Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem das Team die neue Regelung prüfte.",
-          "translation": "Команда нашла решение, которое можно быстро внедрить в ситуации, где команда проверяла новую политику.",
+          "formula": "[Nomen], [Relativpronomen] [Partizip II] werden [Modalverb], ...",
+          "example": "Ich suche ein Regal, das ohne Spezialwerkzeug aufgebaut werden kann.",
+          "translation": "Я ищу стеллаж, который можно собрать без специальных инструментов.",
           "examples": [
             {
-              "text": "**Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem das Team die neue Regelung prüfte.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где команда проверяла новую политику."
+              "text": "Ich suche ein Regal, das ohne Spezialwerkzeug aufgebaut werden kann.",
+              "translation_ru": "Я ищу стеллаж, который можно собрать без специальных инструментов."
             },
             {
-              "text": "**Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem die Partner eine klare Entscheidung brauchten.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где партнёрам требовалось ясное решение."
+              "text": "Die Unterlagen, die nicht weitergegeben werden dürfen, liegen im Tresor.",
+              "translation_ru": "Документы, которые нельзя передавать другим, лежат в сейфе."
             },
             {
-              "text": "**Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem das Pilotprojekt in seine letzte Phase ging.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где пилотный проект входил в заключительную фазу."
+              "text": "Gab es damals eine Behandlung, die ambulant durchgeführt werden konnte?",
+              "translation_ru": "Существовало ли тогда лечение, которое можно было проводить амбулаторно?"
             },
             {
-              "text": "**Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem die verfügbaren Belege noch unvollständig waren.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где доступные данные всё ещё были неполными."
+              "text": "Wir haben eine Frist vereinbart, die notfalls verlängert werden könnte.",
+              "translation_ru": "Мы согласовали срок, который при необходимости можно было бы продлить."
             },
             {
-              "text": "**Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem der Zeitplan kurzfristig geändert worden war.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где расписание изменили в последний момент."
+              "text": "Markiere bitte alle Stellen, die noch überarbeitet werden müssen.",
+              "translation_ru": "Пожалуйста, отметь все места, которые ещё нужно переработать."
             },
             {
-              "text": "**Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem die Gutachter zwei Alternativen verglichen.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где эксперты сравнивали две альтернативы."
+              "text": "Sie sammelt Stoffreste, die zu Taschen verarbeitet werden können.",
+              "translation_ru": "Она собирает обрезки ткани, из которых можно сшить сумки."
             },
             {
-              "text": "**Das Team fand eine Lösung, die schnell umgesetzt werden konnte in einem Zusammenhang, in dem die Teilnehmenden auf eine Erklärung warteten.**",
-              "translation_ru": "Команда нашла решение, которое можно быстро внедрить в ситуации, где участники ждали объяснения."
+              "text": "Das Museum bewahrt Gemälde auf, die nur bei schwachem Licht ausgestellt werden dürfen.",
+              "translation_ru": "В музее хранятся картины, которые разрешено выставлять только при приглушённом освещении."
             }
           ]
         }
       ],
       "formulas": [
-        "The team found a solution that could be implemented quickly [the team was reviewing the new policy]",
-        "Das Team fand eine Lösung, die schnell umgesetzt werden konnte [das Team die neue Regelung prüfte]"
+        "[noun] that/which [modal] be [past participle]",
+        "[Nomen], [Relativpronomen] [Partizip II] werden [Modalverb], ..."
       ],
       "gen": {
         "status": "curated",

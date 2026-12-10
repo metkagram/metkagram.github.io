@@ -101,85 +101,85 @@
       "id": "FUNPLN011",
       "group_id": "PLN",
       "set_id": "PLN",
-      "title_ru": "Следующий шаг — подтвердить, команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «планирование и расписание» в живом контексте.",
+      "title_ru": "Определить следующий шаг проверки",
+      "metaphor_ru": "Назовите ближайшее действие и сформулируйте вопрос, на который оно должно ответить. После whether/ob употребляется косвенный вопрос: в английском без инверсии подлежащего и вспомогательного глагола; в немецком спрягаемый глагол в конце.",
       "langs": [
         {
           "lang": "en",
-          "formula": "The next step is to confirm whether [the team needs another day to decide].",
-          "example": "The next step is to confirm whether the team needs another day to decide.",
-          "translation": "Следующий шаг — подтвердить, команде нужен ещё день для решения.",
+          "formula": "The next step is/would be to [check/establish] whether [clause].",
+          "example": "The next step is to establish whether the damp patch comes from a leaking pipe.",
+          "translation": "Следующий шаг — выяснить, не связано ли влажное пятно с протечкой трубы.",
           "examples": [
             {
-              "text": "**The next step is to confirm whether the team needs another day to decide.**",
-              "translation_ru": "Следующий шаг — подтвердить, команде нужен ещё день для решения."
+              "text": "The next step is to establish whether the damp patch comes from a leaking pipe.",
+              "translation_ru": "Следующий шаг — выяснить, не связано ли влажное пятно с протечкой трубы."
             },
             {
-              "text": "**The next step is to confirm whether the revised plan has not been shared yet.**",
-              "translation_ru": "Следующий шаг — подтвердить, обновлённым планом ещё не поделились."
+              "text": "Our next step would be to check whether the scholarship covers accommodation.",
+              "translation_ru": "Дальше нам стоило бы проверить, покрывает ли стипендия расходы на жильё."
             },
             {
-              "text": "**The next step is to confirm whether we should compare the two options.**",
-              "translation_ru": "Следующий шаг — подтвердить, нам следует сравнить два варианта."
+              "text": "The next step is to confirm whether the neighbours received the notice.",
+              "translation_ru": "Следующий шаг — убедиться, получили ли соседи уведомление."
             },
             {
-              "text": "**The next step is to confirm whether the client asked for more detail.**",
-              "translation_ru": "Следующий шаг — подтвердить, клиент попросил больше деталей."
+              "text": "The next step would be to find out whether the old recordings can be restored.",
+              "translation_ru": "Дальше следовало бы выяснить, можно ли восстановить старые записи."
             },
             {
-              "text": "**The next step is to confirm whether the pilot may continue next month.**",
-              "translation_ru": "Следующий шаг — подтвердить, пилотный проект может продолжиться в следующем месяце."
+              "text": "The next step is to determine whether the seedlings have survived the frost.",
+              "translation_ru": "Следующий шаг — определить, пережили ли саженцы заморозки."
             },
             {
-              "text": "**The next step is to confirm whether the data need another check.**",
-              "translation_ru": "Следующий шаг — подтвердить, данные нужно проверить ещё раз."
+              "text": "The next step is to verify whether the figures include unpaid invoices.",
+              "translation_ru": "Следующий шаг — проверить, учтены ли в цифрах неоплаченные счета."
             },
             {
-              "text": "**The next step is to confirm whether the meeting was moved.**",
-              "translation_ru": "Следующий шаг — подтвердить, встречу перенесли."
+              "text": "My next step would be to ask whether the course allows late enrolment.",
+              "translation_ru": "Затем я бы спросил, можно ли записаться на курс после начала занятий."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Der nächste Schritt ist zu bestätigen, ob [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Der nächste Schritt ist zu bestätigen, ob das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Следующий шаг — подтвердить, команде нужен ещё день для решения.",
+          "formula": "Der nächste Schritt besteht/bestünde darin, [zu prüfen/zu klären], ob [Nebensatz].",
+          "example": "Der nächste Schritt besteht darin, zu klären, ob der Schaden von der Versicherung übernommen wird.",
+          "translation": "Следующий шаг — выяснить, покроет ли страховая компания ущерб.",
           "examples": [
             {
-              "text": "**Der nächste Schritt ist zu bestätigen, ob das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Следующий шаг — подтвердить, команде нужен ещё день для решения."
+              "text": "Der nächste Schritt besteht darin, zu klären, ob der Schaden von der Versicherung übernommen wird.",
+              "translation_ru": "Следующий шаг — выяснить, покроет ли страховая компания ущерб."
             },
             {
-              "text": "**Der nächste Schritt ist zu bestätigen, ob der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Следующий шаг — подтвердить, обновлённым планом ещё не поделились."
+              "text": "Unser nächster Schritt bestünde darin, zu prüfen, ob die Turnhalle barrierefrei zugänglich ist.",
+              "translation_ru": "Дальше нам стоило бы проверить, доступен ли спортзал для людей с ограниченной мобильностью."
             },
             {
-              "text": "**Der nächste Schritt ist zu bestätigen, ob wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Следующий шаг — подтвердить, нам следует сравнить два варианта."
+              "text": "Der nächste Schritt besteht darin, herauszufinden, ob die Sicherungskopie vollständig ist.",
+              "translation_ru": "Следующий шаг — выяснить, полна ли резервная копия."
             },
             {
-              "text": "**Der nächste Schritt ist zu bestätigen, ob der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Следующий шаг — подтвердить, клиент попросил больше деталей."
+              "text": "Der nächste Schritt bestünde darin, zu ermitteln, ob sich die Wartezeit verkürzen lässt.",
+              "translation_ru": "Дальше следовало бы определить, можно ли сократить время ожидания."
             },
             {
-              "text": "**Der nächste Schritt ist zu bestätigen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Следующий шаг — подтвердить, пилотный проект может продолжиться в следующем месяце."
+              "text": "Der nächste Schritt besteht darin, nachzufragen, ob die Gemeinde noch Freiwillige sucht.",
+              "translation_ru": "Следующий шаг — уточнить, ищет ли муниципалитет ещё добровольцев."
             },
             {
-              "text": "**Der nächste Schritt ist zu bestätigen, ob die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Следующий шаг — подтвердить, данные нужно проверить ещё раз."
+              "text": "Der nächste Schritt besteht darin, zu überprüfen, ob der Messfehler erneut auftritt.",
+              "translation_ru": "Следующий шаг — проверить, повторяется ли ошибка измерения."
             },
             {
-              "text": "**Der nächste Schritt ist zu bestätigen, ob die Sitzung verschoben wurde.**",
-              "translation_ru": "Следующий шаг — подтвердить, встречу перенесли."
+              "text": "Mein nächster Schritt bestünde darin, zu klären, ob ich die Prüfung verschieben darf.",
+              "translation_ru": "Дальше я бы выяснил, разрешено ли мне перенести экзамен."
             }
           ]
         }
       ],
       "formulas": [
-        "The next step is to confirm whether [the team needs another day to decide].",
-        "Der nächste Schritt ist zu bestätigen, ob [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "The next step is/would be to [check/establish] whether [clause].",
+        "Der nächste Schritt besteht/bestünde darin, [zu prüfen/zu klären], ob [Nebensatz]."
       ],
       "gen": {
         "status": "curated",

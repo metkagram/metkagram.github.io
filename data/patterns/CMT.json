@@ -101,85 +101,85 @@
       "id": "FUNCMT011",
       "group_id": "CMT",
       "set_id": "CMT",
-      "title_ru": "Мы обязуемся проверить, команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «обязательства и обещания» в живом контексте.",
+      "title_ru": "Взять обязательство выполнить действие",
+      "metaphor_ru": "В английском commit to требует существительного или формы на -ing, поскольку to здесь предлог. Немецкое sich verpflichten обычно сочетается с инфинитивом с zu. Обороты сильнее обычного намерения и подходят для явных обязательств.",
       "langs": [
         {
           "lang": "en",
-          "formula": "We commit to reviewing whether [the team needs another day to decide].",
-          "example": "We commit to reviewing whether the team needs another day to decide.",
-          "translation": "Мы обязуемся проверить, команде нужен ещё день для решения.",
+          "formula": "[subject] commit(s)/committed to [verb-ing + complement].",
+          "example": "The landlord has committed to replacing the faulty boiler before winter.",
+          "translation": "Арендодатель обязался заменить неисправный котёл до зимы.",
           "examples": [
             {
-              "text": "**We commit to reviewing whether the team needs another day to decide.**",
-              "translation_ru": "Мы обязуемся проверить, команде нужен ещё день для решения."
+              "text": "The landlord has committed to replacing the faulty boiler before winter.",
+              "translation_ru": "Арендодатель обязался заменить неисправный котёл до зимы."
             },
             {
-              "text": "**We commit to reviewing whether the revised plan has not been shared yet.**",
-              "translation_ru": "Мы обязуемся проверить, обновлённым планом ещё не поделились."
+              "text": "We commit to publishing the results even if they contradict our initial hypothesis.",
+              "translation_ru": "Мы обязуемся опубликовать результаты, даже если они противоречат нашей первоначальной гипотезе."
             },
             {
-              "text": "**We commit to reviewing whether we should compare the two options.**",
-              "translation_ru": "Мы обязуемся проверить, нам следует сравнить два варианта."
+              "text": "Both parties committed to settling future disputes through mediation.",
+              "translation_ru": "Обе стороны обязались в дальнейшем урегулировать споры с помощью посредника."
             },
             {
-              "text": "**We commit to reviewing whether the client asked for more detail.**",
-              "translation_ru": "Мы обязуемся проверить, клиент попросил больше деталей."
+              "text": "I have committed to keeping the garden accessible to our elderly neighbours.",
+              "translation_ru": "Я обязался обеспечить пожилым соседям возможность пользоваться садом."
             },
             {
-              "text": "**We commit to reviewing whether the pilot may continue next month.**",
-              "translation_ru": "Мы обязуемся проверить, пилотный проект может продолжиться в следующем месяце."
+              "text": "The association committed to providing interpreters at its public meetings.",
+              "translation_ru": "Ассоциация обязалась предоставлять устных переводчиков на открытых собраниях."
             },
             {
-              "text": "**We commit to reviewing whether the data need another check.**",
-              "translation_ru": "Мы обязуемся проверить, данные нужно проверить ещё раз."
+              "text": "The developers committed to fixing security flaws before adding new features.",
+              "translation_ru": "Разработчики обязались устранять уязвимости до добавления новых функций."
             },
             {
-              "text": "**We commit to reviewing whether the meeting was moved.**",
-              "translation_ru": "Мы обязуемся проверить, встречу перенесли."
+              "text": "She committed to attending every rehearsal unless she was ill.",
+              "translation_ru": "Она обязалась посещать каждую репетицию, если не заболеет."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wir verpflichten uns zu prüfen, ob [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Wir verpflichten uns zu prüfen, ob das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Мы обязуемся проверить, команде нужен ещё день для решения.",
+          "formula": "[Subjekt] verpflichtet/verpflichtete sich, [Infinitiv mit zu].",
+          "example": "Der Vermieter hat sich verpflichtet, die defekte Klingelanlage zu erneuern.",
+          "translation": "Арендодатель обязался заменить неисправную систему звонков.",
           "examples": [
             {
-              "text": "**Wir verpflichten uns zu prüfen, ob das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Мы обязуемся проверить, команде нужен ещё день для решения."
+              "text": "Der Vermieter hat sich verpflichtet, die defekte Klingelanlage zu erneuern.",
+              "translation_ru": "Арендодатель обязался заменить неисправную систему звонков."
             },
             {
-              "text": "**Wir verpflichten uns zu prüfen, ob der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Мы обязуемся проверить, обновлённым планом ещё не поделились."
+              "text": "Wir verpflichten uns, personenbezogene Daten nach Ablauf der Speicherfrist zu löschen.",
+              "translation_ru": "Мы обязуемся удалять персональные данные по истечении срока хранения."
             },
             {
-              "text": "**Wir verpflichten uns zu prüfen, ob wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Мы обязуемся проверить, нам следует сравнить два варианта."
+              "text": "Beide Vereine verpflichteten sich, die Kosten für den Sportplatz zu teilen.",
+              "translation_ru": "Оба клуба обязались разделить расходы на спортивную площадку."
             },
             {
-              "text": "**Wir verpflichten uns zu prüfen, ob der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Мы обязуемся проверить, клиент попросил больше деталей."
+              "text": "Ich habe mich verpflichtet, die geliehenen Bücher unbeschädigt zurückzugeben.",
+              "translation_ru": "Я обязался вернуть взятые книги неповреждёнными."
             },
             {
-              "text": "**Wir verpflichten uns zu prüfen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Мы обязуемся проверить, пилотный проект может продолжиться в следующем месяце."
+              "text": "Die Stadt verpflichtete sich, die Spielplätze regelmäßig auf Mängel zu überprüfen.",
+              "translation_ru": "Город обязался регулярно проверять детские площадки на наличие дефектов."
             },
             {
-              "text": "**Wir verpflichten uns zu prüfen, ob die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Мы обязуемся проверить, данные нужно проверить ещё раз."
+              "text": "Der Anbieter hat sich verpflichtet, Ersatzteile mindestens fünf Jahre lang bereitzustellen.",
+              "translation_ru": "Поставщик обязался обеспечивать наличие запчастей не менее пяти лет."
             },
             {
-              "text": "**Wir verpflichten uns zu prüfen, ob die Sitzung verschoben wurde.**",
-              "translation_ru": "Мы обязуемся проверить, встречу перенесли."
+              "text": "Die Teilnehmer verpflichteten sich, vertrauliche Gesprächsinhalte nicht weiterzugeben.",
+              "translation_ru": "Участники обязались не разглашать конфиденциальное содержание бесед."
             }
           ]
         }
       ],
       "formulas": [
-        "We commit to reviewing whether [the team needs another day to decide].",
-        "Wir verpflichten uns zu prüfen, ob [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "[subject] commit(s)/committed to [verb-ing + complement].",
+        "[Subjekt] verpflichtet/verpflichtete sich, [Infinitiv mit zu]."
       ],
       "gen": {
         "status": "curated",
