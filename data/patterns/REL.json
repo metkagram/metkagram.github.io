@@ -379,11 +379,11 @@
       "group_id": "REL",
       "set_id": "REL",
       "title_ru": "Относительное придаточное с предлогом",
-      "metaphor_ru": "В английском предлог может стоять перед which (более формальный регистр); в немецком он ставится перед относительным местоимением, падеж которого определяет предлог, а род и число — определяемое существительное. Глагол немецкого придаточного стоит в конце.",
+      "metaphor_ru": "В английском предлог может стоять перед which (более формальный регистр); в немецком он ставится перед относительным местоимением, падеж которого определяет предлог, а род и число — определяемое существительное. Глагол немецкого придаточного стоит в конце. Формулы показывают по одному образцу; в примерах меняются предлог и относительное местоимение в зависимости от смысла и управления.",
       "langs": [
         {
           "lang": "en",
-          "formula": "[noun phrase] + [preposition] which [subject + verb ...]",
+          "formula": "[Noun phrase] against which [subject + verb].",
           "example": "We need a clear standard against which we can assess the quality of the repairs.",
           "translation": "Нам нужен чёткий стандарт, по которому можно оценить качество ремонта.",
           "examples": [
@@ -419,7 +419,7 @@
         },
         {
           "lang": "de",
-          "formula": "[Nomen], [Präposition + Relativpronomen] [Nebensatz mit Verb am Ende], ...",
+          "formula": "[Nomen], an dem [Nebensatz].",
           "example": "Uns fehlt ein Maßstab, an dem wir den Erfolg der Maßnahme messen können.",
           "translation": "Нам не хватает критерия, по которому можно оценить успех этой меры.",
           "examples": [
@@ -455,8 +455,8 @@
         }
       ],
       "formulas": [
-        "[noun phrase] + [preposition] which [subject + verb ...]",
-        "[Nomen], [Präposition + Relativpronomen] [Nebensatz mit Verb am Ende], ..."
+        "[Noun phrase] against which [subject + verb].",
+        "[Nomen], an dem [Nebensatz]."
       ],
       "gen": {
         "status": "curated",
