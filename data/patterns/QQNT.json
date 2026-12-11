@@ -291,85 +291,85 @@
       "id": "QSTQQNT031",
       "group_id": "QQNT",
       "set_id": "QQNT",
-      "title_ru": "Как часто нам следует проверять, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Как часто нам следует проверять, команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Уточнить периодичность проверки",
+      "metaphor_ru": "How often задаёт вопрос о частоте. После should следует подлежащее и глагол без to; после whether в косвенном вопросе сохраняется прямой порядок слов. В немецком после ob спрягаемый глагол стоит в конце придаточного. Конструкция помогает договориться о периодичности контроля, а не просто проверить один факт.",
       "langs": [
         {
           "lang": "en",
-          "formula": "How often should we check whether [the team needs another day to decide]?",
-          "example": "How often should we check whether the team needs another day to decide?",
-          "translation": "Как часто нам следует проверять, команде нужен ещё день для решения?",
+          "formula": "How often should [subject] check whether [subject + verb]?",
+          "example": "How often should I check whether the seedlings need watering?",
+          "translation": "Как часто мне следует проверять, нужно ли поливать рассаду?",
           "examples": [
             {
-              "text": "**How often should we check whether the team needs another day to decide?**",
-              "translation_ru": "Как часто нам следует проверять, команде нужен ещё день для решения?"
+              "text": "**How often should I check whether the seedlings need watering?**",
+              "translation_ru": "Как часто мне следует проверять, нужно ли поливать рассаду?"
             },
             {
-              "text": "**How often should we check whether the revised plan has not been shared yet?**",
-              "translation_ru": "Как часто нам следует проверять, обновлённым планом ещё не поделились?"
+              "text": "**How often should tenants check whether their smoke alarms still work?**",
+              "translation_ru": "Как часто жильцам следует проверять, работают ли ещё их дымовые извещатели?"
             },
             {
-              "text": "**How often should we check whether we should compare the two options?**",
-              "translation_ru": "Как часто нам следует проверять, нам следует сравнить два варианта?"
+              "text": "**How often should we check whether our backups can actually be restored?**",
+              "translation_ru": "Как часто нам стоит проверять, действительно ли можно восстановить данные из резервных копий?"
             },
             {
-              "text": "**How often should we check whether the client asked for more detail?**",
-              "translation_ru": "Как часто нам следует проверять, клиент попросил больше деталей?"
+              "text": "**How often should the council check whether the new bus routes meet residents' needs?**",
+              "translation_ru": "Как часто городскому совету стоит проверять, отвечают ли новые автобусные маршруты потребностям жителей?"
             },
             {
-              "text": "**How often should we check whether the pilot may continue next month?**",
-              "translation_ru": "Как часто нам следует проверять, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**How often should learners check whether they can recall new expressions without notes?**",
+              "translation_ru": "Как часто учащимся стоит проверять, могут ли они вспомнить новые выражения без подсказок?"
             },
             {
-              "text": "**How often should we check whether the data need another check?**",
-              "translation_ru": "Как часто нам следует проверять, данные нужно проверить ещё раз?"
+              "text": "**How often should she check whether the parcel has cleared customs?**",
+              "translation_ru": "Как часто ей следует проверять, прошла ли посылка таможню?"
             },
             {
-              "text": "**How often should we check whether the meeting was moved?**",
-              "translation_ru": "Как часто нам следует проверять, встречу перенесли?"
+              "text": "**How often should you check whether recurring payments have gone up in price?**",
+              "translation_ru": "Как часто стоит проверять, не выросли ли суммы регулярных платежей?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wie oft sollten wir prüfen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Wie oft sollten wir prüfen, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Как часто нам следует проверять, команде нужен ещё день для решения?",
+          "formula": "Wie oft sollte(n) [Subjekt] prüfen, ob [Subjekt ... Verb]?",
+          "example": "Wie oft sollte ich prüfen, ob die Erde im Hochbeet noch feucht ist?",
+          "translation": "Как часто мне следует проверять, влажная ли ещё земля на высокой грядке?",
           "examples": [
             {
-              "text": "**Wie oft sollten wir prüfen, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Как часто нам следует проверять, команде нужен ещё день для решения?"
+              "text": "**Wie oft sollte ich prüfen, ob die Erde im Hochbeet noch feucht ist?**",
+              "translation_ru": "Как часто мне следует проверять, влажная ли ещё земля на высокой грядке?"
             },
             {
-              "text": "**Wie oft sollten wir prüfen, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Как часто нам следует проверять, обновлённым планом ещё не поделились?"
+              "text": "**Wie oft sollten wir prüfen, ob die Notausgänge frei zugänglich sind?**",
+              "translation_ru": "Как часто нам следует проверять, свободен ли доступ к аварийным выходам?"
             },
             {
-              "text": "**Wie oft sollten wir prüfen, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Как часто нам следует проверять, нам следует сравнить два варианта?"
+              "text": "**Wie oft sollte der Verein prüfen, ob seine Mitgliederdaten noch aktuell sind?**",
+              "translation_ru": "Как часто объединению следует проверять, актуальны ли ещё данные его участников?"
             },
             {
-              "text": "**Wie oft sollten wir prüfen, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Как часто нам следует проверять, клиент попросил больше деталей?"
+              "text": "**Wie oft sollten Eltern prüfen, ob der Fahrradhelm ihres Kindes noch richtig sitzt?**",
+              "translation_ru": "Как часто родителям стоит проверять, хорошо ли ещё сидит велосипедный шлем ребёнка?"
             },
             {
-              "text": "**Wie oft sollten wir prüfen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Как часто нам следует проверять, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Wie oft sollte man prüfen, ob die automatische Datensicherung erfolgreich war?**",
+              "translation_ru": "Как часто следует проверять, успешно ли прошло автоматическое резервное копирование?"
             },
             {
-              "text": "**Wie oft sollten wir prüfen, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Как часто нам следует проверять, данные нужно проверить ещё раз?"
+              "text": "**Wie oft solltest du prüfen, ob du einen Text auch ohne Wörterbuch verstehst?**",
+              "translation_ru": "Как часто тебе стоит проверять, понимаешь ли ты текст без словаря?"
             },
             {
-              "text": "**Wie oft sollten wir prüfen, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "Как часто нам следует проверять, встречу перенесли?"
+              "text": "**Wie oft sollte die Stadt prüfen, ob die neuen Ampelschaltungen den Verkehr tatsächlich entlasten?**",
+              "translation_ru": "Как часто городу стоит проверять, действительно ли новый режим работы светофоров уменьшает заторы?"
             }
           ]
         }
       ],
       "formulas": [
-        "How often should we check whether [the team needs another day to decide]?",
-        "Wie oft sollten wir prüfen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "How often should [subject] check whether [subject + verb]?",
+        "Wie oft sollte(n) [Subjekt] prüfen, ob [Subjekt ... Verb]?"
       ],
       "gen": {
         "status": "curated",

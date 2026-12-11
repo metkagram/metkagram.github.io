@@ -196,85 +196,85 @@
       "id": "FUNORG021",
       "group_id": "ORG",
       "set_id": "ORG",
-      "title_ru": "Мы можем вернуться к вопросу, если команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «организация разговора» в живом контексте.",
+      "title_ru": "Вернуться к отложенному вопросу при определённом условии",
+      "metaphor_ru": "Can/could + return to или come back to позволяет оставить вопрос открытым и назвать условие, при котором его стоит обсудить снова. В немецком auf etwas zurückkommen требует Akkusativ; в придаточном с wenn глагол стоит в конце. Это не отказ от обсуждения, а способ договориться о его возобновлении.",
       "langs": [
         {
           "lang": "en",
-          "formula": "We can return to the issue if [the team needs another day to decide].",
-          "example": "We can return to the issue if the team needs another day to decide.",
-          "translation": "Мы можем вернуться к вопросу, если команде нужен ещё день для решения.",
+          "formula": "[Subject] can/could return to / come back to [topic] if [condition].",
+          "example": "We can come back to the seating arrangements if more guests confirm that they're coming.",
+          "translation": "Мы можем вернуться к вопросу рассадки, если ещё кто-нибудь из гостей подтвердит, что придёт.",
           "examples": [
             {
-              "text": "**We can return to the issue if the team needs another day to decide.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если команде нужен ещё день для решения."
+              "text": "**We can come back to the seating arrangements if more guests confirm that they're coming.**",
+              "translation_ru": "Мы можем вернуться к вопросу рассадки, если ещё кто-нибудь из гостей подтвердит, что придёт."
             },
             {
-              "text": "**We can return to the issue if the revised plan has not been shared yet.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если обновлённым планом ещё не поделились."
+              "text": "**I can return to your suggestion if the first repair doesn't solve the problem.**",
+              "translation_ru": "Я могу вернуться к твоему предложению, если первая попытка ремонта не решит проблему."
             },
             {
-              "text": "**We can return to the issue if we should compare the two options.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если нам следует сравнить два варианта."
+              "text": "**We could come back to the funding question if the grant application is rejected.**",
+              "translation_ru": "Мы могли бы вернуться к вопросу финансирования, если заявку на грант отклонят."
             },
             {
-              "text": "**We can return to the issue if the client asked for more detail.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если клиент попросил больше деталей."
+              "text": "**You can come back to this chapter if the later exercises reveal gaps in your understanding.**",
+              "translation_ru": "Ты можешь вернуться к этой главе, если последующие упражнения выявят пробелы в понимании материала."
             },
             {
-              "text": "**We can return to the issue if the pilot may continue next month.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**The committee can return to the proposal if the residents submit further objections.**",
+              "translation_ru": "Комитет может вернуться к предложению, если жители представят дополнительные возражения."
             },
             {
-              "text": "**We can return to the issue if the data need another check.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если данные нужно проверить ещё раз."
+              "text": "**We can come back to the subject of moving out if sharing the flat becomes too difficult.**",
+              "translation_ru": "Мы можем снова обсудить переезд, если жить в одной квартире станет слишком трудно."
             },
             {
-              "text": "**We can return to the issue if the meeting was moved.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если встречу перенесли."
+              "text": "**They can return to the migration plan if the old system can no longer receive security updates.**",
+              "translation_ru": "Они могут вернуться к плану перехода на новую систему, если старая перестанет получать обновления безопасности."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wir können auf die Frage zurückkommen, wenn [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Wir können auf die Frage zurückkommen, wenn das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Мы можем вернуться к вопросу, если команде нужен ещё день для решения.",
+          "formula": "[Subjekt] kann/könnte/können auf [Thema im Akkusativ] zurückkommen, wenn [Bedingung].",
+          "example": "Wir können auf die Frage der Raumaufteilung zurückkommen, wenn wir den Grundriss gesehen haben.",
+          "translation": "Мы можем вернуться к вопросу планировки, когда увидим план помещения.",
           "examples": [
             {
-              "text": "**Wir können auf die Frage zurückkommen, wenn das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если команде нужен ещё день для решения."
+              "text": "**Wir können auf die Frage der Raumaufteilung zurückkommen, wenn wir den Grundriss gesehen haben.**",
+              "translation_ru": "Мы можем вернуться к вопросу планировки, когда увидим план помещения."
             },
             {
-              "text": "**Wir können auf die Frage zurückkommen, wenn der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если обновлённым планом ещё не поделились."
+              "text": "**Ich könnte auf deinen Einwand zurückkommen, wenn sich meine Vermutung als falsch erweist.**",
+              "translation_ru": "Я мог бы вернуться к твоему возражению, если моё предположение окажется неверным."
             },
             {
-              "text": "**Wir können auf die Frage zurückkommen, wenn wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если нам следует сравнить два варианта."
+              "text": "**Ihr könnt auf das Thema Schulwechsel zurückkommen, wenn sich die Situation in der Klasse nicht bessert.**",
+              "translation_ru": "Вы можете снова обсудить смену школы, если обстановка в классе не улучшится."
             },
             {
-              "text": "**Wir können auf die Frage zurückkommen, wenn der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если клиент попросил больше деталей."
+              "text": "**Der Ausschuss kann auf den Antrag zurückkommen, wenn die fehlenden Unterlagen vorliegen.**",
+              "translation_ru": "Комитет может вернуться к рассмотрению заявления, когда будут представлены недостающие документы."
             },
             {
-              "text": "**Wir können auf die Frage zurückkommen, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**Wir könnten auf den Vorschlag einer Fahrgemeinschaft zurückkommen, wenn die Busverbindung wegfällt.**",
+              "translation_ru": "Мы могли бы вернуться к предложению ездить вместе на машине, если отменят автобусное сообщение."
             },
             {
-              "text": "**Wir können auf die Frage zurückkommen, wenn die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если данные нужно проверить ещё раз."
+              "text": "**Du kannst auf meine Kritik zurückkommen, wenn du den Entwurf überarbeitet hast.**",
+              "translation_ru": "Ты можешь снова обсудить со мной мои замечания, когда переработаешь черновик."
             },
             {
-              "text": "**Wir können auf die Frage zurückkommen, wenn die Sitzung verschoben wurde.**",
-              "translation_ru": "Мы можем вернуться к вопросу, если встречу перенесли."
+              "text": "**Die Entwickler können auf die bisherige Lösung zurückkommen, wenn die neue Schnittstelle zu viele Fehler verursacht.**",
+              "translation_ru": "Разработчики могут вернуться к обсуждению прежнего решения, если новый интерфейс вызывает слишком много ошибок."
             }
           ]
         }
       ],
       "formulas": [
-        "We can return to the issue if [the team needs another day to decide].",
-        "Wir können auf die Frage zurückkommen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "[Subject] can/could return to / come back to [topic] if [condition].",
+        "[Subjekt] kann/könnte/können auf [Thema im Akkusativ] zurückkommen, wenn [Bedingung]."
       ],
       "gen": {
         "status": "curated",
