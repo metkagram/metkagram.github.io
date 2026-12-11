@@ -196,85 +196,85 @@
       "id": "FUNSOC021",
       "group_id": "SOC",
       "set_id": "SOC",
-      "title_ru": "Спасибо, что объяснили, что команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «социальное взаимодействие» в живом контексте.",
+      "title_ru": "Поблагодарить за конкретное действие",
+      "metaphor_ru": "В английском thank someone for + глагол с -ing называет поступок, за который вы благодарите; отрицание not ставится перед -ing. Немецкий естественный аналог — Danke, dass… или sich bei jemandem dafür bedanken, dass… . Избегайте буквального дублирования dass, если можно назвать действие прямо.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Thank you for explaining that [the team needs another day to decide].",
-          "example": "Thank you for explaining that the team needs another day to decide.",
-          "translation": "Спасибо, что объяснили, что команде нужен ещё день для решения.",
+          "formula": "Thank [someone] for [verb-ing + specific action].",
+          "example": "Thanks for pointing out the missing step in my explanation.",
+          "translation": "Спасибо, что заметил пропущенный шаг в моём объяснении.",
           "examples": [
             {
-              "text": "**Thank you for explaining that the team needs another day to decide.**",
-              "translation_ru": "Спасибо, что объяснили, что команде нужен ещё день для решения."
+              "text": "**Thanks for pointing out the missing step in my explanation.**",
+              "translation_ru": "Спасибо, что заметил пропущенный шаг в моём объяснении."
             },
             {
-              "text": "**Thank you for explaining that the revised plan has not been shared yet.**",
-              "translation_ru": "Спасибо, что объяснили, что обновлённым планом ещё не поделились."
+              "text": "**Thank you for staying on the call until the connection was stable.**",
+              "translation_ru": "Спасибо, что оставались на связи, пока соединение не стало устойчивым."
             },
             {
-              "text": "**Thank you for explaining that we should compare the two options.**",
-              "translation_ru": "Спасибо, что объяснили, что нам следует сравнить два варианта."
+              "text": "**Thanks for checking on my father while I was away.**",
+              "translation_ru": "Спасибо, что навещал моего отца, пока меня не было."
             },
             {
-              "text": "**Thank you for explaining that the client asked for more detail.**",
-              "translation_ru": "Спасибо, что объяснили, что клиент попросил больше деталей."
+              "text": "**We wanted to thank the volunteers for making the path accessible again after the storm.**",
+              "translation_ru": "Мы хотели поблагодарить волонтёров за то, что после бури они снова сделали тропинку проходимой."
             },
             {
-              "text": "**Thank you for explaining that the pilot may continue next month.**",
-              "translation_ru": "Спасибо, что объяснили, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**Thanks for not sharing the photo before asking everyone in it.**",
+              "translation_ru": "Спасибо, что не выкладывал фото, не спросив сначала разрешения у всех, кто на нём."
             },
             {
-              "text": "**Thank you for explaining that the data need another check.**",
-              "translation_ru": "Спасибо, что объяснили, что данные нужно проверить ещё раз."
+              "text": "**Thank you for explaining why the deadline was moved, even though the conversation was uncomfortable.**",
+              "translation_ru": "Спасибо, что объяснили причину переноса срока, хотя разговор был непростым."
             },
             {
-              "text": "**Thank you for explaining that the meeting was moved.**",
-              "translation_ru": "Спасибо, что объяснили, что встречу перенесли."
+              "text": "**I forgot to thank you for lending me your notes before the exam.**",
+              "translation_ru": "Я забыл поблагодарить тебя за конспекты, которые ты одолжил мне перед экзаменом."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Danke, dass Sie erklärt haben, dass [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Danke, dass Sie erklärt haben, dass das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Спасибо, что объяснили, что команде нужен ещё день для решения.",
+          "formula": "Danke, dass [Person + Verb am Ende] / sich bei [Person] dafür bedanken, dass [...].",
+          "example": "Danke, dass du mich auf den fehlenden Schritt in meiner Erklärung aufmerksam gemacht hast.",
+          "translation": "Спасибо, что заметил пропущенный шаг в моём объяснении.",
           "examples": [
             {
-              "text": "**Danke, dass Sie erklärt haben, dass das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Спасибо, что объяснили, что команде нужен ещё день для решения."
+              "text": "**Danke, dass du mich auf den fehlenden Schritt in meiner Erklärung aufmerksam gemacht hast.**",
+              "translation_ru": "Спасибо, что заметил пропущенный шаг в моём объяснении."
             },
             {
-              "text": "**Danke, dass Sie erklärt haben, dass der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Спасибо, что объяснили, что обновлённым планом ещё не поделились."
+              "text": "**Vielen Dank, dass Sie in der Leitung geblieben sind, bis die Verbindung wieder stabil war.**",
+              "translation_ru": "Спасибо, что оставались на связи, пока соединение не стало устойчивым."
             },
             {
-              "text": "**Danke, dass Sie erklärt haben, dass wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Спасибо, что объяснили, что нам следует сравнить два варианта."
+              "text": "**Danke, dass du während meiner Abwesenheit nach meinem Vater gesehen hast.**",
+              "translation_ru": "Спасибо, что присматривал за моим отцом, пока меня не было."
             },
             {
-              "text": "**Danke, dass Sie erklärt haben, dass der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Спасибо, что объяснили, что клиент попросил больше деталей."
+              "text": "**Wir wollten uns bei den Freiwilligen dafür bedanken, dass sie den Weg nach dem Sturm wieder begehbar gemacht haben.**",
+              "translation_ru": "Мы хотели поблагодарить волонтёров за то, что после бури они снова сделали тропинку проходимой."
             },
             {
-              "text": "**Danke, dass Sie erklärt haben, dass das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Спасибо, что объяснили, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**Danke, dass du das Foto erst geteilt hast, nachdem du alle Abgebildeten gefragt hast.**",
+              "translation_ru": "Спасибо, что выложил фото только после того, как спросил разрешения у всех, кто на нём."
             },
             {
-              "text": "**Danke, dass Sie erklärt haben, dass die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Спасибо, что объяснили, что данные нужно проверить ещё раз."
+              "text": "**Vielen Dank, dass Sie erklärt haben, warum die Frist verschoben wurde, obwohl das Gespräch unangenehm war.**",
+              "translation_ru": "Спасибо, что объяснили причину переноса срока, хотя разговор был непростым."
             },
             {
-              "text": "**Danke, dass Sie erklärt haben, dass die Sitzung verschoben wurde.**",
-              "translation_ru": "Спасибо, что объяснили, что встречу перенесли."
+              "text": "**Ich habe ganz vergessen, mich bei dir dafür zu bedanken, dass du mir vor der Prüfung deine Mitschriften geliehen hast.**",
+              "translation_ru": "Я совсем забыл поблагодарить тебя за конспекты, которые ты одолжил мне перед экзаменом."
             }
           ]
         }
       ],
       "formulas": [
-        "Thank you for explaining that [the team needs another day to decide].",
-        "Danke, dass Sie erklärt haben, dass [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "Thank [someone] for [verb-ing + specific action].",
+        "Danke, dass [Person + Verb am Ende] / sich bei [Person] dafür bedanken, dass [...]."
       ],
       "gen": {
         "status": "curated",
@@ -291,85 +291,85 @@
       "id": "FUNSOC031",
       "group_id": "SOC",
       "set_id": "SOC",
-      "title_ru": "Я рад(а), что команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «социальное взаимодействие» в живом контексте.",
+      "title_ru": "Выразить радость или облегчение по поводу факта",
+      "metaphor_ru": "Покажите собеседнику, что вас радует определённый факт или что вы испытываете облегчение. После glad можно употреблять придаточное с that (в разговорной речи that часто опускается). В немецком froh sein, dass и sich freuen, dass естественно выражают реакцию на факт; после dass спрягаемый глагол стоит в конце придаточного. Для реакции в прошлом меняйте время главного предложения.",
       "langs": [
         {
           "lang": "en",
-          "formula": "I am glad that [the team needs another day to decide].",
-          "example": "I am glad that the team needs another day to decide.",
-          "translation": "Я рад(а), что команде нужен ещё день для решения.",
+          "formula": "[Subject] am/is/are/was/were glad (that) [clause].",
+          "example": "I'm glad that you told me how you really felt instead of pretending everything was fine.",
+          "translation": "Я рад, что ты рассказал мне о своих настоящих чувствах, а не сделал вид, будто всё в порядке.",
           "examples": [
             {
-              "text": "**I am glad that the team needs another day to decide.**",
-              "translation_ru": "Я рад(а), что команде нужен ещё день для решения."
+              "text": "**I'm glad that you told me how you really felt instead of pretending everything was fine.**",
+              "translation_ru": "Я рад, что ты рассказал мне о своих настоящих чувствах, а не сделал вид, будто всё в порядке."
             },
             {
-              "text": "**I am glad that the revised plan has not been shared yet.**",
-              "translation_ru": "Я рад(а), что обновлённым планом ещё не поделились."
+              "text": "**We're glad that the library has extended its opening hours during exam season.**",
+              "translation_ru": "Мы рады, что библиотека продлила часы работы на время экзаменов."
             },
             {
-              "text": "**I am glad that we should compare the two options.**",
-              "translation_ru": "Я рад(а), что нам следует сравнить два варианта."
+              "text": "**She was glad that the interviewers gave her time to think before answering.**",
+              "translation_ru": "Она была рада, что на собеседовании ей дали время подумать перед ответом."
             },
             {
-              "text": "**I am glad that the client asked for more detail.**",
-              "translation_ru": "Я рад(а), что клиент попросил больше деталей."
+              "text": "**I'm glad we didn't throw away the spare parts when we cleared out the garage.**",
+              "translation_ru": "Хорошо, что мы не выбросили запасные детали, когда разбирали гараж."
             },
             {
-              "text": "**I am glad that the pilot may continue next month.**",
-              "translation_ru": "Я рад(а), что пилотный проект может продолжиться в следующем месяце."
+              "text": "**He's glad that his new neighbours respect his need for quiet in the evenings.**",
+              "translation_ru": "Он рад, что новые соседи с уважением относятся к тому, что по вечерам ему нужна тишина."
             },
             {
-              "text": "**I am glad that the data need another check.**",
-              "translation_ru": "Я рад(а), что данные нужно проверить ещё раз."
+              "text": "**They were glad that the app still worked without an internet connection.**",
+              "translation_ru": "Они были рады, что приложение по-прежнему работало без интернета."
             },
             {
-              "text": "**I am glad that the meeting was moved.**",
-              "translation_ru": "Я рад(а), что встречу перенесли."
+              "text": "**I'm glad that the council listened to residents before changing the bus routes.**",
+              "translation_ru": "Я рад, что городской совет выслушал жителей, прежде чем менять автобусные маршруты."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Ich freue mich, dass [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Ich freue mich, dass das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Я рад(а), что команде нужен ещё день для решения.",
+          "formula": "[Subjekt] freut(e) sich / ist/sind/war/waren froh, dass [Nebensatz].",
+          "example": "Ich freue mich, dass du mir so offen gesagt hast, was dich belastet.",
+          "translation": "Я рад, что ты так открыто рассказал мне, что тебя тяготит.",
           "examples": [
             {
-              "text": "**Ich freue mich, dass das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Я рад(а), что команде нужен ещё день для решения."
+              "text": "**Ich freue mich, dass du mir so offen gesagt hast, was dich belastet.**",
+              "translation_ru": "Я рад, что ты так открыто рассказал мне, что тебя тяготит."
             },
             {
-              "text": "**Ich freue mich, dass der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Я рад(а), что обновлённым планом ещё не поделились."
+              "text": "**Wir sind froh, dass jetzt auch kleine Kinder selbst an die Bücher herankommen.**",
+              "translation_ru": "Мы рады, что теперь даже маленькие дети могут сами дотянуться до книг."
             },
             {
-              "text": "**Ich freue mich, dass wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Я рад(а), что нам следует сравнить два варианта."
+              "text": "**Sie war froh, dass sie im Gespräch nachfragen durfte, ohne unterbrochen zu werden.**",
+              "translation_ru": "Она была рада, что во время разговора могла задавать уточняющие вопросы и её не перебивали."
             },
             {
-              "text": "**Ich freue mich, dass der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Я рад(а), что клиент попросил больше деталей."
+              "text": "**Ich bin froh, dass wir den alten Schlüssel nicht weggeworfen haben.**",
+              "translation_ru": "Хорошо, что мы не выбросили старый ключ."
             },
             {
-              "text": "**Ich freue mich, dass das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Я рад(а), что пилотный проект может продолжиться в следующем месяце."
+              "text": "**Er freut sich, dass die Nachbarn ihn zum gemeinsamen Frühstück eingeladen haben.**",
+              "translation_ru": "Он рад, что соседи пригласили его вместе позавтракать."
             },
             {
-              "text": "**Ich freue mich, dass die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Я рад(а), что данные нужно проверить ещё раз."
+              "text": "**Die Entwickler waren froh, dass sich die verlorenen Dateien aus der Sicherung wiederherstellen ließen.**",
+              "translation_ru": "Разработчики были рады, что потерянные файлы удалось восстановить из резервной копии."
             },
             {
-              "text": "**Ich freue mich, dass die Sitzung verschoben wurde.**",
-              "translation_ru": "Я рад(а), что встречу перенесли."
+              "text": "**Ich freue mich, dass bei der Planung auch die Bedürfnisse älterer Menschen berücksichtigt wurden.**",
+              "translation_ru": "Я рад, что при планировании учли и потребности пожилых людей."
             }
           ]
         }
       ],
       "formulas": [
-        "I am glad that [the team needs another day to decide].",
-        "Ich freue mich, dass [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "[Subject] am/is/are/was/were glad (that) [clause].",
+        "[Subjekt] freut(e) sich / ist/sind/war/waren froh, dass [Nebensatz]."
       ],
       "gen": {
         "status": "curated",

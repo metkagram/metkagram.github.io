@@ -6,85 +6,85 @@
       "id": "QSTQTM001",
       "group_id": "QTM",
       "set_id": "QTM",
-      "title_ru": "Когда мы узнаем, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Когда мы узнаем, команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Когда станет известно, так ли это",
+      "metaphor_ru": "Спросите, когда появится достоверный ответ на вопрос с двумя возможными исходами. В английском после whether сохраняется прямой порядок слов; в немецком после ob спрягаемый глагол стоит в конце. Вопрос о сроке получения информации, а не о сроке принятия решения.",
       "langs": [
         {
           "lang": "en",
-          "formula": "When will we know whether [the team needs another day to decide]?",
-          "example": "When will we know whether the team needs another day to decide?",
-          "translation": "Когда мы узнаем, команде нужен ещё день для решения?",
+          "formula": "When will [subject] know whether [subject + verb]?",
+          "example": "When will we know whether the swimming pool will reopen this winter?",
+          "translation": "Когда мы узнаем, откроется ли бассейн этой зимой?",
           "examples": [
             {
-              "text": "**When will we know whether the team needs another day to decide?**",
-              "translation_ru": "Когда мы узнаем, команде нужен ещё день для решения?"
+              "text": "**When will we know whether the swimming pool will reopen this winter?**",
+              "translation_ru": "Когда мы узнаем, откроется ли бассейн этой зимой?"
             },
             {
-              "text": "**When will we know whether the revised plan has not been shared yet?**",
-              "translation_ru": "Когда мы узнаем, обновлённым планом ещё не поделились?"
+              "text": "**When will you know whether your application has been approved?**",
+              "translation_ru": "Когда ты узнаешь, одобрили ли твою заявку?"
             },
             {
-              "text": "**When will we know whether we should compare the two options?**",
-              "translation_ru": "Когда мы узнаем, нам следует сравнить два варианта?"
+              "text": "**When will the farmers know whether the frost has damaged the seedlings?**",
+              "translation_ru": "Когда фермеры узнают, повредили ли заморозки рассаду?"
             },
             {
-              "text": "**When will we know whether the client asked for more detail?**",
-              "translation_ru": "Когда мы узнаем, клиент попросил больше деталей?"
+              "text": "**When will I know whether my luggage has been located?**",
+              "translation_ru": "Когда я узнаю, нашли ли мой багаж?"
             },
             {
-              "text": "**When will we know whether the pilot may continue next month?**",
-              "translation_ru": "Когда мы узнаем, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**When will the tenants know whether they need to vacate the building?**",
+              "translation_ru": "Когда жильцы узнают, нужно ли им освободить здание?"
             },
             {
-              "text": "**When will we know whether the data need another check?**",
-              "translation_ru": "Когда мы узнаем, данные нужно проверить ещё раз?"
+              "text": "**When will she know whether the course counts towards her degree?**",
+              "translation_ru": "Когда она узнает, зачтут ли ей этот курс в рамках учебной программы?"
             },
             {
-              "text": "**When will we know whether the meeting was moved?**",
-              "translation_ru": "Когда мы узнаем, встречу перенесли?"
+              "text": "**When will the developers know whether the patch actually fixes the memory leak?**",
+              "translation_ru": "Когда разработчики узнают, действительно ли исправление устраняет утечку памяти?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wann werden wir wissen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Wann werden wir wissen, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Когда мы узнаем, команде нужен ещё день для решения?",
+          "formula": "Wann weiß/wissen [Subjekt], ob [Nebensatz]? / Wann wird/werden [Subjekt] wissen, ob [Nebensatz]?",
+          "example": "Wann wissen wir, ob das Freibad diesen Sommer wieder öffnet?",
+          "translation": "Когда мы узнаем, откроется ли этим летом бассейн под открытым небом?",
           "examples": [
             {
-              "text": "**Wann werden wir wissen, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Когда мы узнаем, команде нужен ещё день для решения?"
+              "text": "**Wann wissen wir, ob das Freibad diesen Sommer wieder öffnet?**",
+              "translation_ru": "Когда мы узнаем, откроется ли этим летом бассейн под открытым небом?"
             },
             {
-              "text": "**Wann werden wir wissen, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Когда мы узнаем, обновлённым планом ещё не поделились?"
+              "text": "**Wann weißt du, ob du den Zuschuss bekommst?**",
+              "translation_ru": "Когда ты узнаешь, получишь ли субсидию?"
             },
             {
-              "text": "**Wann werden wir wissen, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Когда мы узнаем, нам следует сравнить два варианта?"
+              "text": "**Wann wissen die Winzer, ob der Hagel die Ernte vernichtet hat?**",
+              "translation_ru": "Когда виноделы узнают, уничтожил ли град урожай?"
             },
             {
-              "text": "**Wann werden wir wissen, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Когда мы узнаем, клиент попросил больше деталей?"
+              "text": "**Wann werde ich wissen, ob mein Gepäck gefunden wurde?**",
+              "translation_ru": "Когда я узнаю, нашли ли мой багаж?"
             },
             {
-              "text": "**Wann werden wir wissen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Когда мы узнаем, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Wann wissen die Bewohner, ob sie vorübergehend ausziehen müssen?**",
+              "translation_ru": "Когда жильцы узнают, нужно ли им временно съехать?"
             },
             {
-              "text": "**Wann werden wir wissen, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Когда мы узнаем, данные нужно проверить ещё раз?"
+              "text": "**Wann weiß sie, ob ihr Auslandssemester anerkannt wird?**",
+              "translation_ru": "Когда она узнает, зачтут ли ей семестр обучения за границей?"
             },
             {
-              "text": "**Wann werden wir wissen, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "Когда мы узнаем, встречу перенесли?"
+              "text": "**Wann werden die Techniker wissen, ob sich die Störung dauerhaft beheben lässt?**",
+              "translation_ru": "Когда технические специалисты узнают, можно ли устранить неисправность окончательно?"
             }
           ]
         }
       ],
       "formulas": [
-        "When will we know whether [the team needs another day to decide]?",
-        "Wann werden wir wissen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "When will [subject] know whether [subject + verb]?",
+        "Wann weiß/wissen [Subjekt], ob [Nebensatz]? / Wann wird/werden [Subjekt] wissen, ob [Nebensatz]?"
       ],
       "gen": {
         "status": "curated",
@@ -101,85 +101,85 @@
       "id": "QSTQTM011",
       "group_id": "QTM",
       "set_id": "QTM",
-      "title_ru": "Сколько времени понадобится, прежде чем мы узнаем, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Сколько времени понадобится, прежде чем мы узнаем, команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Сколько ждать, пока появится ответ",
+      "metaphor_ru": "Спросите о длительности ожидания до получения определённого ответа, а не о конкретной дате. После before в придаточном будущего времени обычно используется настоящее время; после whether или if — прямой порядок слов. В немецком bis вводит придаточное времени, а ob — косвенный вопрос; в обоих случаях спрягаемый глагол находится в конце соответствующего придаточного.",
       "langs": [
         {
           "lang": "en",
-          "formula": "How long will it take before we know if [the team needs another day to decide]?",
-          "example": "How long will it take before we know if the team needs another day to decide?",
-          "translation": "Сколько времени понадобится, прежде чем мы узнаем, команде нужен ещё день для решения?",
+          "formula": "How long will it take before [subject + present-simple know] whether/if [clause]?",
+          "example": "How long will it take before we know whether the damp patches are caused by a leak?",
+          "translation": "Сколько времени пройдёт, прежде чем мы узнаем, появились ли влажные пятна из-за протечки?",
           "examples": [
             {
-              "text": "**How long will it take before we know if the team needs another day to decide?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, команде нужен ещё день для решения?"
+              "text": "**How long will it take before we know whether the damp patches are caused by a leak?**",
+              "translation_ru": "Сколько времени пройдёт, прежде чем мы узнаем, появились ли влажные пятна из-за протечки?"
             },
             {
-              "text": "**How long will it take before we know if the revised plan has not been shared yet?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, обновлённым планом ещё не поделились?"
+              "text": "**How long will it take before you know if your qualifications are recognised abroad?**",
+              "translation_ru": "Сколько времени понадобится, чтобы узнать, признают ли за рубежом твою квалификацию?"
             },
             {
-              "text": "**How long will it take before we know if we should compare the two options?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, нам следует сравнить два варианта?"
+              "text": "**How long will it take before the volunteers know whether the shelter has enough space for all the animals?**",
+              "translation_ru": "Сколько времени понадобится волонтёрам, чтобы выяснить, хватит ли в приюте места для всех животных?"
             },
             {
-              "text": "**How long will it take before we know if the client asked for more detail?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, клиент попросил больше деталей?"
+              "text": "**How long will it take before I know if the refund has reached my account?**",
+              "translation_ru": "Сколько времени пройдёт, прежде чем я узнаю, поступил ли возврат на мой счёт?"
             },
             {
-              "text": "**How long will it take before we know if the pilot may continue next month?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**How long will it take before the engineers know whether the replacement sensor has solved the problem?**",
+              "translation_ru": "Сколько времени понадобится инженерам, чтобы выяснить, решил ли проблему новый датчик?"
             },
             {
-              "text": "**How long will it take before we know if the data need another check?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, данные нужно проверить ещё раз?"
+              "text": "**How long will it take before she knows if her hearing has improved?**",
+              "translation_ru": "Сколько времени пройдёт, прежде чем она узнает, улучшился ли её слух?"
             },
             {
-              "text": "**How long will it take before we know if the meeting was moved?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, встречу перенесли?"
+              "text": "**How long will it take before the organisers know whether the outdoor concert can go ahead?**",
+              "translation_ru": "Сколько времени потребуется организаторам, чтобы выяснить, можно ли провести концерт на открытом воздухе?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Wie lange wird es dauern, bis wir wissen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Wie lange wird es dauern, bis wir wissen, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Сколько времени понадобится, прежде чем мы узнаем, команде нужен ещё день для решения?",
+          "formula": "Wie lange dauert es / wird es dauern, bis [Subjekt] weiß/wissen, ob [Nebensatz]?",
+          "example": "Wie lange dauert es, bis wir wissen, ob die Feuchtigkeit im Keller vom Grundwasser kommt?",
+          "translation": "Сколько времени понадобится, чтобы выяснить, вызвана ли сырость в подвале грунтовыми водами?",
           "examples": [
             {
-              "text": "**Wie lange wird es dauern, bis wir wissen, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, команде нужен ещё день для решения?"
+              "text": "**Wie lange dauert es, bis wir wissen, ob die Feuchtigkeit im Keller vom Grundwasser kommt?**",
+              "translation_ru": "Сколько времени понадобится, чтобы выяснить, вызвана ли сырость в подвале грунтовыми водами?"
             },
             {
-              "text": "**Wie lange wird es dauern, bis wir wissen, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, обновлённым планом ещё не поделились?"
+              "text": "**Wie lange wird es dauern, bis du weißt, ob dein Abschluss anerkannt wird?**",
+              "translation_ru": "Сколько времени пройдёт, прежде чем ты узнаешь, признают ли твой диплом?"
             },
             {
-              "text": "**Wie lange wird es dauern, bis wir wissen, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, нам следует сравнить два варианта?"
+              "text": "**Wie lange dauert es, bis die Anwohner wissen, ob die Straße wieder freigegeben wird?**",
+              "translation_ru": "Сколько времени потребуется местным жителям, чтобы узнать, откроют ли снова улицу для движения?"
             },
             {
-              "text": "**Wie lange wird es dauern, bis wir wissen, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, клиент попросил больше деталей?"
+              "text": "**Wie lange dauert es, bis ich weiß, ob meine Überweisung angekommen ist?**",
+              "translation_ru": "Сколько времени понадобится, чтобы узнать, дошёл ли мой перевод?"
             },
             {
-              "text": "**Wie lange wird es dauern, bis wir wissen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Wie lange wird es dauern, bis die Entwickler wissen, ob der Fehler auch auf älteren Geräten auftritt?**",
+              "translation_ru": "Сколько времени понадобится разработчикам, чтобы выяснить, возникает ли ошибка и на старых устройствах?"
             },
             {
-              "text": "**Wie lange wird es dauern, bis wir wissen, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, данные нужно проверить ещё раз?"
+              "text": "**Wie lange dauert es, bis sie weiß, ob sie einen Platz in der Kita bekommt?**",
+              "translation_ru": "Сколько времени пройдёт, прежде чем она узнает, получит ли место в детском саду?"
             },
             {
-              "text": "**Wie lange wird es dauern, bis wir wissen, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "Сколько времени понадобится, прежде чем мы узнаем, встречу перенесли?"
+              "text": "**Wie lange wird es dauern, bis der Verein weiß, ob die Halle am Wochenende zur Verfügung steht?**",
+              "translation_ru": "Сколько времени потребуется клубу, чтобы узнать, будет ли зал доступен в выходные?"
             }
           ]
         }
       ],
       "formulas": [
-        "How long will it take before we know if [the team needs another day to decide]?",
-        "Wie lange wird es dauern, bis wir wissen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "How long will it take before [subject + present-simple know] whether/if [clause]?",
+        "Wie lange dauert es / wird es dauern, bis [Subjekt] weiß/wissen, ob [Nebensatz]?"
       ],
       "gen": {
         "status": "curated",
@@ -196,85 +196,85 @@
       "id": "QSTQTM021",
       "group_id": "QTM",
       "set_id": "QTM",
-      "title_ru": "В какой момент нам следует спросить, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «В какой момент нам следует спросить, команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Когда пора задать уточняющий вопрос",
+      "metaphor_ru": "Выберите момент, когда стоит выяснить нечто важное. At what point спрашивает о стадии процесса или о моменте, когда действие становится уместным. После ask whether в английском сохраняется прямой порядок слов. В немецком nachfragen, ob вводит косвенный вопрос, а отделяемая приставка nach при модальном глаголе остаётся частью инфинитива.",
       "langs": [
         {
           "lang": "en",
-          "formula": "At what point should we ask whether [the team needs another day to decide]?",
-          "example": "At what point should we ask whether the team needs another day to decide?",
-          "translation": "В какой момент нам следует спросить, команде нужен ещё день для решения?",
+          "formula": "At what point should [subject] ask whether [clause]?",
+          "example": "At what point should I ask whether the landlord intends to renew the lease?",
+          "translation": "В какой момент мне стоит спросить, намерен ли хозяин продлить договор аренды?",
           "examples": [
             {
-              "text": "**At what point should we ask whether the team needs another day to decide?**",
-              "translation_ru": "В какой момент нам следует спросить, команде нужен ещё день для решения?"
+              "text": "**At what point should I ask whether the landlord intends to renew the lease?**",
+              "translation_ru": "В какой момент мне стоит спросить, намерен ли хозяин продлить договор аренды?"
             },
             {
-              "text": "**At what point should we ask whether the revised plan has not been shared yet?**",
-              "translation_ru": "В какой момент нам следует спросить, обновлённым планом ещё не поделились?"
+              "text": "**At what point should we ask whether everyone is comfortable sharing their recordings?**",
+              "translation_ru": "Когда нам стоит уточнить, все ли готовы делиться своими записями?"
             },
             {
-              "text": "**At what point should we ask whether we should compare the two options?**",
-              "translation_ru": "В какой момент нам следует спросить, нам следует сравнить два варианта?"
+              "text": "**At what point should a job applicant ask whether relocation expenses are covered?**",
+              "translation_ru": "На каком этапе кандидату стоит спросить, оплачивает ли работодатель расходы на переезд?"
             },
             {
-              "text": "**At what point should we ask whether the client asked for more detail?**",
-              "translation_ru": "В какой момент нам следует спросить, клиент попросил больше деталей?"
+              "text": "**At what point should parents ask whether their child needs additional support at school?**",
+              "translation_ru": "В какой момент родителям стоит поинтересоваться, нужна ли ребёнку дополнительная помощь в школе?"
             },
             {
-              "text": "**At what point should we ask whether the pilot may continue next month?**",
-              "translation_ru": "В какой момент нам следует спросить, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**At what point should you ask whether a second opinion would be useful?**",
+              "translation_ru": "Когда тебе стоит спросить, имеет ли смысл получить ещё одно мнение специалиста?"
             },
             {
-              "text": "**At what point should we ask whether the data need another check?**",
-              "translation_ru": "В какой момент нам следует спросить, данные нужно проверить ещё раз?"
+              "text": "**At what point should the designer ask whether the client has changed the requirements?**",
+              "translation_ru": "На каком этапе дизайнеру стоит уточнить, изменил ли заказчик требования?"
             },
             {
-              "text": "**At what point should we ask whether the meeting was moved?**",
-              "translation_ru": "В какой момент нам следует спросить, встречу перенесли?"
+              "text": "**At what point should visitors ask whether photography is permitted inside the exhibition?**",
+              "translation_ru": "Когда посетителям стоит спросить, разрешено ли фотографировать на выставке?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Zu welchem Zeitpunkt sollten wir fragen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Zu welchem Zeitpunkt sollten wir fragen, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "В какой момент нам следует спросить, команде нужен ещё день для решения?",
+          "formula": "Ab wann / Zu welchem Zeitpunkt sollte(n) [Subjekt] nachfragen, ob [Nebensatz]?",
+          "example": "Ab wann sollte ich nachfragen, ob mein Antrag überhaupt bearbeitet wird?",
+          "translation": "С какого момента мне стоит уточнить, рассматривают ли вообще моё заявление?",
           "examples": [
             {
-              "text": "**Zu welchem Zeitpunkt sollten wir fragen, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "В какой момент нам следует спросить, команде нужен ещё день для решения?"
+              "text": "**Ab wann sollte ich nachfragen, ob mein Antrag überhaupt bearbeitet wird?**",
+              "translation_ru": "С какого момента мне стоит уточнить, рассматривают ли вообще моё заявление?"
             },
             {
-              "text": "**Zu welchem Zeitpunkt sollten wir fragen, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "В какой момент нам следует спросить, обновлённым планом ещё не поделились?"
+              "text": "**Zu welchem Zeitpunkt sollten wir nachfragen, ob die Nachbarn mit dem Umbau einverstanden sind?**",
+              "translation_ru": "Когда нам стоит уточнить, согласны ли соседи с перепланировкой?"
             },
             {
-              "text": "**Zu welchem Zeitpunkt sollten wir fragen, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "В какой момент нам следует спросить, нам следует сравнить два варианта?"
+              "text": "**Ab wann sollte eine Bewerberin nachfragen, ob auch Teilzeit möglich wäre?**",
+              "translation_ru": "На каком этапе соискательнице стоит спросить, возможна ли работа на неполный день?"
             },
             {
-              "text": "**Zu welchem Zeitpunkt sollten wir fragen, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "В какой момент нам следует спросить, клиент попросил больше деталей?"
+              "text": "**Zu welchem Zeitpunkt sollten die Lehrkräfte nachfragen, ob die Aufgabenstellung für alle verständlich ist?**",
+              "translation_ru": "Когда преподавателям стоит уточнить, всем ли понятно задание?"
             },
             {
-              "text": "**Zu welchem Zeitpunkt sollten wir fragen, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "В какой момент нам следует спросить, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Ab wann solltest du nachfragen, ob du die ausgeliehenen Bücher länger behalten darfst?**",
+              "translation_ru": "Когда тебе стоит спросить, можно ли продлить срок пользования взятыми книгами?"
             },
             {
-              "text": "**Zu welchem Zeitpunkt sollten wir fragen, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "В какой момент нам следует спросить, данные нужно проверить ещё раз?"
+              "text": "**Zu welchem Zeitpunkt sollte der Techniker nachfragen, ob eine Sicherungskopie vorliegt?**",
+              "translation_ru": "На каком этапе техническому специалисту стоит уточнить, есть ли резервная копия?"
             },
             {
-              "text": "**Zu welchem Zeitpunkt sollten wir fragen, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "В какой момент нам следует спросить, встречу перенесли?"
+              "text": "**Ab wann sollten wir nachfragen, ob der Termin wegen des Streiks verschoben wird?**",
+              "translation_ru": "Когда нам стоит поинтересоваться, перенесут ли встречу из-за забастовки?"
             }
           ]
         }
       ],
       "formulas": [
-        "At what point should we ask whether [the team needs another day to decide]?",
-        "Zu welchem Zeitpunkt sollten wir fragen, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "At what point should [subject] ask whether [clause]?",
+        "Ab wann / Zu welchem Zeitpunkt sollte(n) [Subjekt] nachfragen, ob [Nebensatz]?"
       ],
       "gen": {
         "status": "curated",
@@ -291,85 +291,85 @@
       "id": "QSTQTM031",
       "group_id": "QTM",
       "set_id": "QTM",
-      "title_ru": "До какого срока нам нужно решить, команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «До какого срока нам нужно решить, команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "К какому сроку нужно принять решение",
+      "metaphor_ru": "Уточните последний допустимый срок выбора. By when соответствует bis wann, а не how long: речь о конечной дате или моменте. После whether или if в косвенном вопросе английский сохраняет прямой порядок слов; после ob немецкий ставит спрягаемый глагол в конец.",
       "langs": [
         {
           "lang": "en",
-          "formula": "By when must we decide if [the team needs another day to decide]?",
-          "example": "By when must we decide if the team needs another day to decide?",
-          "translation": "До какого срока нам нужно решить, команде нужен ещё день для решения?",
+          "formula": "By when must [subject] decide whether [clause / to-infinitive]? / By when do/does [subject] have/need to decide whether [clause / to-infinitive]?",
+          "example": "By when do we need to decide whether to renew the lease?",
+          "translation": "К какому сроку нам нужно решить, продлевать ли договор аренды?",
           "examples": [
             {
-              "text": "**By when must we decide if the team needs another day to decide?**",
-              "translation_ru": "До какого срока нам нужно решить, команде нужен ещё день для решения?"
+              "text": "**By when do we need to decide whether to renew the lease?**",
+              "translation_ru": "К какому сроку нам нужно решить, продлевать ли договор аренды?"
             },
             {
-              "text": "**By when must we decide if the revised plan has not been shared yet?**",
-              "translation_ru": "До какого срока нам нужно решить, обновлённым планом ещё не поделились?"
+              "text": "**By when must the council decide whether it will pedestrianise the square?**",
+              "translation_ru": "К какому сроку муниципальный совет должен решить, станет ли площадь пешеходной?"
             },
             {
-              "text": "**By when must we decide if we should compare the two options?**",
-              "translation_ru": "До какого срока нам нужно решить, нам следует сравнить два варианта?"
+              "text": "**By when does the applicant have to decide whether to accept the scholarship?**",
+              "translation_ru": "К какому сроку соискателю нужно решить, принимать ли стипендию?"
             },
             {
-              "text": "**By when must we decide if the client asked for more detail?**",
-              "translation_ru": "До какого срока нам нужно решить, клиент попросил больше деталей?"
+              "text": "**By when do you need to decide whether you are bringing a guest?**",
+              "translation_ru": "К какому сроку тебе нужно решить, придёшь ли ты с гостем?"
             },
             {
-              "text": "**By when must we decide if the pilot may continue next month?**",
-              "translation_ru": "До какого срока нам нужно решить, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**By when must the publishers decide whether the manuscript needs further revisions?**",
+              "translation_ru": "К какому сроку издатели должны решить, нужна ли рукописи дополнительная доработка?"
             },
             {
-              "text": "**By when must we decide if the data need another check?**",
-              "translation_ru": "До какого срока нам нужно решить, данные нужно проверить ещё раз?"
+              "text": "**By when do the volunteers have to decide whether they can cover the night shift?**",
+              "translation_ru": "К какому сроку волонтёры должны решить, смогут ли они выйти в ночную смену?"
             },
             {
-              "text": "**By when must we decide if the meeting was moved?**",
-              "translation_ru": "До какого срока нам нужно решить, встречу перенесли?"
+              "text": "**By when do I need to decide whether to appeal the fine?**",
+              "translation_ru": "К какому сроку мне нужно решить, обжаловать ли штраф?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Bis wann müssen wir entscheiden, ob [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Bis wann müssen wir entscheiden, ob das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "До какого срока нам нужно решить, команде нужен ещё день для решения?",
+          "formula": "Bis wann muss/müssen [Subjekt] entscheiden, ob [Nebensatz]?",
+          "example": "Bis wann müssen wir entscheiden, ob wir den Mietvertrag verlängern?",
+          "translation": "К какому сроку нам нужно решить, продлевать ли договор аренды?",
           "examples": [
             {
-              "text": "**Bis wann müssen wir entscheiden, ob das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "До какого срока нам нужно решить, команде нужен ещё день для решения?"
+              "text": "**Bis wann müssen wir entscheiden, ob wir den Mietvertrag verlängern?**",
+              "translation_ru": "К какому сроку нам нужно решить, продлевать ли договор аренды?"
             },
             {
-              "text": "**Bis wann müssen wir entscheiden, ob der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "До какого срока нам нужно решить, обновлённым планом ещё не поделились?"
+              "text": "**Bis wann muss der Stadtrat entscheiden, ob die Straße für Autos gesperrt wird?**",
+              "translation_ru": "К какому сроку городской совет должен решить, закроют ли улицу для автомобилей?"
             },
             {
-              "text": "**Bis wann müssen wir entscheiden, ob wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "До какого срока нам нужно решить, нам следует сравнить два варианта?"
+              "text": "**Bis wann muss sie entscheiden, ob sie das Stipendium annimmt?**",
+              "translation_ru": "К какому сроку ей нужно решить, принимать ли стипендию?"
             },
             {
-              "text": "**Bis wann müssen wir entscheiden, ob der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "До какого срока нам нужно решить, клиент попросил больше деталей?"
+              "text": "**Bis wann musst du entscheiden, ob du jemanden zur Feier mitbringst?**",
+              "translation_ru": "К какому сроку тебе нужно решить, придёшь ли ты на праздник с кем-нибудь?"
             },
             {
-              "text": "**Bis wann müssen wir entscheiden, ob das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "До какого срока нам нужно решить, пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Bis wann muss der Verlag entscheiden, ob das Buch noch einmal überarbeitet wird?**",
+              "translation_ru": "К какому сроку издательство должно решить, будут ли ещё раз дорабатывать книгу?"
             },
             {
-              "text": "**Bis wann müssen wir entscheiden, ob die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "До какого срока нам нужно решить, данные нужно проверить ещё раз?"
+              "text": "**Bis wann müssen die Helfer entscheiden, ob sie am Wochenende einspringen können?**",
+              "translation_ru": "К какому сроку помощники должны решить, смогут ли они подменить кого-нибудь на выходных?"
             },
             {
-              "text": "**Bis wann müssen wir entscheiden, ob die Sitzung verschoben wurde?**",
-              "translation_ru": "До какого срока нам нужно решить, встречу перенесли?"
+              "text": "**Bis wann muss ich entscheiden, ob ich gegen den Bescheid Widerspruch einlege?**",
+              "translation_ru": "К какому сроку мне нужно решить, подавать ли возражение на официальное решение?"
             }
           ]
         }
       ],
       "formulas": [
-        "By when must we decide if [the team needs another day to decide]?",
-        "Bis wann müssen wir entscheiden, ob [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "By when must [subject] decide whether [clause / to-infinitive]? / By when do/does [subject] have/need to decide whether [clause / to-infinitive]?",
+        "Bis wann muss/müssen [Subjekt] entscheiden, ob [Nebensatz]?"
       ],
       "gen": {
         "status": "curated",

@@ -28,11 +28,13 @@ export function isLensMetalinguistic(text, language = "en") {
 
 export function isInformativeLensSegment(segment = "") {
   const normalized = normalizeLensText(segment);
-  if (!normalized || LENS_STOP_SEGMENTS.has(normalized)) return false;
+  // Single-letter formula notation (e.g. V for a verb) is not lexical evidence.
+  if (normalized.length < 2 || LENS_STOP_SEGMENTS.has(normalized)) return false;
   return /[\p{L}\p{N}]/u.test(normalized);
 }
 
 export function extractLensLiteralSegments(formula = "") {
+  const seen = new Set();
   return String(formula)
     .replaceAll("**", "")
     .split(/\[[^\]]+\]|\{[^}]+\}|<[^>]+>/g)
@@ -41,7 +43,20 @@ export function extractLensLiteralSegments(formula = "") {
       .replace(/^[\s,;:.!?()\-–—+/|]+|[\s,;:.!?()\-–—+/|]+$/g, "")
       .replaceAll(/\s+/g, " ")
       .trim())
-    .filter(isInformativeLensSegment);
+    .filter((segment) => {
+      const key = normalizeLensText(segment);
+      if (!isInformativeLensSegment(segment) || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+}
+
+// Match whole lexical units, not substrings of unrelated words.
+function literalPattern(segment, flags = "u") {
+  const escaped = normalizeLensText(segment)
+    .replace(/[.*+?^$(){}|[\]\\]/g, "\\$&")
+    .replaceAll(" ", "\\s+");
+  return new RegExp("(?<![\\p{L}\\p{M}\\p{N}_])" + escaped + "(?![\\p{L}\\p{M}\\p{N}_])", flags);
 }
 
 function languageRecord(pattern, language) {
@@ -82,7 +97,7 @@ export function rankLensPatterns(patterns, text, language = "en", limit = 6) {
       const lang = languageRecord(pattern, language);
       if (!lang) return null;
       const segments = extractLensLiteralSegments(lang.formula);
-      const hits = segments.filter((segment) => normalizedText.includes(normalizeLensText(segment)));
+      const hits = segments.filter((segment) => literalPattern(segment).test(normalizedText));
       const examples = [lang.example, ...(lang.examples || []).map((item) => item.text)].filter(Boolean);
       const exampleMatch = examples.find((example) => {
         const normalized = normalizeLensText(example);

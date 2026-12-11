@@ -6,85 +6,85 @@
       "id": "FUNFEL001",
       "group_id": "FEL",
       "set_id": "FEL",
-      "title_ru": "Меня беспокоит, что команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «чувства и реакции» в живом контексте.",
+      "title_ru": "Выразить обеспокоенность конкретной ситуацией",
+      "metaphor_ru": "Be concerned that вводит содержание беспокойства, а не обязательно доказанный факт. В немецком besorgt sein, dass подходит для выражения обеспокоенности; в придаточном глагол стоит в конце. В зависимости от ситуации можно менять степень беспокойства, лицо и время, не выдавая опасение за установленный вывод.",
       "langs": [
         {
           "lang": "en",
-          "formula": "I am concerned that [the team needs another day to decide].",
-          "example": "I am concerned that the team needs another day to decide.",
-          "translation": "Меня беспокоит, что команде нужен ещё день для решения.",
+          "formula": "[Subject] [be] concerned that [subject + verb].",
+          "example": "I'm concerned that the children are getting used to eating dinner in front of a screen.",
+          "translation": "Меня беспокоит, что дети привыкают ужинать перед экраном.",
           "examples": [
             {
-              "text": "**I am concerned that the team needs another day to decide.**",
-              "translation_ru": "Меня беспокоит, что команде нужен ещё день для решения."
+              "text": "**I'm concerned that the children are getting used to eating dinner in front of a screen.**",
+              "translation_ru": "Меня беспокоит, что дети привыкают ужинать перед экраном."
             },
             {
-              "text": "**I am concerned that the revised plan has not been shared yet.**",
-              "translation_ru": "Меня беспокоит, что обновлённым планом ещё не поделились."
+              "text": "**Several residents are concerned that the proposed bypass will bring more traffic into their neighbourhood.**",
+              "translation_ru": "Несколько жителей обеспокоены тем, что новая объездная дорога увеличит транспортный поток в их районе."
             },
             {
-              "text": "**I am concerned that we should compare the two options.**",
-              "translation_ru": "Меня беспокоит, что нам следует сравнить два варианта."
+              "text": "**She was concerned that her apology might sound insincere.**",
+              "translation_ru": "Она переживала, что её извинения могут прозвучать неискренне."
             },
             {
-              "text": "**I am concerned that the client asked for more detail.**",
-              "translation_ru": "Меня беспокоит, что клиент попросил больше деталей."
+              "text": "**We're particularly concerned that the backup has never been tested under realistic conditions.**",
+              "translation_ru": "Нас особенно беспокоит, что резервную копию ни разу не проверяли в реальных условиях."
             },
             {
-              "text": "**I am concerned that the pilot may continue next month.**",
-              "translation_ru": "Меня беспокоит, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**The tutor is concerned that quieter students rarely get a chance to speak.**",
+              "translation_ru": "Преподаватель обеспокоен тем, что более сдержанные учащиеся редко получают возможность высказаться."
             },
             {
-              "text": "**I am concerned that the data need another check.**",
-              "translation_ru": "Меня беспокоит, что данные нужно проверить ещё раз."
+              "text": "**Are you concerned that accepting the offer would leave you with less time for your family?**",
+              "translation_ru": "Тебя беспокоит, что, приняв предложение, ты будешь проводить меньше времени с семьёй?"
             },
             {
-              "text": "**I am concerned that the meeting was moved.**",
-              "translation_ru": "Меня беспокоит, что встречу перенесли."
+              "text": "**I wasn't concerned that the price would rise; I was concerned that the repairs wouldn't last.**",
+              "translation_ru": "Я беспокоился не о том, что цена вырастет, а о том, что ремонт окажется недолговечным."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Ich bin besorgt, dass [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Ich bin besorgt, dass das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Меня беспокоит, что команде нужен ещё день для решения.",
+          "formula": "[Subjekt] [sein] besorgt, dass [Subjekt ... Verb].",
+          "example": "Ich bin besorgt, dass sich der Schimmel hinter dem Schrank weiter ausbreitet.",
+          "translation": "Меня беспокоит, что плесень за шкафом продолжает распространяться.",
           "examples": [
             {
-              "text": "**Ich bin besorgt, dass das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Меня беспокоит, что команде нужен ещё день для решения."
+              "text": "**Ich bin besorgt, dass sich der Schimmel hinter dem Schrank weiter ausbreitet.**",
+              "translation_ru": "Меня беспокоит, что плесень за шкафом продолжает распространяться."
             },
             {
-              "text": "**Ich bin besorgt, dass der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Меня беспокоит, что обновлённым планом ещё не поделились."
+              "text": "**Viele Anwohner sind besorgt, dass die einzige Busverbindung am Abend wegfallen könnte.**",
+              "translation_ru": "Многие жители обеспокоены тем, что единственный вечерний автобусный маршрут могут отменить."
             },
             {
-              "text": "**Ich bin besorgt, dass wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Меня беспокоит, что нам следует сравнить два варианта."
+              "text": "**Sie war besorgt, dass ihre Kritik als persönlicher Angriff verstanden werden könnte.**",
+              "translation_ru": "Она переживала, что её замечания могут воспринять как личный выпад."
             },
             {
-              "text": "**Ich bin besorgt, dass der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Меня беспокоит, что клиент попросил больше деталей."
+              "text": "**Wir sind zunehmend besorgt, dass die Protokolldateien vertrauliche Angaben enthalten.**",
+              "translation_ru": "Нас всё больше беспокоит, что журналы событий содержат конфиденциальные сведения."
             },
             {
-              "text": "**Ich bin besorgt, dass das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Меня беспокоит, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**Der Trainer ist besorgt, dass sich die jüngeren Spieler zu wenig Erholung gönnen.**",
+              "translation_ru": "Тренер обеспокоен тем, что младшие игроки недостаточно отдыхают."
             },
             {
-              "text": "**Ich bin besorgt, dass die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Меня беспокоит, что данные нужно проверить ещё раз."
+              "text": "**Bist du besorgt, dass du mit dem Lerntempo der Gruppe nicht mithalten kannst?**",
+              "translation_ru": "Ты переживаешь, что не сможешь учиться в темпе группы?"
             },
             {
-              "text": "**Ich bin besorgt, dass die Sitzung verschoben wurde.**",
-              "translation_ru": "Меня беспокоит, что встречу перенесли."
+              "text": "**Die Eltern waren nicht besorgt, dass ihr Sohn Fehler machte, sondern dass er sich nichts mehr zutraute.**",
+              "translation_ru": "Родителей беспокоило не то, что сын ошибался, а то, что он перестал верить в свои силы."
             }
           ]
         }
       ],
       "formulas": [
-        "I am concerned that [the team needs another day to decide].",
-        "Ich bin besorgt, dass [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "[Subject] [be] concerned that [subject + verb].",
+        "[Subjekt] [sein] besorgt, dass [Subjekt ... Verb]."
       ],
       "gen": {
         "status": "curated",
@@ -101,85 +101,85 @@
       "id": "FUNFEL011",
       "group_id": "FEL",
       "set_id": "FEL",
-      "title_ru": "Обнадёживает, что команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «чувства и реакции» в живом контексте.",
+      "title_ru": "Назвать факт, который успокаивает или вселяет уверенность",
+      "metaphor_ru": "It is reassuring that оценивает факт как источник спокойствия или уверенности; it — формальное подлежащее, содержание раскрывается в that-придаточном. В немецком Es ist beruhigend, dass ... передаёт ту же оценку; Возможен также Beruhigend ist, dass ... при вынесении оценки на первое место. Не путайте с радостью: здесь важнее снятие сомнения или тревоги.",
       "langs": [
         {
           "lang": "en",
-          "formula": "It is reassuring that [the team needs another day to decide].",
-          "example": "It is reassuring that the team needs another day to decide.",
-          "translation": "Обнадёживает, что команде нужен ещё день для решения.",
+          "formula": "It [is/was] reassuring that [subject + verb].",
+          "example": "It's reassuring that the building has a second escape route in case the main staircase is blocked.",
+          "translation": "Успокаивает то, что в здании есть запасной путь эвакуации на случай, если главная лестница окажется заблокирована.",
           "examples": [
             {
-              "text": "**It is reassuring that the team needs another day to decide.**",
-              "translation_ru": "Обнадёживает, что команде нужен ещё день для решения."
+              "text": "**It's reassuring that the building has a second escape route in case the main staircase is blocked.**",
+              "translation_ru": "Успокаивает то, что в здании есть запасной путь эвакуации на случай, если главная лестница окажется заблокирована."
             },
             {
-              "text": "**It is reassuring that the revised plan has not been shared yet.**",
-              "translation_ru": "Обнадёживает, что обновлённым планом ещё не поделились."
+              "text": "**It was reassuring that the teacher admitted she didn't know the answer instead of making one up.**",
+              "translation_ru": "Обнадёживало то, что преподаватель честно призналась, что не знает ответа, вместо того чтобы выдумывать его."
             },
             {
-              "text": "**It is reassuring that we should compare the two options.**",
-              "translation_ru": "Обнадёживает, что нам следует сравнить два варианта."
+              "text": "**It's reassuring that we can undo the changes without losing anyone's work.**",
+              "translation_ru": "Успокаивает то, что мы можем отменить изменения, не потеряв ничьих результатов работы."
             },
             {
-              "text": "**It is reassuring that the client asked for more detail.**",
-              "translation_ru": "Обнадёживает, что клиент попросил больше деталей."
+              "text": "**It was particularly reassuring that the neighbours offered to look after our cat at short notice.**",
+              "translation_ru": "Особенно успокоило то, что соседи согласились присмотреть за нашей кошкой, хотя мы обратились к ним в последний момент."
             },
             {
-              "text": "**It is reassuring that the pilot may continue next month.**",
-              "translation_ru": "Обнадёживает, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**It's reassuring that the independent survey reached much the same conclusion.**",
+              "translation_ru": "Обнадёживает, что независимое исследование привело примерно к тому же выводу."
             },
             {
-              "text": "**It is reassuring that the data need another check.**",
-              "translation_ru": "Обнадёживает, что данные нужно проверить ещё раз."
+              "text": "**Isn't it reassuring that you can take a break from the course and pick it up again later?**",
+              "translation_ru": "Разве не успокаивает то, что можно прервать обучение и продолжить его позже?"
             },
             {
-              "text": "**It is reassuring that the meeting was moved.**",
-              "translation_ru": "Обнадёживает, что встречу перенесли."
+              "text": "**It was reassuring that the mediator gave both sides enough time to explain what had happened.**",
+              "translation_ru": "Успокаивало то, что посредник дал обеим сторонам достаточно времени, чтобы объяснить произошедшее."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Es ist beruhigend, dass [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Es ist beruhigend, dass das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Обнадёживает, что команде нужен ещё день для решения.",
+          "formula": "Es [ist/war] beruhigend, dass [Subjekt ... Verb]. / Beruhigend ist, dass [Subjekt ... Verb].",
+          "example": "Es ist beruhigend, dass der Vermieter die undichten Fenster noch vor dem Winter austauschen lässt.",
+          "translation": "Успокаивает то, что арендодатель распорядился заменить негерметичные окна ещё до зимы.",
           "examples": [
             {
-              "text": "**Es ist beruhigend, dass das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Обнадёживает, что команде нужен ещё день для решения."
+              "text": "**Es ist beruhigend, dass der Vermieter die undichten Fenster noch vor dem Winter austauschen lässt.**",
+              "translation_ru": "Успокаивает то, что арендодатель распорядился заменить негерметичные окна ещё до зимы."
             },
             {
-              "text": "**Es ist beruhigend, dass der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Обнадёживает, что обновлённым планом ещё не поделились."
+              "text": "**Es war beruhigend, dass die Kinder auch bei einem Stromausfall wussten, an wen sie sich wenden konnten.**",
+              "translation_ru": "Успокаивало то, что дети даже при отключении электричества знали, к кому обратиться."
             },
             {
-              "text": "**Es ist beruhigend, dass wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Обнадёживает, что нам следует сравнить два варианта."
+              "text": "**Beruhigend ist, dass wir die ursprünglichen Dateien jederzeit wiederherstellen können.**",
+              "translation_ru": "Успокаивает то, что мы в любой момент можем восстановить исходные файлы."
             },
             {
-              "text": "**Es ist beruhigend, dass der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Обнадёживает, что клиент попросил больше деталей."
+              "text": "**Es war besonders beruhigend, dass die Ärztin sich Zeit für unsere Rückfragen nahm.**",
+              "translation_ru": "Особенно успокоило то, что врач уделила время нашим дополнительным вопросам."
             },
             {
-              "text": "**Es ist beruhigend, dass das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Обнадёживает, что пилотный проект может продолжиться в следующем месяце."
+              "text": "**Es ist beruhigend, dass die Fahrkarten auch im nächsten Zug gültig sind.**",
+              "translation_ru": "Успокаивает то, что билеты действительны и в следующем поезде."
             },
             {
-              "text": "**Es ist beruhigend, dass die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Обнадёживает, что данные нужно проверить ещё раз."
+              "text": "**Ist es nicht beruhigend, dass du die Entscheidung noch einmal überdenken kannst?**",
+              "translation_ru": "Разве не успокаивает то, что ты ещё можешь пересмотреть решение?"
             },
             {
-              "text": "**Es ist beruhigend, dass die Sitzung verschoben wurde.**",
-              "translation_ru": "Обнадёживает, что встречу перенесли."
+              "text": "**Beruhigend ist, dass beide Seiten trotz des Streits weiterhin miteinander sprechen.**",
+              "translation_ru": "Обнадёживает, что, несмотря на спор, обе стороны продолжают разговаривать друг с другом."
             }
           ]
         }
       ],
       "formulas": [
-        "It is reassuring that [the team needs another day to decide].",
-        "Es ist beruhigend, dass [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "It [is/was] reassuring that [subject + verb].",
+        "Es [ist/war] beruhigend, dass [Subjekt ... Verb]. / Beruhigend ist, dass [Subjekt ... Verb]."
       ],
       "gen": {
         "status": "curated",
@@ -291,85 +291,85 @@
       "id": "FUNFEL031",
       "group_id": "FEL",
       "set_id": "FEL",
-      "title_ru": "Было бы досадно, если команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «чувства и реакции» в живом контексте.",
+      "title_ru": "Выразить сожаление о возможном исходе",
+      "metaphor_ru": "Для гипотетической эмоциональной реакции используйте It would be… if… с формой прошедшего времени в условном придаточном. В немецком это Es wäre… wenn… с Konjunktiv II (würde, könnte или соответствующая форма). Не путайте воображаемую ситуацию с уже установленным фактом.",
       "langs": [
         {
           "lang": "en",
-          "formula": "It would be frustrating if [the team needs another day to decide].",
-          "example": "It would be frustrating if the team needs another day to decide.",
-          "translation": "Было бы досадно, если команде нужен ещё день для решения.",
+          "formula": "It would be [frustrating/disappointing/a shame] if [hypothetical situation].",
+          "example": "It would be frustrating if the library closed just as more students started using it.",
+          "translation": "Было бы досадно, если бы библиотека закрылась как раз тогда, когда туда стало ходить больше студентов.",
           "examples": [
             {
-              "text": "**It would be frustrating if the team needs another day to decide.**",
-              "translation_ru": "Было бы досадно, если команде нужен ещё день для решения."
+              "text": "**It would be frustrating if the library closed just as more students started using it.**",
+              "translation_ru": "Было бы досадно, если бы библиотека закрылась как раз тогда, когда туда стало ходить больше студентов."
             },
             {
-              "text": "**It would be frustrating if the revised plan has not been shared yet.**",
-              "translation_ru": "Было бы досадно, если обновлённым планом ещё не поделились."
+              "text": "**It would be a shame if we lost those family recordings because nobody made a backup.**",
+              "translation_ru": "Было бы жаль потерять семейные записи только потому, что никто не сделал резервную копию."
             },
             {
-              "text": "**It would be frustrating if we should compare the two options.**",
-              "translation_ru": "Было бы досадно, если нам следует сравнить два варианта."
+              "text": "**Wouldn't it be disappointing if the concert were cancelled after everyone had travelled so far?**",
+              "translation_ru": "Разве не было бы обидно, если бы концерт отменили после того, как все приехали издалека?"
             },
             {
-              "text": "**It would be frustrating if the client asked for more detail.**",
-              "translation_ru": "Было бы досадно, если клиент попросил больше деталей."
+              "text": "**I'd find it frustrating if an app demanded access to my contacts just to show a timetable.**",
+              "translation_ru": "Меня бы раздражало, если бы приложение требовало доступ к контактам только ради расписания."
             },
             {
-              "text": "**It would be frustrating if the pilot may continue next month.**",
-              "translation_ru": "Было бы досадно, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**It would be hurtful if she heard about our move from a neighbour rather than from us.**",
+              "translation_ru": "Ей было бы обидно узнать о нашем переезде от соседа, а не от нас."
             },
             {
-              "text": "**It would be frustrating if the data need another check.**",
-              "translation_ru": "Было бы досадно, если данные нужно проверить ещё раз."
+              "text": "**It wouldn't be so disappointing if we could at least visit the museum another day.**",
+              "translation_ru": "Было бы не так обидно, если бы мы хотя бы смогли сходить в музей в другой день."
             },
             {
-              "text": "**It would be frustrating if the meeting was moved.**",
-              "translation_ru": "Было бы досадно, если встречу перенесли."
+              "text": "**It would be frustrating if the repair fixed the noise but left the leak untouched.**",
+              "translation_ru": "Было бы досадно, если бы ремонт устранил шум, но протечку оставил как есть."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Es wäre frustrierend, wenn [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Es wäre frustrierend, wenn das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Было бы досадно, если команде нужен ещё день для решения.",
+          "formula": "Es wäre [ärgerlich/enttäuschend/schade], wenn [Konjunktiv-II-Situation].",
+          "example": "Es wäre ärgerlich, wenn die Bibliothek ausgerechnet jetzt schließen würde, wo immer mehr Studierende dorthin kommen.",
+          "translation": "Было бы досадно, если бы библиотека закрылась как раз теперь, когда туда ходит всё больше студентов.",
           "examples": [
             {
-              "text": "**Es wäre frustrierend, wenn das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Было бы досадно, если команде нужен ещё день для решения."
+              "text": "**Es wäre ärgerlich, wenn die Bibliothek ausgerechnet jetzt schließen würde, wo immer mehr Studierende dorthin kommen.**",
+              "translation_ru": "Было бы досадно, если бы библиотека закрылась как раз теперь, когда туда ходит всё больше студентов."
             },
             {
-              "text": "**Es wäre frustrierend, wenn der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Было бы досадно, если обновлённым планом ещё не поделились."
+              "text": "**Es wäre schade, wenn wir die alten Familienaufnahmen verlieren würden, nur weil niemand eine Sicherungskopie gemacht hat.**",
+              "translation_ru": "Было бы жаль потерять старые семейные записи только потому, что никто не сделал резервную копию."
             },
             {
-              "text": "**Es wäre frustrierend, wenn wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Было бы досадно, если нам следует сравнить два варианта."
+              "text": "**Wäre es nicht enttäuschend, wenn das Konzert abgesagt würde, nachdem alle so weit angereist sind?**",
+              "translation_ru": "Разве не было бы обидно, если бы концерт отменили после того, как все приехали издалека?"
             },
             {
-              "text": "**Es wäre frustrierend, wenn der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Было бы досадно, если клиент попросил больше деталей."
+              "text": "**Ich fände es ärgerlich, wenn eine App nur für den Fahrplan Zugriff auf meine Kontakte verlangen würde.**",
+              "translation_ru": "Меня бы раздражало, если бы приложение требовало доступ к контактам только ради расписания."
             },
             {
-              "text": "**Es wäre frustrierend, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Было бы досадно, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**Es wäre verletzend, wenn sie von unserem Umzug durch einen Nachbarn und nicht von uns erfahren würde.**",
+              "translation_ru": "Ей было бы обидно узнать о нашем переезде от соседа, а не от нас."
             },
             {
-              "text": "**Es wäre frustrierend, wenn die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Было бы досадно, если данные нужно проверить ещё раз."
+              "text": "**Es wäre nicht ganz so enttäuschend, wenn wir das Museum wenigstens an einem anderen Tag besuchen könnten.**",
+              "translation_ru": "Было бы не так обидно, если бы мы хотя бы смогли сходить в музей в другой день."
             },
             {
-              "text": "**Es wäre frustrierend, wenn die Sitzung verschoben wurde.**",
-              "translation_ru": "Было бы досадно, если встречу перенесли."
+              "text": "**Es wäre ärgerlich, wenn die Reparatur zwar das Geräusch beseitigen würde, das Leck aber bestehen bliebe.**",
+              "translation_ru": "Было бы досадно, если бы ремонт устранил шум, но протечку оставил как есть."
             }
           ]
         }
       ],
       "formulas": [
-        "It would be frustrating if [the team needs another day to decide].",
-        "Es wäre frustrierend, wenn [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "It would be [frustrating/disappointing/a shame] if [hypothetical situation].",
+        "Es wäre [ärgerlich/enttäuschend/schade], wenn [Konjunktiv-II-Situation]."
       ],
       "gen": {
         "status": "curated",
