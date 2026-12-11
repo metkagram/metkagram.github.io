@@ -197,17 +197,17 @@
       "group_id": "PRM",
       "set_id": "PRM",
       "title_ru": "Запросить разрешение до совершения действия",
-      "metaphor_ru": "В английском пассив permission/consent should or must be sought подчёркивает обязательный предварительный шаг, а before + форма на -ing называет действие. Немецкая конструкция Zustimmung/Genehmigung einholen в пассиве с модальным глаголом сохраняет этот акцент; в придаточном с bevor глагол в конце. Should выражает рекомендацию или норму, must — обязательность.",
+      "metaphor_ru": "В английском пассив permission/consent should or must be sought подчёркивает обязательный предварительный шаг, а before + форма на -ing называет действие. Немецкая конструкция Zustimmung/Genehmigung einholen в пассиве с модальным глаголом сохраняет этот акцент; в придаточном с bevor глагол в конце. Should выражает рекомендацию или норму, must — обязательность. Seek permission означает запросить разрешение, а не гарантированно получить его; eine Genehmigung einholen обычно подразумевает получение разрешения.",
       "langs": [
         {
           "lang": "en",
           "formula": "Permission/consent [should/must] be sought (from [person]) before [verb-ing + complement].",
           "example": "Permission should be sought from the photographer before reproducing an image in a brochure.",
-          "translation": "Прежде чем воспроизводить изображение в брошюре, следует получить разрешение фотографа.",
+          "translation": "Прежде чем воспроизводить изображение в брошюре, следует запросить разрешение фотографа.",
           "examples": [
             {
               "text": "**Permission should be sought from the photographer before reproducing an image in a brochure.**",
-              "translation_ru": "Прежде чем воспроизводить изображение в брошюре, следует получить разрешение фотографа."
+              "translation_ru": "Прежде чем воспроизводить изображение в брошюре, следует запросить разрешение фотографа."
             },
             {
               "text": "**Consent must be sought before recording a confidential conversation.**",
@@ -219,7 +219,7 @@
             },
             {
               "text": "**Consent should be sought before quoting a student's personal account in a public presentation.**",
-              "translation_ru": "Прежде чем цитировать личную историю учащегося в публичном выступлении, следует получить его согласие."
+              "translation_ru": "Прежде чем цитировать личную историю учащегося в публичном выступлении, следует запросить его согласие."
             },
             {
               "text": "**Permission must be sought before accessing someone else's account for maintenance purposes.**",
@@ -227,7 +227,7 @@
             },
             {
               "text": "**Permission should be sought from the venue owner before rearranging the furniture.**",
-              "translation_ru": "Прежде чем переставлять мебель, следует получить разрешение владельца помещения."
+              "translation_ru": "Прежде чем переставлять мебель, следует запросить разрешение владельца помещения."
             },
             {
               "text": "**Consent should be sought from the interviewee before publishing their name alongside the quotation.**",
@@ -237,13 +237,13 @@
         },
         {
           "lang": "de",
-          "formula": "Bevor [Subjekt ... Verb], sollte/muss [Zustimmung/Genehmigung] eingeholt werden.",
+          "formula": "Bevor [Subjekt ... Verb], sollte/muss [Zustimmung/Genehmigung/Einwilligung] eingeholt werden.",
           "example": "Bevor man die Fassade eines Mietshauses verändert, sollte die Zustimmung des Eigentümers eingeholt werden.",
-          "translation": "Прежде чем менять фасад арендного дома, следует получить согласие собственника.",
+          "translation": "Прежде чем менять фасад дома со сдаваемыми квартирами, следует получить согласие собственника.",
           "examples": [
             {
               "text": "**Bevor man die Fassade eines Mietshauses verändert, sollte die Zustimmung des Eigentümers eingeholt werden.**",
-              "translation_ru": "Прежде чем менять фасад арендного дома, следует получить согласие собственника."
+              "translation_ru": "Прежде чем менять фасад дома со сдаваемыми квартирами, следует получить согласие собственника."
             },
             {
               "text": "**Bevor personenbezogene Interviews archiviert werden, muss die Einwilligung der Befragten eingeholt werden.**",
@@ -274,7 +274,7 @@
       ],
       "formulas": [
         "Permission/consent [should/must] be sought (from [person]) before [verb-ing + complement].",
-        "Bevor [Subjekt ... Verb], sollte/muss [Zustimmung/Genehmigung] eingeholt werden."
+        "Bevor [Subjekt ... Verb], sollte/muss [Zustimmung/Genehmigung/Einwilligung] eingeholt werden."
       ],
       "gen": {
         "status": "curated",
