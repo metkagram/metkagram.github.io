@@ -11,7 +11,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "[Subject] can / could / will take responsibility for [noun / verb-ing] if [condition].",
+          "formula": "[Subject] can / could / will take responsibility for [noun / verb-ing] if [condition]. / Could [subject] take responsibility for [X] if [Y]?",
           "example": "I can take responsibility for feeding the animals if you have to leave before dawn.",
           "translation": "Я могу взять на себя кормление животных, если тебе нужно уехать до рассвета.",
           "examples": [
@@ -47,7 +47,7 @@
         },
         {
           "lang": "de",
-          "formula": "[Subjekt] kann / könnte / wird die Verantwortung für [Akkusativ] übernehmen, wenn [Bedingung].",
+          "formula": "[Subjekt] kann / könnte / wird die Verantwortung für [Akkusativ] übernehmen, wenn [Bedingung]. / [Subjekt] übernimmt die Verantwortung für [X], wenn [Y].",
           "example": "Ich kann die Verantwortung für die Schlüsselübergabe übernehmen, wenn du am Freitag arbeiten musst.",
           "translation": "Я могу взять на себя передачу ключей, если тебе нужно работать в пятницу.",
           "examples": [
@@ -83,8 +83,8 @@
         }
       ],
       "formulas": [
-        "[Subject] can / could / will take responsibility for [noun / verb-ing] if [condition].",
-        "[Subjekt] kann / könnte / wird die Verantwortung für [Akkusativ] übernehmen, wenn [Bedingung]."
+        "[Subject] can / could / will take responsibility for [noun / verb-ing] if [condition]. / Could [subject] take responsibility for [X] if [Y]?",
+        "[Subjekt] kann / könnte / wird die Verantwortung für [Akkusativ] übernehmen, wenn [Bedingung]. / [Subjekt] übernimmt die Verantwortung für [X], wenn [Y]."
       ],
       "gen": {
         "status": "curated",
