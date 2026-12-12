@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { escapeHtml } from '../src/render.mjs';
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, 'dist');
@@ -24,7 +25,7 @@ function canonical(html) { return html.match(/<link\b[^>]*rel=["']canonical["'][
 function h1(html) { return cleanText(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || ''); }
 function isLearning(url, html) {
   const pathname = new URL(url).pathname;
-  return /"@type"\s*:\s*"LearningResource"/.test(html) || /^\/(?:en|ru)\/(?:patterns|practice|lens|contrasts|clinic|glossary)(?:\/|$)/.test(pathname);
+  return /"@type"\s*:\s*"LearningResource"/.test(html) || /^\/(?:en|ru)\/(?:patterns|practice|explore|contrasts|clinic|glossary)(?:\/|$)/.test(pathname);
 }
 function mainHtml(html) { return html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || ''; }
 function normalizeTarget(href, base) {
@@ -34,16 +35,6 @@ function normalizeTarget(href, base) {
     url.hash = ''; url.search = '';
     return url.href;
   } catch { return null; }
-}
-function jobFor(url) {
-  const p = new URL(url).pathname;
-  if (p.includes('/patterns/')) return 'Pattern Atlas';
-  if (p.includes('/practice/')) return 'Pattern Practice';
-  if (p.includes('/lens/')) return 'Pattern Lens';
-  if (p.includes('/contrasts/')) return 'Pattern Contrast';
-  if (p.includes('/clinic/')) return 'Pattern Choice';
-  if (p.includes('/glossary/')) return 'Glossary';
-  return 'Continue learning';
 }
 function relative(url) { const p = new URL(url); return `${p.pathname}${p.search}${p.hash}`; }
 
@@ -73,22 +64,23 @@ for (const page of pages.values()) {
     links.push(target);
   }
 
+  const ru = new URL(page.url).pathname.startsWith('/ru/');
   const shareBar = html.match(/<aside\b[^>]*class=["'][^"']*share-bar[^"']*["'][^>]*data-share-bar[\s\S]*?<\/aside>/i)?.[0] || '';
   if (shareBar && !shareBar.includes('data-save-page')) {
-    const addition = `<button type="button" class="share-button" data-save-page aria-pressed="false">Save</button><button type="button" class="share-button" data-cite-page>Cite</button>`;
+    const addition = `<button type="button" class="share-button" data-save-page aria-pressed="false">${ru ? "Сохранить" : "Save"}</button><button type="button" class="share-button" data-cite-page>${ru ? "Цитировать" : "Cite"}</button>`;
     html = html.replace(/(<div class="share-actions">[\s\S]*?)(<\/div><output class="share-feedback")/i, `$1${addition}$2`);
     utilities.push(page.url);
   } else if (shareBar && shareBar.includes('data-save-page')) utilities.push(page.url);
 
-  if (links.length >= 2 && !html.includes('data-internal-discovery-continuation')) {
-    const cards = links.slice(0, 3).map((target) => {
-      const targetPage = pages.get(target);
-      return `<a class="internal-continuation-card" href="${relative(target)}"><span>${jobFor(target)}</span><strong>${targetPage?.title || cleanText(new URL(target).pathname)}</strong><small>Continue through a canonical Metkagram learning surface already linked from this page.</small></a>`;
+  if (html.includes('data-internal-discovery-continuation')) {
+    enhanced.push(page.url);
+  } else if (links.length >= 2) {
+    const related = links.slice(0, 3).map((target) => {
+      const title = pages.get(target)?.title || cleanText(new URL(target).pathname);
+      return `<a href="${escapeHtml(relative(target))}">${escapeHtml(title)} <span aria-hidden="true">→</span></a>`;
     }).join('');
-    const locale = new URL(page.url).pathname.startsWith('/ru/') ? 'ru' : 'en';
-    const label = locale === 'ru' ? 'Продолжить обучение' : 'Continue learning';
-    const heading = locale === 'ru' ? 'Выберите следующий полезный маршрут.' : 'Choose the next useful route.';
-    const block = `<section class="section-pad ruled internal-continuation" data-internal-discovery-continuation><p class="eyebrow">${label}</p><h2>${heading}</h2><div class="internal-continuation-grid">${cards}</div></section>`;
+    const heading = ru ? 'Смотрите также' : 'Related reading';
+    const block = `<section class="section-pad ruled internal-continuation" data-internal-discovery-continuation><h2>${heading}</h2><div>${related}</div></section>`;
     html = html.replace('</main>', `${block}</main>`);
     enhanced.push(page.url);
   }
@@ -101,10 +93,16 @@ for (const page of pages.values()) {
 const cssFile = path.join(DIST, 'assets', 'styles.css');
 let css = fs.readFileSync(cssFile, 'utf8');
 if (!css.includes('/* ARWP Internal Discovery & Distribution */')) {
-  css += `\n/* ARWP Internal Discovery & Distribution */\n.internal-continuation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.1rem}.internal-continuation-card{display:flex;flex-direction:column;gap:.42rem;padding:1rem;border:1px solid currentColor;text-decoration:none}.internal-continuation-card span{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em}.internal-continuation-card strong{font-size:1.02rem}.internal-continuation-card small{line-height:1.4}.share-button[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:2px}@media(max-width:760px){.internal-continuation-grid{grid-template-columns:1fr}}\n`;
+  css += `\n/* ARWP Internal Discovery & Distribution */\nbody main .internal-continuation { max-width: 73rem; margin-inline: auto; padding-block: 1.65rem 2rem; }
+.internal-continuation h2 { margin: 0 0 .75rem; font: 400 1.65rem/1.2 var(--serif); }
+.internal-continuation div { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap: 0 2rem; }
+.internal-continuation a { padding: .85rem 0; border-top: 1px solid var(--line); font: 500 1rem/1.45 var(--sans); text-decoration: none; overflow-wrap: anywhere; }
+.internal-continuation a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.share-button[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: 2px; }
+`;
   fs.writeFileSync(cssFile, css);
 }
-fs.writeFileSync(path.join(DIST, 'assets', 'internal-discovery.js'), `(()=>{const canonical=()=>document.querySelector('link[rel="canonical"]')?.href||location.href;const title=()=>document.querySelector('h1')?.textContent?.trim()||document.title;const key='metkagram:saved-pages';const feedback=(button,msg)=>{const bar=button.closest('[data-share-bar]');const out=bar?.querySelector('[data-share-feedback]');if(out){out.textContent=msg;setTimeout(()=>out.textContent='',2200)}};document.querySelectorAll('[data-save-page]').forEach(button=>{try{const saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'));button.setAttribute('aria-pressed',String(saved.has(canonical())))}catch{}button.addEventListener('click',()=>{try{const url=canonical(),saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'));if(saved.has(url)){saved.delete(url);button.setAttribute('aria-pressed','false');feedback(button,'Removed from this browser')}else{saved.add(url);button.setAttribute('aria-pressed','true');feedback(button,'Saved in this browser')}localStorage.setItem(key,JSON.stringify([...saved]))}catch{feedback(button,'Could not save')}})});document.querySelectorAll('[data-cite-page]').forEach(button=>button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(\`Metkagram. \${title()}. \${canonical()}\`);feedback(button,'Citation copied')}catch{feedback(button,'Could not copy citation')}}))})();`);
+fs.writeFileSync(path.join(DIST, 'assets', 'internal-discovery.js'), `(()=>{const ru=document.documentElement.lang==='ru';const canonical=()=>document.querySelector('link[rel="canonical"]')?.href||location.href;const title=()=>document.querySelector('h1')?.textContent?.trim()||document.title;const key='metkagram:saved-pages';const feedback=(button,msg)=>{const bar=button.closest('[data-share-bar]');const out=bar?.querySelector('[data-share-feedback]');if(out){out.textContent=msg;setTimeout(()=>out.textContent='',2200)}};document.querySelectorAll('[data-save-page]').forEach(button=>{try{const saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'));button.setAttribute('aria-pressed',String(saved.has(canonical())))}catch{}button.addEventListener('click',()=>{try{const url=canonical(),saved=new Set(JSON.parse(localStorage.getItem(key)||'[]'));if(saved.has(url)){saved.delete(url);button.setAttribute('aria-pressed','false');feedback(button,ru?'Удалено из сохранённых':'Removed from this browser')}else{saved.add(url);button.setAttribute('aria-pressed','true');feedback(button,ru?'Сохранено в этом браузере':'Saved in this browser')}localStorage.setItem(key,JSON.stringify([...saved]))}catch{feedback(button,ru?'Не удалось сохранить':'Could not save')}})});document.querySelectorAll('[data-cite-page]').forEach(button=>button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(\`Metkagram. \${title()}. \${canonical()}\`);feedback(button,ru?'Ссылка для цитирования скопирована':'Citation copied')}catch{feedback(button,ru?'Не удалось скопировать ссылку для цитирования':'Could not copy citation')}}))})();`);
 
 const manifest = { schemaVersion: 1, generatedAt: new Date().toISOString(), arwpRevision: '793483e3404a97f7892e86bcda3fd317d5c7427c', canonicalPageCount: pages.size, learningPageCount: learningUrls.size, continuationPages: enhanced.sort(), utilityPages: utilities.sort(), method: 'derived only from already-rendered same-origin canonical learning links' };
 fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });

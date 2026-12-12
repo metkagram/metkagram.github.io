@@ -2,10 +2,10 @@
   "version": "1.0",
   "site_url": "https://metkagram.github.io/",
   "audience": "B2–C1 English/German learners who understand more language than they can reliably reuse; teachers, researchers and agents are adjacent integration audiences.",
-  "useful_action": "Bring a real sentence to Pattern Lens, inspect one reviewed Frame, produce a new example, and continue to a reviewed learning object.",
+  "useful_action": "Open a published dialogue, inspect a tag before a word, and look for the same mark in the next sentence.",
   "page_urls": [
     "https://metkagram.github.io/en/",
-    "https://metkagram.github.io/en/lens/",
+    "https://metkagram.github.io/en/explore/",
     "https://metkagram.github.io/en/patterns/",
     "https://metkagram.github.io/en/practice/",
     "https://metkagram.github.io/en/method/guides/",
@@ -31,14 +31,14 @@
     ".arwp/site-focus.json",
     ".arwp/internal-discovery.json",
     "ai/site-profile.json",
-    "docs/research/LENS_ACTIVATION_PILOT_V1.md",
+    "docs/PRODUCT_DIRECTION.md",
     ".github/workflows/google-search.yml"
   ],
   "editorial_opportunity": {
-    "status": "implemented-and-measuring",
-    "question": "Does a learner who brings a real sentence complete the reviewed Lens loop: match → own example → structural check → reviewed continuation?",
-    "proof_required": "Use current engineering regressions for retrieval correctness and independent participant evidence for usefulness or repeat pull. Do not reinterpret a returned match or completed check as learning efficacy.",
-    "success_observation": "Measure Useful Reuse Sessions and repeat pull separately from search impressions, indexing, independent AI citations and language-learning outcomes."
+    "status": "implemented",
+    "question": "Can a reader find a text, interpret a tag in context and carry that interpretation into the next sentence?",
+    "proof_required": "Use browser checks for the reading controls and participant observations for how readers interpret the tags.",
+    "success_observation": "Observe whether a reader can explain the role of a tagged word and locate that role in another published sentence."
   },
   "release_state": "production",
   "benchmark_state": "engineering_baseline_published_user_outcomes_pending",

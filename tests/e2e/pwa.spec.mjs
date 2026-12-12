@@ -29,6 +29,7 @@ test("Chromium reads the install manifest and controls public learning routes", 
   await expect(page.locator("html")).toHaveAttribute("lang", "ru");
   await expect(page.locator("[data-pattern-list] > a").first()).toBeVisible();
   await page.goto("/en/lens/");
+  await expect(page).toHaveURL(/\/en\/explore\/$/);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
 });
 
@@ -42,6 +43,6 @@ test("offline shell falls back without replacing an unavailable lesson with stal
   await page.goto("/en/method/", { waitUntil: "domcontentloaded" });
   await expect(page.getByRole("heading", { name: "Metkagram is offline" })).toBeVisible();
   await page.goto("/en/", { waitUntil: "domcontentloaded" });
-  await expect(page.getByRole("heading", { name: "Learn a language through patterns." })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Learn a language with annotated sentences." })).toBeVisible();
   await context.setOffline(false);
 });

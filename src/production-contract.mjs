@@ -59,7 +59,8 @@ export function buildProductionContract() {
     homeRu: "/ru/",
     practiceEn: "/en/practice/",
     sampleSetEn: studySetPath("en", SAMPLE_SET_ID),
-    lensEn: "/en/lens/",
+    readingEn: "/en/explore/",
+    legacyLensEn: "/en/lens/",
     aiEn: "/en/ai/",
     aiRu: "/ru/ai/",
     licensingEn: "/en/licensing/",
@@ -124,20 +125,21 @@ export function validateProductionSnapshot(snapshot, expected = buildProductionC
     routes.homeRu,
     routes.practiceEn,
     routes.sampleSetEn,
-    routes.lensEn,
+    routes.readingEn,
     routes.aiEn,
     routes.aiRu,
     routes.researchEn,
     routes.samplePatternEn,
   ]) requirePublishedHtml(failures, snapshot, route, expected);
 
-  requireText(failures, snapshot, routes.homeEn, 'data-product-entry="lens" href="/en/lens/"', "Lens primary product entry");
+  requireText(failures, snapshot, routes.homeEn, 'data-product-entry="reading" href="/en/explore/"', "reading primary product entry");
   requireText(failures, snapshot, routes.homeEn, 'data-product-entry="library" href="/en/practice/"', "Pattern Library secondary entry");
-  requireText(failures, snapshot, routes.homeRu, 'data-product-entry="lens" href="/ru/lens/"', "Russian Lens primary product entry");
+  requireText(failures, snapshot, routes.homeRu, 'data-product-entry="reading" href="/ru/explore/"', "Russian reading primary product entry");
   requireText(failures, snapshot, routes.practiceEn, 'data-practice-entry', "intent-first Practice entry");
   requireText(failures, snapshot, routes.practiceEn, 'data-intent-discovery="practice"', "reviewed intent discovery");
-  requireText(failures, snapshot, routes.lensEn, 'data-pattern-lens', "Pattern Lens workbench");
-  requireText(failures, snapshot, routes.lensEn, 'id="pattern-lens-data"', "Pattern Lens starter payload");
+  requireText(failures, snapshot, routes.readingEn, 'class="reading-shelf"', "published reading examples");
+  requireText(failures, snapshot, routes.legacyLensEn, 'http-equiv="refresh" content="0;url=/en/explore/"', "legacy reading redirect");
+  forbidText(failures, snapshot, routes.legacyLensEn, "data-pattern-lens", "retired sentence input");
   requireText(failures, snapshot, routes.samplePatternEn, `data-pattern-id="${expected.samplePatternId}"`, "canonical Pattern ID");
 
   const aiEn = snapshot[routes.aiEn]?.text || "";
@@ -206,7 +208,7 @@ export function validateProductionSnapshot(snapshot, expected = buildProductionC
 
   requireText(failures, snapshot, routes.sitemap, `${SITE_URL}/`, "canonical hostname root in sitemap");
   requireText(failures, snapshot, routes.sitemap, `${SITE_URL}${routes.homeEn}`, "English homepage in sitemap");
-  requireText(failures, snapshot, routes.sitemap, `${SITE_URL}${routes.lensEn}`, "Pattern Lens in sitemap");
+  requireText(failures, snapshot, routes.sitemap, `${SITE_URL}${routes.readingEn}`, "reading library in sitemap");
   requireText(failures, snapshot, routes.sitemap, `${SITE_URL}${routes.samplePatternEn}`, "sample canonical Pattern in sitemap");
   requireText(failures, snapshot, routes.sitemap, `<lastmod>${expected.release.releaseDate}</lastmod>`, "current sitemap lastmod");
   requireText(failures, snapshot, routes.robots, "OAI-SearchBot", "OAI search crawler policy");

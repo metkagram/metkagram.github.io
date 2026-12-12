@@ -3,6 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
 import { legacyAnnotationToCanonical, patternToCanonicalCards, renderCanonicalText, validateAnnotation } from "../src/annotation-schema.mjs";
+import { loadContent } from "../src/content.mjs";
+import { paragraphContinuations } from "../src/reading-paragraphs.mjs";
+import { applyReadingEdits } from "../scripts/reading-edits.mjs";
 import { patternPath } from "../src/seo-slugs.mjs";
 
 test("legacy annotations migrate to text-first spans with Unicode-safe offsets", () => {
@@ -71,16 +74,55 @@ test("support-language preference appears only where translations have immediate
   assert.match(script, /document\.documentElement\.lang === "ru"/);
 });
 
-test("sentence review cards preserve annotation markup and localise the repeat control", () => {
+test("article notes preserve annotation markup and localise the repeat control", () => {
   const root = process.cwd();
   const en = fs.readFileSync(path.join(root, "dist/en/explore/english/dialogues/IkXWCWXrzyFAUh2qVACA/index.html"), "utf8");
   const ru = fs.readFileSync(path.join(root, "dist/ru/explore/english/dialogues/IkXWCWXrzyFAUh2qVACA/index.html"), "utf8");
   const script = fs.readFileSync(path.join(root, "public/assets/app.js"), "utf8");
   assert.match(en, /data-review-card/);
   assert.match(en, /data-review-toggle[^>]+data-review-id="sentence-1"/);
-  assert.match(en, />01 · Mark as repeated<\/button>/);
-  assert.match(ru, />01 · Отметить повторённым<\/button>/);
+  assert.match(en, />Mark as read<\/button>/);
+  assert.match(ru, />Отметить как прочитанное<\/button>/);
   assert.match(en, /class="annotated-token[^>]*"><button class="grammar-tag[^>]*>[\s\S]*?<\/button>&nbsp;/);
   assert.match(script, /metkagram:sentence-review:v1/);
   assert.match(script, /classList\.toggle\("is-reviewed", reviewed\)/);
+});
+
+test("reading paragraphs point to existing sentences, with every dialogue grouped by turn", () => {
+  const seen = new Set();
+  for (const collections of Object.values(loadContent().collections)) {
+    for (const [collection, { documents }] of Object.entries(collections)) {
+      for (const doc of documents) {
+        const joins = paragraphContinuations.get(doc.id);
+        if (collection === "dialogues") assert.ok(joins?.length, doc.title);
+        if (!joins) continue;
+        assert.ok(joins.every((n, i) => n > (joins[i - 1] || 1) && n <= doc.annotations.length), doc.title);
+        seen.add(doc.id);
+      }
+    }
+  }
+  assert.deepEqual(seen, new Set(paragraphContinuations.keys()));
+});
+
+test("editorial decisions survive reprocessing the reading collection", () => {
+  const records = Object.values(loadContent().collections).flatMap(collections =>
+    Object.values(collections).flatMap(({ documents }) =>
+      documents.flatMap(doc => doc.annotations.map(a => a.canonical_annotation))));
+  for (const record of records) {
+    const copy = structuredClone(record);
+    applyReadingEdits(copy);
+    assert.deepEqual(copy, record, record.text);
+    assert.doesNotMatch(record.text, / {2,}| ['’](?:ll|s|d)\b/);
+  }
+  const marks = sentence => {
+    const r = records.find(r => r.text === sentence);
+    return r.spans.map(mark => [mark.label, r.text.slice(mark.start, mark.end)]);
+  };
+  assert.deepEqual(marks("Do you have an elevator pitch ready?"), [["S", "you"], ["vI", "have"]]);
+  assert.deepEqual(marks("Von Anfang an war klar, dass er erfolgreich sein wird.").at(-1), ["Hf", "wird"]);
+  assert.deepEqual(marks("Schau nach oben!"), [["V", "Schau"]]);
+  for (const r of records.filter(r => r.text.startsWith("According to "))) {
+    assert.ok(!r.spans.some(s => s.start === 0));
+    assert.ok(!r.emphasis.groups.some(g => g.segments.some(s => s.text === "According")));
+  }
 });

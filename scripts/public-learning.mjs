@@ -180,7 +180,7 @@ function relationBlock(locale, relation, patternById) {
     relation.strength === "direct" ? "direct structural cue" : relation.strength === "prompt" ? "communicative prompt" : "supported reasoning cue",
     relation.strength === "direct" ? "прямой структурный сигнал" : relation.strength === "prompt" ? "коммуникативная задача" : "поддержанный логический сигнал"
   );
-  return `<div class="sentence-reasoning-link" data-reasoning-move="${escapeHtml(relation.reasoning_move)}" data-intent="${escapeHtml(relation.intent_id)}" data-pattern="${escapeHtml(relation.pattern_id)}" data-strength="${escapeHtml(relation.strength)}"><p><strong>${escapeHtml(relation.reasoning_move)}</strong> · <a href="/${locale}/practice/intents/#intent-${escapeHtml(relation.intent_id)}">${escapeHtml(intentTitle(intent, locale))}</a> → <a href="${patternPath(locale, relation.pattern_id)}#reasoning-move">${escapeHtml(patternFormula(pattern, relation.language))}</a></p><small>${escapeHtml(strength)} · ${escapeHtml(relation.evidence)}</small></div>`;
+  return `<span class="sentence-reasoning-link" data-reasoning-move="${escapeHtml(relation.reasoning_move)}" data-intent="${escapeHtml(relation.intent_id)}" data-pattern="${escapeHtml(relation.pattern_id)}" data-strength="${escapeHtml(relation.strength)}"><span><strong>${escapeHtml(relation.reasoning_move)}</strong> · <a href="/${locale}/practice/intents/#intent-${escapeHtml(relation.intent_id)}">${escapeHtml(intentTitle(intent, locale))}</a> → <a href="${patternPath(locale, relation.pattern_id)}#reasoning-move">${escapeHtml(patternFormula(pattern, relation.language))}</a></span><small>${escapeHtml(strength)} · ${escapeHtml(relation.evidence)}</small></span>`;
 }
 
 function injectSentenceLinks(html, locale, documentRelation, patternById) {
@@ -191,16 +191,9 @@ function injectSentenceLinks(html, locale, documentRelation, patternById) {
     bySentence.get(relation.sentence_index).push(relation);
   }
   for (const [sentenceIndex, relations] of bySentence) {
-    const startMarker = `<article class="annotation-row" id="sentence-${sentenceIndex}"`;
-    const start = result.indexOf(startMarker);
-    if (start < 0) continue;
-    const end = result.indexOf("</article>", start);
-    if (end < 0) continue;
-    const row = result.slice(start, end + 10);
-    if (row.includes('data-public-learning="sentence"')) continue;
-    const block = `<div class="sentence-reasoning-links" data-public-learning="sentence"><p class="sentence-reasoning-kicker">${localized(locale, "Reasoning connection", "Логическая связь")}</p>${relations.map((relation) => relationBlock(locale, relation, patternById)).join("")}</div>`;
-    const updated = row.includes("</details>") ? row.replace("</details>", `${block}</details>`) : row.replace("</div></article>", `${block}</div></article>`);
-    result = `${result.slice(0, start)}${updated}${result.slice(end + 10)}`;
+    const marker = `<!--sentence-links-${sentenceIndex}-->`;
+    const block = `<span class="sentence-reasoning-links" data-public-learning="sentence"><span class="sentence-reasoning-kicker">${localized(locale, "Reasoning connection", "Логическая связь")}</span>${relations.map((relation) => relationBlock(locale, relation, patternById)).join("")}</span>`;
+    result = result.replace(marker, () => block);
   }
   return result;
 }

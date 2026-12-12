@@ -15,7 +15,7 @@
 
 ## Studio textures
 
-- `images/studio-texture-graphite.jpg` — graphite technical stage for home, route and Pattern Lens backgrounds.
+- `images/studio-texture-graphite.jpg` — graphite texture from the earlier studio design.
 - `images/studio-texture-yellow.jpg` — warm annotation-paper texture for hero and promo sheets.
 - `images/studio-texture-black.jpg` — dark archive texture for footer and evidence sections.
 

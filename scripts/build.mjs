@@ -240,9 +240,11 @@ function build() {
   writeRoute("/", gatewayPage());
   for (const locale of locales) {
     writeRoute(`/${locale}/`, localeHome(locale, content));
-    writeRoute(`/${locale}/explore/`, explorePage(locale, content));
+    const library = explorePage(locale, content);
+    writeRoute(`/${locale}/explore/`, library);
+    writeLegacyRedirect(`/${locale}/lens/`, `/${locale}/explore/`, library);
     writeRoute(`/${locale}/practice/`, practicePage(locale, content.advancedPatterns, content.studySets));
-    writeRoute(`/${locale}/method/`, methodPage(locale));
+    writeRoute(`/${locale}/method/`, methodPage(locale, content));
     writeRoute(`/${locale}/research/`, researchPage(locale, counts));
     writeRoute(`/${locale}/about/`, aboutPage(locale));
     writeRoute(`/${locale}/apps/`, appsPage(locale));
@@ -261,8 +263,9 @@ function build() {
       for (const collectionKey of collectionKeys) {
         const collection = content.collections[target.key][collectionKey];
         writeRoute(`/${locale}/explore/${target.key}/${collectionKey}/`, collectionPage(locale, target.key, collectionKey, collection));
-        for (const document of collection.documents) {
-          writeRoute(`/${locale}/explore/${target.key}/${collectionKey}/${document.id}/`, documentPage(locale, target.key, collectionKey, document));
+        for (const [index, document] of collection.documents.entries()) {
+          const next = collection.documents[(index + 1) % collection.documents.length];
+          writeRoute(`/${locale}/explore/${target.key}/${collectionKey}/${document.id}/`, documentPage(locale, target.key, collectionKey, document, next));
         }
       }
     }

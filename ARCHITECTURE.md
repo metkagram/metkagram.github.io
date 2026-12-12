@@ -24,7 +24,7 @@ Knowledge objects:
 6. **Route** — an ordered sequence of reviewed learning objects.
 7. **Bridge** — a reviewed relation between Frames across languages.
 
-Learner-facing discovery/practice surfaces use stable names such as Pattern Practice, Pattern Lens, Pattern Atlas and Pattern Map. Technical filenames and legacy URLs may retain earlier names while compatibility requires them.
+Learner-facing discovery/practice surfaces use stable names such as the Annotation Library, Pattern Practice, Pattern Atlas and Pattern Map. Technical filenames and legacy URLs may retain earlier names while compatibility requires them.
 
 ## Language model
 

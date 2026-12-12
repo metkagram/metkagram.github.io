@@ -62,8 +62,9 @@ test("Pattern Lens build publishes categorical browser rules and a gated reviewe
   assert.ok(report.cases.flatMap((item) => item.top_results).every((item) => !item.reasoning_match || !("confidence" in item.reasoning_match)));
 });
 
-test("Pattern Lens browser UI does not present reasoning strength as a probability", () => {
-  const js = fs.readFileSync(path.join(DIST, "assets", "pattern-lens.js"), "utf8");
+test("Archived Pattern Lens UI does not present reasoning strength as a probability", () => {
+  assert.ok(!fs.existsSync(path.join(DIST, "assets", "pattern-lens.js")));
+  const js = fs.readFileSync(path.join(process.cwd(), "research/archive/pattern-lens/pattern-lens.js"), "utf8");
   assert.doesNotMatch(js, /confidence/);
   assert.doesNotMatch(js, /% cue/);
   assert.match(js, /reasoning cue/);

@@ -79,9 +79,9 @@ function patchResearch(locale, report) {
     ? "Это инженерный regression benchmark по уже опубликованным positive controls, а не независимое доказательство качества метода, статистической precision/recall или эффективности обучения."
     : "This is an engineering regression benchmark over already published positive controls, not independent evidence for method quality, statistical precision/recall, or learning efficacy.";
   const body = locale === "ru"
-    ? `На ${report.metrics.cases} проверенных EN/DE фразах из ограниченного public corpus ожидаемый паттерн попадает в top-3 в ${pct(report.metrics.expected_pattern_hit_at_3)} случаев. Lens объединяет буквальные части формулы с категориальными reasoning cues.`
-    : `Across ${report.metrics.cases} reviewed EN/DE sentences from the bounded public corpus, the expected pattern appears in the top 3 in ${pct(report.metrics.expected_pattern_hit_at_3)} of cases. Lens combines literal formula evidence with categorical reasoning cues.`;
-  const block = `<section class="section-pad ruled" data-pattern-lens-evaluation><p class="eyebrow">Pattern Lens · evaluation</p><h2>Pattern Lens: retrieval regression</h2><p class="lede">${body}</p><p>${caveat}</p><p><a href="/data/pattern-lens-evaluation.json">Machine-readable report →</a></p></section>`;
+    ? `В эксперименте использовали ${report.metrics.cases} опубликованных фраз на английском и немецком. В ${pct(report.metrics.expected_pattern_hit_at_3)} случаев ожидаемая конструкция оказалась среди первых трёх результатов.`
+    : `The retrieval experiment used ${report.metrics.cases} published English and German sentences. The expected pattern appeared among the first three results in ${pct(report.metrics.expected_pattern_hit_at_3)} of cases.`;
+  const block = `<section class="section-pad ruled" data-pattern-lens-evaluation><p class="eyebrow">${locale === "ru" ? "Архив исследований" : "Research archive"}</p><h2>${locale === "ru" ? "Поиск конструкции в предложении" : "Finding a pattern in a sentence"}</h2><p class="lede">${body}</p><p>${caveat}</p><p><a href="/data/pattern-lens-evaluation.json">${locale === "ru" ? "Отчёт в формате JSON" : "Read the JSON report"} →</a></p></section>`;
   html = html.replace("</main>", `${block}</main>`);
   fs.writeFileSync(file, html);
 }

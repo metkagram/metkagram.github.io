@@ -22,7 +22,7 @@ Do not load the entire corpus or generated site as first context.
 | Product/domain semantics | `docs/PRODUCT_DIRECTION.md`, `docs/TERMINOLOGY.md` | canonical data records and affected public routes | `npm run verify` |
 | Build/rendering | source and build stages documented in `ARCHITECTURE.md` | renderers, derived artifacts, release contracts | `npm run verify` |
 | Patterns / Frames / Moves | canonical curriculum/source data | Atlas, Practice, Map, Contrast, Choice, Route surfaces that consume it | `npm run verify` plus targeted tests |
-| Lens / annotation | reviewed annotation rules and source data | `/en/lens/`, `/ru/lens/`, annotation capability metadata | `npm run verify` and relevant regression tests |
+| Annotation Library / annotation | reviewed annotation rules and source data | `/en/explore/`, `/ru/explore/`, legacy Lens redirects and annotation capability metadata | `npm run verify` and relevant regression tests |
 | Languages / localization | `src/language-registry.mjs` and language-specific source data | `/data/languages.json`, glossary pages, Bridges/annotation capability claims | `npm run verify` |
 | Research/evaluation | `research/`, public fixtures, evaluation protocols | research pages and release metadata | relevant test/evaluation command documented by the research surface |
 | Public/private boundary or licensing | `docs/PUBLICATION_BOUNDARY.md`, `LICENSE`, `LICENSING.md` | exported/public datasets, research assets, docs | `npm run verify` |

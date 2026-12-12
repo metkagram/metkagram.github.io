@@ -25,7 +25,7 @@ test("localized roadmap describes the current product instead of the July snapsh
   assert.doesNotMatch(en, /Current release · August 2026/);
   assert.match(en, /French Frame-only pilot/);
   assert.match(en, /40 Thinking in Language Frames/);
-  assert.match(en, /Pattern Practice, Lens, Atlas, Map, Contrasts, Choice, Routes and Bridge/);
+  assert.match(en, /Pattern Practice, Atlas, Map, Contrasts, Choice, Routes and Bridge/);
 
   assert.match(ru, /Текущий релиз · сентябрь 2026/);
   assert.doesNotMatch(ru, /Текущий релиз · август 2026/);

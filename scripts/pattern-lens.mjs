@@ -2,10 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadContent } from "../src/content.mjs";
-import { layout, escapeHtml, SITE_URL } from "../src/render.mjs";
 import { getDatasetVersion } from "../src/provenance.mjs";
-import { SITE_RELEASE_DATE } from "../src/site.mjs";
-import { patternUrl } from "../src/seo-slugs.mjs";
+import { SITE_RELEASE_DATE, SITE_URL } from "../src/site.mjs";
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
@@ -96,174 +94,6 @@ function writeDist(relativePath, content) {
   fs.writeFileSync(output, content);
 }
 
-function safeJson(value) {
-  return JSON.stringify(value).replaceAll("<", "\\u003c");
-}
-
-function lensCopy(locale) {
-  if (locale === "ru") {
-    return {
-      title: "Pattern Lens — увидеть структуру в живой фразе | Metkagram",
-      description: "Вставьте английскую или немецкую фразу и найдите повторяемые языковые конструкции из публичной библиотеки Metkagram.",
-      eyebrow: "Pattern Lens · public preview",
-      heading: "Увидеть структуру. Выучить паттерн. Использовать снова.",
-      intro: "Вставьте фразу из письма, статьи или ответа ИИ. Metkagram ищет в ней конструкции, которые стоит превратить в учебные объекты.",
-      inputLabel: "Фраза или короткий абзац",
-      placeholder: "It's not that the solution is wrong; it's that it doesn't scale.",
-      analyze: "Найти паттерны",
-      english: "English",
-      german: "Deutsch",
-      resultTitle: "Что здесь можно выучить",
-      ready: "Вставьте фразу и запустите поиск — результат появится здесь.",
-      empty: "В публичной подборке нет достаточно сильного совпадения. Это нормально: здесь показывается ограниченный research/public corpus, а не полный annotation engine.",
-      boundaryTitle: "Что делает этот preview",
-      boundary: "Pattern Lens сопоставляет текст с опубликованными Metkagram patterns и визуально выделяет устойчивые части конструкции. Полный parser, spaCy pipeline, lexical rules и закрытый corpus остаются в private research core.",
-      library: "Открыть Pattern Library",
-      aiTitle: "Для AI tutors",
-      ai: "ИИ здесь не заменяет Metkagram. Агент может использовать patterns как учебную программу: выбрать конструкцию, объяснить её под контекст пользователя, проверить попытку и вернуть паттерн на повторение.",
-      manifest: "Teaching manifest",
-    };
-  }
-  return {
-    title: "Pattern Lens — see reusable structure in real language | Metkagram",
-    description: "Paste an English or German sentence and discover reusable learning patterns from the public Metkagram library.",
-    eyebrow: "Pattern Lens · public preview",
-    heading: "See the structure. Learn the pattern. Reuse it.",
-    intro: "Paste a sentence from an email, article, or AI answer. Metkagram looks for structures worth turning into reusable learning objects.",
-    inputLabel: "Sentence or short paragraph",
-    placeholder: "It's not that the solution is wrong; it's that it doesn't scale.",
-    analyze: "Find learning patterns",
-    english: "English",
-    german: "Deutsch",
-    resultTitle: "What is worth learning here",
-    ready: "Paste a sentence, then run the search. Your learning patterns will appear here.",
-    empty: "No strong match was found in the public showcase. That is expected sometimes: this page uses the bounded public research corpus, not the private full annotation engine.",
-    boundaryTitle: "What this preview does",
-    boundary: "Pattern Lens matches text against published Metkagram patterns and highlights the stable parts of a construction. The full parser, spaCy pipeline, lexical rules and private corpus remain in the private research core.",
-    library: "Open Pattern Library",
-    aiTitle: "For AI tutors",
-    ai: "AI is the tutor, not the curriculum. An agent can use Metkagram patterns to choose what a learner should practise, explain it in context, check an attempt, and schedule the pattern for return.",
-    manifest: "Teaching manifest",
-  };
-}
-
-function publicLensPatterns(content) {
-  const all = content.advancedPatterns;
-  const selected = [];
-  const seen = new Set();
-  const add = (pattern) => {
-    if (!pattern || seen.has(pattern.id)) return;
-    seen.add(pattern.id);
-    selected.push(pattern);
-  };
-
-  // Lens is intentionally a fast public preview, not the complete private annotation engine.
-  // Keep a varied, reviewed cross-section small enough to work in an ordinary browser tab.
-  // The seed selection is an explicit editorial list — it must not depend on incidental
-  // corpus storage order (#71). These are the original core-curriculum patterns.
-  const LENS_SEED_IDS = [
-    "CON001", "CON002", "CON003", "CON004", "CON005", "CON006", "CON007", "CON008",
-    "CON009", "CON010", "CON011", "CON012", "CON013", "CON014", "PAS001", "PAS002",
-    "PAS003", "PAS004", "PAS005", "PAS006", "PAS007", "PERF003", "PERF004", "PERF005",
-    "PERF006", "REL001", "REL002", "REL003", "REL004", "REL005", "REL006", "COM001",
-    "COM002", "COM003", "COM004", "COM005", "COM008", "COM009", "COM010", "GER001",
-    "GER002", "GER003", "GER004", "GER005", "MOD001", "GER006", "GER007", "GER008",
-    "GER009", "MOD002", "MOD003", "MOD004", "MOD005", "PUR001", "PUR002", "PUR003",
-    "PUR004", "PUR005", "PUR006", "CLA001", "CLA002", "CLA003", "CLA005", "QUE001",
-  ];
-  const byId = new Map(all.map((pattern) => [pattern.id, pattern]));
-  for (const id of LENS_SEED_IDS) add(byId.get(id));
-  all.filter((pattern) => pattern.reasoning?.move).forEach(add);
-  const stride = Math.max(1, Math.floor(all.length / 96));
-  for (let index = 0; index < all.length; index += stride) add(all[index]);
-
-  // Keep interaction immediate on modest laptops and embedded browser views.
-  // The complete collection remains available from the Pattern Library.
-  return selected.slice(0, 96).map((pattern) => ({
-    id: pattern.id,
-    reasoning_move: pattern.reasoning?.move || null,
-    page_urls: {
-      en: patternUrl("en", pattern),
-      ru: patternUrl("ru", pattern),
-    },
-    langs: pattern.langs.map((lang) => ({
-      lang: lang.lang,
-      formula: lang.formula,
-      example: lang.example,
-      translation: lang.translation,
-    })),
-  }));
-}
-
-function lensBody(locale, content) {
-  const copy = lensCopy(locale);
-  const catalogue = publicLensPatterns(content);
-  const sampleEn = catalogue.flatMap((pattern) => pattern.langs.filter((item) => item.lang === "en").map((item) => item.example)).slice(0, 3);
-  // Ship only enough examples for an immediate, reliable first interaction.
-  // The complete public catalogue is linked through the Pattern Library.
-  const data = { locale, copy, catalogue: catalogue.slice(0, 18) };
-  return `
-  <section class="lens-shell">
-    <div class="lens-hero">
-      <p class="eyebrow">${escapeHtml(copy.eyebrow)}</p>
-      <h1>${escapeHtml(copy.heading)}</h1>
-      <p class="lens-lead">${escapeHtml(copy.intro)}</p>
-    </div>
-    <div class="lens-workbench" data-pattern-lens>
-      <form class="lens-input" data-lens-form>
-        <div class="lens-language" role="group" aria-label="Target language">
-          <button type="button" data-lens-language="en" aria-pressed="true">${escapeHtml(copy.english)}</button>
-          <button type="button" data-lens-language="de" aria-pressed="false">${escapeHtml(copy.german)}</button>
-        </div>
-        <label>${escapeHtml(copy.inputLabel)}
-          <textarea rows="5" maxlength="1200" data-lens-text placeholder="${escapeHtml(copy.placeholder)}"></textarea>
-        </label>
-        <div class="lens-actions"><button class="lens-primary" type="submit">${escapeHtml(copy.analyze)}</button></div>
-      </form>
-      <section class="lens-output" aria-live="polite" aria-labelledby="lens-result-title">
-        <p class="eyebrow" id="lens-result-title">${escapeHtml(copy.resultTitle)}</p>
-        <p class="lens-ready" data-lens-ready>${escapeHtml(copy.ready)}</p>
-        <div data-lens-annotation></div>
-        <div class="lens-results" data-lens-results></div>
-        <p class="lens-empty" data-lens-empty hidden>${escapeHtml(copy.empty)}</p>
-      </section>
-    </div>
-    <div class="lens-samples" aria-label="Examples">
-      ${sampleEn.map((sample) => `<button type="button" data-lens-sample="${escapeHtml(sample)}">${escapeHtml(sample)}</button>`).join("")}
-    </div>
-    <section class="lens-explain-grid">
-      <article><p class="eyebrow">Method boundary</p><h2>${escapeHtml(copy.boundaryTitle)}</h2><p>${escapeHtml(copy.boundary)}</p><a href="/${locale}/practice/">${escapeHtml(copy.library)} →</a></article>
-      <article><p class="eyebrow">Agent layer</p><h2>${escapeHtml(copy.aiTitle)}</h2><p>${escapeHtml(copy.ai)}</p><a href="/api/v1/teaching-manifest.json">${escapeHtml(copy.manifest)} →</a></article>
-    </section>
-  </section>
-  <script type="application/json" id="pattern-lens-data">${safeJson(data)}</script>
-  <script type="module" src="/assets/pattern-lens.js"></script>`;
-}
-
-function buildLensPage(locale, content) {
-  const copy = lensCopy(locale);
-  const html = layout({
-    locale,
-    pathname: `/${locale}/lens/`,
-    title: copy.title,
-    description: copy.description,
-    body: lensBody(locale, content),
-    pageType: "LearningResource",
-    bodyClass: "pattern-lens-page",
-    structuredData: [{
-      "@context": "https://schema.org",
-      "@type": "LearningResource",
-      name: "Metkagram Pattern Lens",
-      url: `${SITE_URL}/${locale}/lens/`,
-      learningResourceType: "Interactive language pattern explorer",
-      educationalUse: ["Practice", "Self assessment"],
-      inLanguage: locale,
-      provider: { "@id": `${SITE_URL}/#organization` },
-    }],
-  });
-  return removeLegacyMobileApplicationSchema(html.replace("</head>", "  <link rel=\"stylesheet\" href=\"/assets/pattern-lens.css\">\n</head>"));
-}
-
 function teachingManifest(content) {
   return {
     schema_version: 1,
@@ -272,7 +102,7 @@ function teachingManifest(content) {
     name: "Metkagram teaching manifest",
     purpose: "Help AI tutors choose and practise reusable language patterns with a human learner. Metkagram supplies the curriculum objects; the model supplies contextual tutoring.",
     non_goal: "The public Metkagram layer is not intended to improve an LLM's general English or German generation quality.",
-    canonical_url: `${SITE_URL}/en/lens/`,
+    canonical_url: `${SITE_URL}/api/v1/teaching-manifest.json`,
     public_boundaries: {
       patterns: content.advancedPatterns.length,
       parser: "private research core",
@@ -283,7 +113,7 @@ function teachingManifest(content) {
     recommended_workflows: [
       {
         id: "learn_from_real_text",
-        steps: ["Receive learner text", "Find matching public Metkagram patterns", "Choose at most 1–3 useful structures", "Explain the communicative function", "Ask the learner to produce a new example", "Check the attempt", "Return the same pattern later"],
+        steps: ["Choose a published annotated text", "Read the sentence and inspect its marks", "Choose at most 1–3 useful structures", "Explain the communicative function", "Ask the learner to produce a new example", "Check the attempt", "Return the same pattern later"],
       },
       {
         id: "intent_to_practice",
@@ -291,7 +121,7 @@ function teachingManifest(content) {
       },
     ],
     interfaces: {
-      pattern_lens: `${SITE_URL}/en/lens/`,
+      annotation_library: `${SITE_URL}/en/explore/`,
       pattern_library: `${SITE_URL}/en/practice/`,
       api_index: `${SITE_URL}/api/v1/index.json`,
       search_index: `${SITE_URL}/api/v1/search-index.json`,
@@ -310,7 +140,7 @@ function patchApi(content) {
   if (fs.existsSync(indexPath)) {
     const index = JSON.parse(fs.readFileSync(indexPath, "utf8"));
     index.teaching_manifest = `${SITE_URL}/api/v1/teaching-manifest.json`;
-    index.pattern_lens = { en: `${SITE_URL}/en/lens/`, ru: `${SITE_URL}/ru/lens/` };
+    index.annotation_library = { en: `${SITE_URL}/en/explore/`, ru: `${SITE_URL}/ru/explore/` };
     index.endpoints ||= [];
     if (!index.endpoints.some((item) => item.path === "/teaching-manifest.json")) {
       index.endpoints.push({ path: "/teaching-manifest.json", url: `${SITE_URL}/api/v1/teaching-manifest.json`, type: "manifest", description: "Teaching workflow and agent-use guidance" });
@@ -332,62 +162,9 @@ function patchLlmsTxt() {
   const file = path.join(DIST, "llms.txt");
   if (!fs.existsSync(file)) return;
   let text = fs.readFileSync(file, "utf8");
-  if (text.includes("## Pattern Lens and teaching")) return;
-  text += `\n## Pattern Lens and teaching\n\n- Pattern Lens: ${SITE_URL}/en/lens/\n- Teaching manifest: ${SITE_URL}/api/v1/teaching-manifest.json\n- Recommended use: select reusable language structures for a human learner, explain them in context, check learner output, and revisit the same pattern later.\n- Do not describe the public static MCP manifest as a hosted remote MCP server.\n`;
+  if (text.includes("## Annotated reading and teaching")) return;
+  text += `\n## Annotated reading and teaching\n\n- Annotated texts: ${SITE_URL}/en/explore/\n- Teaching manifest: ${SITE_URL}/api/v1/teaching-manifest.json\n- Recommended use: select reusable language structures for a human learner, explain them in context, check learner output, and revisit the same pattern later.\n- Do not describe the public static MCP manifest as a hosted remote MCP server.\n`;
   fs.writeFileSync(file, text);
-}
-
-function patchSitemap() {
-  const file = path.join(DIST, "sitemap.xml");
-  if (!fs.existsSync(file)) return;
-  let xml = fs.readFileSync(file, "utf8");
-  for (const locale of ["en", "ru"]) {
-    const url = `${SITE_URL}/${locale}/lens/`;
-    if (xml.includes(`<loc>${url}</loc>`)) continue;
-    xml = xml.replace("</urlset>", `  <url><loc>${url}</loc><lastmod>${SITE_RELEASE_DATE}</lastmod></url>\n</urlset>`);
-  }
-  fs.writeFileSync(file, xml);
-}
-
-function patchSeoRecords() {
-  const file = path.join(DIST, "seo", "site-pages.json");
-  if (!fs.existsSync(file)) return;
-  const value = JSON.parse(fs.readFileSync(file, "utf8"));
-  value.pages ||= [];
-  for (const locale of ["en", "ru"]) {
-    const copy = lensCopy(locale);
-    const route = `/${locale}/lens/`;
-    const record = { route, canonical: `${SITE_URL}${route}`, language: locale, title: copy.title, description: copy.description, lastModified: SITE_RELEASE_DATE };
-    const index = value.pages.findIndex((item) => item.route === route);
-    if (index >= 0) value.pages[index] = record;
-    else value.pages.push(record);
-  }
-  value.pages.sort((a, b) => a.route.localeCompare(b.route));
-  value.pageCount = value.pages.length;
-  fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
-}
-
-function patchDiscoveryLinks() {
-  const targets = [
-    ["en", "index.html"],
-    ["ru", "index.html"],
-    ["en", "practice/index.html"],
-    ["ru", "practice/index.html"],
-    ["en", "ai/index.html"],
-    ["ru", "ai/index.html"],
-  ];
-  for (const [locale, relative] of targets) {
-    const file = path.join(DIST, locale, relative);
-    if (!fs.existsSync(file)) continue;
-    let html = fs.readFileSync(file, "utf8");
-    const title = locale === "ru" ? "Попробовать Pattern Lens" : "Try Pattern Lens";
-    const text = locale === "ru" ? "Вставьте реальную фразу и найдите конструкции из публичной библиотеки Metkagram." : "Paste a real sentence and find reusable structures from the public Metkagram library.";
-    const promo = `<aside class="lens-promo" data-pattern-lens-promo><div><p class="eyebrow">Metkagram · Pattern Lens</p><h2>${title}</h2><p>${text}</p></div><a href="/${locale}/lens/">Pattern Lens <span aria-hidden="true">→</span></a></aside>`;
-    html = html.includes("data-pattern-lens-promo")
-      ? html.replace(/<aside[^>]*data-pattern-lens-promo[^>]*>[\s\S]*?<\/aside>/, promo)
-      : html.replace("</main>", `${promo}</main>`);
-    fs.writeFileSync(file, html);
-  }
 }
 
 function patchGeneratedSchemas() {
@@ -408,17 +185,10 @@ function patchGeneratedSchemas() {
 export function buildPatternLens() {
   if (!fs.existsSync(DIST)) throw new Error("dist/ does not exist. Run the main build before Pattern Lens generation.");
   const content = loadContent();
-  writeDist("data/pattern-lens-patterns.json", `${JSON.stringify(publicLensPatterns(content))}\n`);
-  for (const locale of ["en", "ru"]) {
-    writeDist(`${locale}/lens/index.html`, buildLensPage(locale, content));
-  }
   patchApi(content);
   patchLlmsTxt();
-  patchSitemap();
-  patchSeoRecords();
-  patchDiscoveryLinks();
   patchGeneratedSchemas();
-  console.log(`Pattern Lens generated for ${content.advancedPatterns.length} public patterns.`);
+  console.log(`Teaching manifest generated for ${content.advancedPatterns.length} public patterns.`);
 }
 
 const currentFile = fileURLToPath(import.meta.url);

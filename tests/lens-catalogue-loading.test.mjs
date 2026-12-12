@@ -7,7 +7,7 @@ const ROOT = process.cwd();
 const read = (relative) => fs.readFileSync(path.join(ROOT, relative), "utf8");
 
 test("Pattern Lens lazily upgrades from the inline starter set to the curated catalogue", () => {
-  const source = read("public/assets/pattern-lens.js");
+  const source = read("research/archive/pattern-lens/pattern-lens.js");
   assert.match(source, /fetch\("\/data\/pattern-lens-patterns\.json"\)/);
   assert.match(source, /if \(cataloguePromise\) return cataloguePromise/);
   assert.match(source, /catalogue\.filter\(validCataloguePattern\)/);
@@ -16,14 +16,9 @@ test("Pattern Lens lazily upgrades from the inline starter set to the curated ca
   assert.doesNotMatch(source, /advanced-patterns\.json/);
 });
 
-test("generated curated Lens catalogue is meaningfully larger than the inline starter set but remains bounded", () => {
+test("generated curated Lens catalogue is larger than the historical starter set but remains bounded", () => {
   const catalogue = JSON.parse(read("dist/data/pattern-lens-patterns.json"));
-  const enHtml = read("dist/en/lens/index.html");
-  const payloadMatch = enHtml.match(/<script type="application\/json" id="pattern-lens-data">([^<]+)<\/script>/);
-  assert.ok(payloadMatch, "Lens page must expose its inline starter payload");
-  const payload = JSON.parse(payloadMatch[1]);
-  assert.equal(payload.catalogue.length, 18);
-  assert.ok(catalogue.length > payload.catalogue.length, `expected curated catalogue larger than ${payload.catalogue.length}, found ${catalogue.length}`);
+  assert.ok(catalogue.length > 18, "the archived benchmark retains its full catalogue");
   assert.ok(catalogue.length <= 96, `curated browser catalogue must stay bounded, found ${catalogue.length}`);
   assert.ok(Buffer.byteLength(JSON.stringify(catalogue)) < 500_000, "curated catalogue must remain lightweight for browser loading");
 });

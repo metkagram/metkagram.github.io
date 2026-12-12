@@ -35,7 +35,7 @@
       "mainEntity": {"@id": "https://metkagram.github.io/#vocabulary"},
       "hasPart": [
         {"@id": "https://metkagram.github.io/#practice"},
-        {"@id": "https://metkagram.github.io/#lens"},
+        {"@id": "https://metkagram.github.io/#annotation-library"},
         {"@id": "https://metkagram.github.io/#catalog"}
       ]
     },
@@ -52,13 +52,20 @@
       "about": {"@id": "https://metkagram.github.io/#vocabulary"}
     },
     {
+      "@id": "https://metkagram.github.io/#annotation-library",
+      "@type": "CollectionPage",
+      "name": "Metkagram Annotation Library",
+      "url": "https://metkagram.github.io/en/explore/",
+      "description": "Published English and German texts with tags before words and explanations in context.",
+      "isPartOf": {"@id": "https://metkagram.github.io/#project"}
+    },
+    {
       "@id": "https://metkagram.github.io/#lens",
-      "@type": "SoftwareApplication",
-      "name": "Metkagram Pattern Lens",
-      "url": "https://metkagram.github.io/en/lens/",
-      "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Web",
-      "description": "A precision-first text-to-pattern surface that looks for high-confidence reusable structures in a sentence or short paragraph and abstains when available rules do not support a reliable match.",
+      "@type": "CreativeWork",
+      "name": "Metkagram sentence retrieval experiment",
+      "url": "https://metkagram.github.io/data/pattern-lens-evaluation.json",
+      "creativeWorkStatus": "Archived",
+      "description": "Archived experiment matching sentences to reusable structures in a bounded public dataset.",
       "isPartOf": {"@id": "https://metkagram.github.io/#project"}
     },
     {

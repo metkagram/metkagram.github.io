@@ -32,7 +32,7 @@ function copy(locale) {
         note: "Название поля конфигурации зависит от конкретного клиента. Смысл один: клиент запускает Node.js и передаёт путь к локальному bridge-файлу.",
         toolsTitle: "Что AI получает через MCP",
         tools: [
-          ["Discover", "Выбрать правильную поверхность Metkagram под задачу: Lens, intent search, Practice, Graph или API."],
+          ["Discover", "Выбрать правильную поверхность Metkagram под задачу: библиотека текстов, intent search, Practice, Graph или API."],
           ["Patterns", "Получать опубликованные паттерны и стабильные ID вместо свободной генерации учебного корпуса."],
           ["Study sets", "Работать с тематическими наборами и последовательностями B2–C1."],
           ["Intents", "Идти от коммуникативной цели к reasoning move и подходящим конструкциям."],
@@ -73,7 +73,7 @@ function copy(locale) {
         note: "The exact configuration field depends on the client. The important part is simply that the client launches Node.js with the path to the local bridge file.",
         toolsTitle: "What the AI receives through MCP",
         tools: [
-          ["Discover", "Choose the right Metkagram surface for a task: Lens, intent search, Practice, Graph or API."],
+          ["Discover", "Choose the right Metkagram surface for a task: the annotation library, intent search, Practice, Graph or API."],
           ["Patterns", "Retrieve published patterns and stable IDs instead of freely generating a learning corpus."],
           ["Study sets", "Work with themed B2–C1 sets and learning sequences."],
           ["Intents", "Move from a communicative goal to a reasoning move and suitable structures."],

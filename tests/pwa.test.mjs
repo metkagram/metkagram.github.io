@@ -35,7 +35,7 @@ test("existing indexable routes keep canonicals and advertise install metadata",
     ["ru/index.html", "/ru/"],
     ["en/practice/index.html", "/en/practice/"],
     ["ru/practice/index.html", "/ru/practice/"],
-    ["en/lens/index.html", "/en/lens/"]
+    ["en/explore/index.html", "/en/explore/"]
   ];
   for (const [relative, route] of routes) {
     const html = fs.readFileSync(path.join(dist, relative), "utf8");

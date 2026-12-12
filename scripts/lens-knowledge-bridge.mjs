@@ -121,21 +121,6 @@ function buildIndex() {
   };
 }
 
-function injectLensAssets() {
-  for (const locale of ["en", "ru"]) {
-    const target = path.join(DIST, locale, "lens", "index.html");
-    if (!fs.existsSync(target)) throw new Error(`Missing Pattern Lens page for ${locale}.`);
-    let html = fs.readFileSync(target, "utf8");
-    if (!html.includes("/assets/lens-knowledge-bridge.css")) {
-      html = html.replace("</head>", "  <link rel=\"stylesheet\" href=\"/assets/lens-knowledge-bridge.css\">\n</head>");
-    }
-    if (!html.includes("/assets/lens-knowledge-bridge.js")) {
-      html = html.replace("</body>", "  <script type=\"module\" src=\"/assets/lens-knowledge-bridge.js\"></script>\n</body>");
-    }
-    fs.writeFileSync(target, html);
-  }
-}
-
 function patchMachineSurfaces(index) {
   writeJson("data/pattern-relations.json", index);
   writeJson("api/v1/pattern-relations.json", wrapRecord(index, {
@@ -194,7 +179,7 @@ function patchMachineSurfaces(index) {
     if (!manifest.recommended_workflows.some((workflow) => workflow.id === "continue_from_pattern_match")) {
       manifest.recommended_workflows.push({
         id: "continue_from_pattern_match",
-        steps: ["Receive a Pattern Lens match", "Keep the canonical pattern ID", "Look up reviewed pattern relations", "Offer a contrast or choice drill when ambiguity matters", "Offer a Reasoning Pack when the learner needs a short route", "Return to canonical Practice for reuse"],
+        steps: ["Choose a published pattern", "Keep the canonical pattern ID", "Look up reviewed pattern relations", "Offer a contrast or choice drill when ambiguity matters", "Offer a Reasoning Pack when the learner needs a short route", "Return to canonical Practice for reuse"],
       });
     }
   });
@@ -202,11 +187,11 @@ function patchMachineSurfaces(index) {
   for (const relative of ["data/discovery.json", "api/v1/discovery.json"]) {
     patchJson(relative, (value) => {
       const model = value.data && typeof value.data === "object" ? value.data : value;
-      const lens = model.surfaces?.find((surface) => surface.id === "pattern-lens");
-      if (!lens) return;
-      lens.relationIndex = `${SITE_URL}/data/pattern-relations.json`;
-      lens.jobs ||= [];
-      if (!lens.jobs.includes("continue from a match to a reviewed contrast or reasoning route")) lens.jobs.push("continue from a match to a reviewed contrast or reasoning route");
+      const library = model.surfaces?.find((surface) => surface.id === "practice");
+      if (!library) return;
+      library.relationIndex = `${SITE_URL}/data/pattern-relations.json`;
+      library.jobs ||= [];
+      if (!library.jobs.includes("continue from a pattern to a reviewed contrast or reasoning route")) library.jobs.push("continue from a pattern to a reviewed contrast or reasoning route");
     });
   }
 
@@ -214,7 +199,7 @@ function patchMachineSurfaces(index) {
   if (fs.existsSync(llmsPath)) {
     let text = fs.readFileSync(llmsPath, "utf8");
     if (!text.includes("## Pattern relation index")) {
-      text += `\n## Pattern relation index\n- After a Pattern Lens match, keep the canonical pattern ID and inspect reviewed next steps: ${SITE_URL}/data/pattern-relations.json\n- Prefer a reviewed contrast or Choice Clinic drill when two nearby patterns are easy to confuse.\n- Prefer a Reasoning Pack when the learner needs a short sequence rather than one isolated pattern.\n- Do not infer an unlisted relationship merely because two formulas look similar.\n`;
+      text += `\n## Pattern relation index\n- From a published pattern, keep the canonical pattern ID and inspect reviewed next steps: ${SITE_URL}/data/pattern-relations.json\n- Prefer a reviewed contrast or Choice Clinic drill when two nearby patterns are easy to confuse.\n- Prefer a Reasoning Pack when the learner needs a short sequence rather than one isolated pattern.\n- Do not infer an unlisted relationship merely because two formulas look similar.\n`;
       fs.writeFileSync(llmsPath, text);
     }
   }
@@ -222,5 +207,4 @@ function patchMachineSurfaces(index) {
 
 const index = buildIndex();
 patchMachineSurfaces(index);
-injectLensAssets();
 console.log(`Pattern Lens knowledge bridge: ${index.counts.patterns} linked patterns, ${index.counts.contrasts} contrasts, ${index.counts.drills} drills, ${index.counts.packs} packs.`);

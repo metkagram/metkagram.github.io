@@ -1,4 +1,6 @@
-# Metkagram Pattern Lens
+# Archived Metkagram Pattern Lens design
+
+This document records an earlier experiment. Former learner URLs now open the [Annotation Library](https://metkagram.github.io/en/explore/). Readers can [request an annotation](https://metkagram.github.io/en/contact/#annotation-request) of an existing text. The experiment’s published datasets and evaluation reports retain their identifiers.
 
 ## Product thesis
 

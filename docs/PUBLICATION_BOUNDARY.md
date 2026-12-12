@@ -16,7 +16,7 @@ The following are part of the public Metkagram product:
 - the bounded 72-document annotation showcase;
 - schemas, provenance and interoperability surfaces for published material;
 - bounded evaluation fixtures and reports that operate only on published material;
-- Pattern Lens, Pattern Graph and browser-side active-practice code;
+- previously published Pattern Lens research assets, Pattern Graph and browser-side active-practice code;
 - website/UI code needed to publish, inspect and practise the released material.
 
 Publishing the learner-facing pattern curriculum does **not** mean the generation or annotation system is public. Patterns are learning objects; the machinery used to create, expand, annotate and research them is a separate asset class.

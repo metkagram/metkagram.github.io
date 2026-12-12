@@ -116,8 +116,12 @@ function intentTitle(intent, locale) {
 
 function practiceIntentSection(locale) {
   const featured = FEATURED_INTENTS.map((id) => intentTaxonomy.find((intent) => intent.id === id)).filter(Boolean);
-  const cards = featured.map((intent) => `<a href="/${locale}/practice/intents/#intent-${intent.id}"><span class="document-number">${escapeHtml(intent.move)}</span><span><strong>${escapeHtml(intentTitle(intent, locale))}</strong><small>${escapeHtml(locale === "ru" ? intent.description_ru : intent.description_en)}</small></span><span aria-hidden="true">→</span></a>`).join("");
-  return `<section id="intent-discovery" class="section-pad ruled practice-primary-path" data-intent-discovery="practice"><p class="eyebrow">${localized(locale, "Start with intent", "Начните с намерения")}</p><h2>${localized(locale, "What do you want to say?", "Что вы хотите сказать?")}</h2><p class="lede">${localized(locale, "Start from a real goal such as disagreeing politely or correcting an assumption. Metkagram maps it to a reasoning move and reusable English/German frames.", "Начните с реальной цели: например, вежливо не согласиться или исправить предположение. Metkagram свяжет её с логической операцией и английскими/немецкими каркасами.")}</p><div class="pattern-index">${cards}</div><p><a class="primary-link" href="/${locale}/practice/intents/">${localized(locale, "Browse all 18 intents", "Все 18 намерений")} →</a></p></section>`;
+  const cards = featured.map((intent) => `<a href="/${locale}/practice/intents/#intent-${intent.id}"><strong>${escapeHtml(intentTitle(intent, locale))}</strong><span aria-hidden="true">→</span></a>`).join("");
+  return `<section id="intent-discovery" class="section-pad ruled practice-primary-path" data-intent-discovery="practice">
+    <h2>${localized(locale, "What do you want to say?", "Что вы хотите сказать?")}</h2>
+    <div class="intent-options">${cards}</div>
+    <a class="reading-link" href="/${locale}/practice/intents/">${localized(locale, `Explore all ${intentTaxonomy.length} goals`, "Все речевые задачи")} <span aria-hidden="true">→</span></a>
+  </section>`;
 }
 
 function enrichPracticeSearch(html, locale, content) {

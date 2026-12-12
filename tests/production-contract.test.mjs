@@ -51,9 +51,9 @@ test("production contract detects stale homepage product entry", () => {
   const contract = buildProductionContract();
   const snapshot = cloneSnapshot(localSnapshot(contract));
   snapshot[contract.routes.homeEn].text = snapshot[contract.routes.homeEn].text
-    .replace('data-product-entry="lens" href="/en/lens/"', 'data-product-entry="legacy" href="/en/practice/"');
+    .replace('data-product-entry="reading" href="/en/explore/"', 'data-product-entry="legacy" href="/en/practice/"');
   const failures = validateProductionSnapshot(snapshot, contract);
-  assert.ok(failures.some((failure) => failure.route === contract.routes.homeEn && failure.message.includes("Lens primary product entry")));
+  assert.ok(failures.some((failure) => failure.route === contract.routes.homeEn && failure.message.includes("reading primary product entry")));
 });
 
 test("production contract detects stale API counts and release metadata", () => {
@@ -90,7 +90,7 @@ test("production contract preserves the French Frame-only capability boundary", 
 test("production contract names a missing live route instead of collapsing into a generic failure", () => {
   const contract = buildProductionContract();
   const snapshot = cloneSnapshot(localSnapshot(contract));
-  snapshot[contract.routes.lensEn] = { status: 404, finalUrl: `${contract.canonicalOrigin}${contract.routes.lensEn}`, text: "Not found", json: null };
+  snapshot[contract.routes.readingEn] = { status: 404, finalUrl: `${contract.canonicalOrigin}${contract.routes.readingEn}`, text: "Not found", json: null };
   const failures = validateProductionSnapshot(snapshot, contract);
-  assert.ok(failures.some((failure) => failure.route === contract.routes.lensEn && failure.message.includes("HTTP 200")));
+  assert.ok(failures.some((failure) => failure.route === contract.routes.readingEn && failure.message.includes("HTTP 200")));
 });

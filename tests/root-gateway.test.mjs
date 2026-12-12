@@ -14,9 +14,9 @@ function structuredData() {
 
 test("root gateway publishes crawlable product identity and locale relationships", () => {
   assert.match(html, /<title>Metkagram: Language Patterns and Annotated Examples<\/title>/);
-  assert.match(html, /<meta name="description" content="Explore annotated English and German phrases, reusable B2–C1 language patterns, contrasts and practice resources from Metkagram\.">/);
-  assert.match(html, /Language patterns · annotated examples · deliberate practice/);
-  assert.match(html, /Annotated English and German phrases, reusable B2–C1 patterns, contrasts and practice resources\./);
+  assert.match(html, /<meta name="description" content="Read annotated English and German sentences and practise using their patterns in your own words\.">/);
+  assert.match(html, /Language learning through text annotation/);
+  assert.match(html, /<p class="lede">Read annotated English and German sentences and practise using their patterns in your own words\./);
   assert.match(html, new RegExp(`<link rel="canonical" href="${SITE_URL.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\/">`));
   assert.match(html, new RegExp(`<link rel="alternate" hreflang="en" href="${SITE_URL.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\/en\/">`));
   assert.match(html, new RegExp(`<link rel="alternate" hreflang="ru" href="${SITE_URL.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\/ru\/">`));

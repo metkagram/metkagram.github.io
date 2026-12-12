@@ -4,6 +4,7 @@ import zlib from "node:zlib";
 import { ANNOTATION_SCHEMA_VERSION, validateAnnotation } from "../src/annotation-schema.mjs";
 import { loadContent } from "../src/content.mjs";
 import { practiceAnnotationWork, showcaseAnnotationWork } from "../src/annotation-corpus.mjs";
+import { applyReadingEdits } from "./reading-edits.mjs";
 import { targetMeta } from "../src/i18n.mjs";
 
 const endpoint = (process.env.METKAGRAM_ANNOTATION_URL || "http://127.0.0.1:8080").replace(/\/$/, "");
@@ -27,6 +28,7 @@ for (let start = 0; start < work.length; start += 128) {
   for (const [index, record] of annotations.entries()) {
     const source = batch[index];
     if (record.text !== source.text || record.inline_text !== source.text || record.language !== source.language) throw new Error(`${source.key}: source mismatch`);
+    if (source.annotation_id) applyReadingEdits(record);
     const errors = validateAnnotation(record);
     if (errors.length) throw new Error(`${source.key}: ${errors.join(', ')}`);
     record.source = { dataset: source.pattern_id ? "advanced-patterns" : "public-showcase", set_id: source.set_id || null, pattern_example_id: source.pattern_id ? source.key : null, source_hash: source.source_hash };

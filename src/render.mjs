@@ -1,4 +1,5 @@
 import { collectionKeys, collectionLabel, targetMeta, ui } from "./i18n.mjs";
+import { paragraphContinuations } from "./reading-paragraphs.mjs";
 import { getLanguage, interfaceLocales } from "./language-registry.mjs";
 import { ATTRIBUTION, getDatasetVersion, getReleaseDate } from "./provenance.mjs";
 import { citationFormats, corpusLanguages } from "./release.mjs";
@@ -146,16 +147,16 @@ function header(locale, pathname) {
   const t = ui[locale];
   const isHome = slugPath(pathname) === `/${locale}/`;
   const nav = [
-    [locale === "ru" ? "Разметка" : "Annotations", `/${locale}/explore/`],
+    [locale === "ru" ? "Читать" : "Read", `/${locale}/explore/`],
     [locale === "ru" ? "Паттерны" : "Patterns", `/${locale}/practice/`],
     [t.navMethod, `/${locale}/method/`],
-    [locale === "ru" ? "Для ИИ" : "For AI", `/${locale}/ai/`]
+    [locale === "ru" ? "Исследования" : "Research Lab", `/${locale}/research/`]
   ];
   return `<a class="skip-link" href="#content">${t.skip}</a>
   <header class="site-header${isHome ? " site-header--studio" : ""}">
     <a class="wordmark" href="/${locale}/" aria-label="Metkagram"><img src="/assets/logo/metkagram-logo-${isHome ? "dark" : "light"}.svg" width="800" height="200" alt=""><span class="wordmark-name">Metkagram</span></a>
     <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">${t.menu}</button>
-    <nav id="site-nav" class="site-nav" aria-label="Primary">
+    <nav id="site-nav" class="site-nav" aria-label="${locale === "ru" ? "Основная навигация" : "Primary"}">
       ${nav.map(([label, href]) => `<a href="${href}"${slugPath(pathname).startsWith(href) ? ' aria-current="page"' : ""}>${label}</a>`).join("")}
     </nav>
     <div class="header-preferences"><div class="locale-switch" aria-label="${t.chooseInterface}">
@@ -164,17 +165,41 @@ function header(locale, pathname) {
   </header>`;
 }
 
-function footer(locale, compact = false) {
+function footer(locale) {
   const t = ui[locale];
-  if (compact) return `<footer class="site-footer site-footer--studio">
-    <span>${locale === "ru" ? "СТУДИЯ РАЗМЕТКИ" : "ANNOTATION STUDIO"}</span>
-    <nav aria-label="${locale === "ru" ? "Путь по Metkagram" : "Metkagram workflow"}"><a href="/${locale}/explore/">${locale === "ru" ? "РАЗМЕТИТЬ" : "MARK"}</a><i aria-hidden="true">›</i><a href="/${locale}/practice/">${locale === "ru" ? "ПАТТЕРН" : "PATTERN"}</a><i aria-hidden="true">›</i><a href="/${locale}/method/">${locale === "ru" ? "ПРИМЕНИТЬ" : "APPLY"}</a></nav>
-    <nav class="studio-footer-meta" aria-label="${locale === "ru" ? "О проекте" : "About Metkagram"}"><a href="/${locale}/about/">${t.navAbout}</a><a href="/${locale}/contact/">METKAGRAM ©</a></nav>
-  </footer>`;
-  return `<footer class="site-footer site-footer--index">
-    <div class="footer-brand"><a class="footer-mark" href="/${locale}/" aria-label="Metkagram"><img src="/assets/logo/metkagram-logo-dark.svg" width="800" height="200" alt=""><span>Metkagram</span></a><p>${locale === "ru" ? "Фразы, паттерны, осознанная практика." : "Phrases, patterns, deliberate practice."}</p><p class="footer-language-note">${locale === "ru" ? "Паттерны B2–C1 на английском и немецком." : "B2–C1 patterns in English and German."}</p></div>
-    <nav class="footer-links" aria-label="${locale === "ru" ? "Навигация в подвале" : "Footer navigation"}"><a href="/${locale}/explore/">${t.navExplore}</a><a href="/${locale}/practice/">${t.navPractice}</a><a href="/${locale}/method/">${t.navMethod}</a><a href="/${locale}/research/">${locale === "ru" ? "Исследования" : "Research"}</a><a href="/${locale}/about/">${t.navAbout}</a><a href="/${locale}/ai/">${t.forAiDevelopers}</a><a href="/${locale}/ideas/">${locale === "ru" ? "Идеи и партнёрства" : "Ideas & partnerships"}</a><a href="/${locale}/contact/">${locale === "ru" ? "Контакты" : "Contact"}</a></nav>
-    <div class="footer-bottom"><p>${t.connected}</p><nav aria-label="${locale === "ru" ? "Юридическая информация" : "Legal information"}"><a href="/${locale}/legal/privacy/">${t.privacy}</a><a href="/${locale}/legal/terms/">${t.terms}</a><a href="${ATTRIBUTION.source_repository}">${t.source}</a></nav></div>
+  const request = `<a href="/${locale}/contact/#annotation-request">${locale === "ru" ? "Предложить текст для разметки" : "Request an annotation"}</a>`;
+  const ru = locale === "ru";
+  return `<footer id="footer" class="home-footer">
+    <div class="home-footer-inner">
+      <div class="home-footer-imprint">
+        <a class="home-footer-wordmark" href="/${locale}/">Metkagram</a>
+        <p lang="en">${ATTRIBUTION.maintainer}</p>
+      </div>
+      <nav class="home-footer-group" aria-labelledby="footer-learn">
+        <h2 id="footer-learn">${ru ? "Обучение" : "Learn"}</h2>
+        <a href="/${locale}/explore/">${ru ? "Читать с метками" : "Annotated texts"}</a>
+        <a href="/${locale}/practice/">${ru ? "Паттерны" : "Pattern library"}</a>
+        <a href="/${locale}/method/">${t.navMethod}</a>
+        <a href="/${locale}/research/">${ru ? "Исследования" : "Research Lab"}</a>
+      </nav>
+      <nav class="home-footer-group" aria-labelledby="footer-project">
+        <h2 id="footer-project">${ru ? "Проект" : "Project"}</h2>
+        <a href="/${locale}/about/">${t.navAbout}</a>
+        <a href="/${locale}/ideas/">${ru ? "Сотрудничество" : "Partnerships"}</a>
+        ${request}
+        <a href="/${locale}/contact/">${ru ? "Контакты" : "Contact"}</a>
+      </nav>
+      <div class="home-footer-base">
+        <nav aria-label="${ru ? "Юридическая информация" : "Legal information"}">
+          <a href="/${locale}/legal/privacy/">${t.privacy}</a>
+          <a href="/${locale}/legal/terms/">${t.terms}</a>
+        </nav>
+        <div class="footer-developers">
+          <a href="/${locale}/ai/">${t.forAiDevelopers}</a>
+          <a href="${ATTRIBUTION.source_repository}">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
   </footer>`;
 }
 
@@ -203,7 +228,7 @@ export function layout({ locale = "en", pathname, title, description, body, type
   };
   pageEntity.publisher = { "@id": `${SITE_URL}/#organization` };
   const connectedStructuredData = prepareStructuredData(structuredData, canonical, pageEntity);
-  const supportPreference = body.includes("data-native-translation")
+  const supportPreference = body.includes("data-native-translation") && !body.includes("data-native-language-control")
     ? `<aside class="context-language-preference section-pad" aria-label="${escapeHtml(nativeLanguageCopy(locale).label)}"><p>${locale === "ru" ? "Перевод и пояснения" : "Translation and explanations"}</p>${nativeLanguageControl(locale)}</aside>`
     : "";
   const alternates = notFound ? "" : root
@@ -259,7 +284,7 @@ export function layout({ locale = "en", pathname, title, description, body, type
   ${root ? "" : header(locale, pathname)}
   <main id="content">${supportPreference}${body}</main>
   ${pageActions}
-  ${root ? "" : footer(locale, bodyClass.split(/\s+/).includes("home-studio"))}
+  ${root ? "" : footer(locale)}
   <script type="module" src="/assets/app.js"></script>
 </body>
 </html>`;
@@ -291,101 +316,220 @@ export function annotatedPreview() {
   </div>`;
 }
 
+function studyHabitsDialogue(content) {
+  return content?.collections.english.dialogues.documents.find((doc) => doc.id === "iglIrNfAke7r4OZ0KxuB");
+}
+
 export function localeHome(locale, content) {
-  const t = ui[locale];
-  const pathname = `/${locale}/`;
+  const source = studyHabitsDialogue(content);
+  const lineIndex = source?.annotations.findIndex((line) => line.id === "LIB-a98b7e82-bd93-4c14-b0d9-e10ec4fc1178") ?? -1;
   const ru = locale === "ru";
   const copy = ru ? {
-    eyebrow: "РАЗМЕЧЕННЫЕ ЯЗЫКОВЫЕ ПАТТЕРНЫ",
-    title: ["Учите", "язык", "через", "паттерны."],
-    intro: "Размеченные фразы показывают, как работает каждый паттерн. Заметьте структуру, потренируйте шаблон и используйте его в своей речи.",
-    action: "Исследовать паттерны",
-    library: "Библиотека паттернов",
-    scopeTitle: "Что опубликовано сейчас",
+    title: "Учите язык по текстам с разметкой.",
+    intro: "Сначала прочитайте фразу целиком. Нажмите на метку перед словом, чтобы узнать его роль.",
+    action: "Читать тексты с разметкой",
+    metaTitle: "Изучение языка по текстам с разметкой | Metkagram",
+    pathsLabel: "Чтение и практика",
+    paths: [
+      ["Как читать метки", "Разберите одну фразу и посмотрите, что означают метки перед словами.", "method"],
+      ["Практика по паттернам", "Сравните одну конструкцию в разных фразах.", "practice"]
+    ],
+    research: "Исследования",
+    question: "Помогает ли метка быстрее найти глагол? В первом эксперименте мы сравниваем чтение одних и тех же фраз с разметкой и без неё.",
+    about: "О библиотеке и правах на материалы",
     scope: "Английские и немецкие фразы с разметкой, большой каталог моделей B2–C1, сеты Thinking in Language и ограниченный французский Frame-only пилот без заявлений о французской разметке или интерфейсе.",
-    rights: "Повторное использование регулируется текущими условиями Metkagram. Существенное повторное использование, распространение, обучение моделей и коммерческая интеграция требуют отдельного согласования.",
-    audiences: [
-      ["Изучать язык", "Читайте живые фразы и замечайте, как устроена речь.", `/${locale}/explore/`],
-      ["Анализировать структуру", "Сравнивайте роли слов и повторяющиеся конструкции.", `/${locale}/method/`],
-      ["Работать с данными", "Подключайте чистые паттерны к агентам и инструментам.", `/${locale}/ai/`],
-      ["Предложить идею", "Обсудите пилот, исследование или партнёрство с командой.", `/${locale}/ideas/`]
-    ]
+    rights: "Повторное использование регулируется текущими условиями Metkagram. Существенное повторное использование, распространение, обучение моделей и коммерческая интеграция требуют отдельного согласования."
   } : {
-    eyebrow: "ANNOTATED LANGUAGE PATTERNS",
-    title: ["Learn", "a language", "through", "patterns."],
-    intro: "Annotated phrases show how each pattern works. Notice the structure, practise the template, and reuse it in your own speech.",
-    action: "Explore patterns",
-    library: "Pattern library",
-    scopeTitle: "What is published now",
+    title: "Learn a language with annotated sentences.",
+    intro: "Read for meaning first. Select a tag to see what its word does.",
+    action: "Read annotated texts",
+    metaTitle: "Language Learning with Annotated Sentences | Metkagram",
+    pathsLabel: "Reading and practice",
+    paths: [
+      ["How the tags work", "See what the marks before a word tell you.", "method"],
+      ["Practise a pattern", "Compare the same structure across different examples.", "practice"]
+    ],
+    research: "Research Lab",
+    question: "Does a tag help you find the verb faster? Our first reading experiment compares the same sentences with and without tags.",
+    about: "Library coverage and licensing",
     scope: "Annotated English and German sentences, a large B2–C1 pattern catalogue, Thinking in Language sets, and a bounded French Frame-only pilot without French annotation or interface claims.",
-    rights: "Current reuse follows the Metkagram licensing terms. Substantial reuse, redistribution, model training and commercial integration require scoped permission.",
-    audiences: [
-      ["Learn a language", "Read real phrases and see how language fits together.", `/${locale}/explore/`],
-      ["Analyse structure", "Compare word roles and recurring constructions.", `/${locale}/method/`],
-      ["Build with data", "Connect clean patterns to agents and language tools.", `/${locale}/ai/`],
-      ["Propose an idea", "Discuss a pilot, study, or partnership with the team.", `/${locale}/ideas/`]
-    ]
+    rights: "Current reuse follows the Metkagram licensing terms. Substantial reuse, redistribution, model training and commercial integration require scoped permission."
   };
-  const tag = (kind, label) => `<span class="grammar-tag ${kind}">${label}</span>`;
-  const slips = ru ? [
-    ["S", "Мне трудно сосредоточиться, когда всё отвлекает."],
-    ["V", "Когда я составляю план, работать становится легче."],
-    ["p2", "Дайте мне один ясный следующий шаг."]
-  ] : [
-    ["S", "It’s hard to focus with everything pulling at me."],
-    ["V", "When I plan it out, things feel lighter."],
-    ["p2", "Give me one clear next step."]
-  ];
-  const patterns = ru ? [
-    ["S", "Формулировка трудности", "Мне трудно [V], когда [p2]."],
-    ["V", "Осознание изменения", "Когда я [V], [S] становится [p2]."],
-    ["p2", "Триггер прогресса", "Дайте мне [p2], и я [V]."]
-  ] : [
-    ["S", "Struggle statement", "It’s hard to [V] with [p2]."],
-    ["V", "Value realization", "When I [V], [S] feels [p2]."],
-    ["p2", "Progress trigger", "Give me [p2] and I’ll [V]."]
-  ];
-  const tokenRow = [tag("subject", "S"), tag("verb", "V"), tag("object", "p2"), tag("helper", "Hf")].join("");
-  const title = copy.title.map((line, index) => index === copy.title.length - 1 ? `<mark>${line}</mark>` : `<span>${line}</span>`).join("");
-  const body = `<section class="studio-home studio-home-v2" aria-labelledby="home-title"><div class="studio-hero-v2"><div class="studio-manifest"><p class="eyebrow">${copy.eyebrow}</p><h1 id="home-title">${title}</h1><p>${copy.intro}</p><a class="studio-primary-action" href="/${locale}/practice/">${copy.action}<span aria-hidden="true">↗</span></a></div></div><nav class="studio-audiences" aria-label="${ru ? "Для кого Metkagram" : "Ways to use Metkagram"}">${copy.audiences.map(([title, detail, href], index) => `<a href="${href}"><span>0${index + 1}</span><strong>${title}</strong><small>${detail}</small><b aria-hidden="true">→</b></a>`).join("")}</nav><section class="ai-section section-pad ruled" data-current-capabilities><div><p class="eyebrow">${ru ? "Границы продукта" : "Product boundary"}</p><h2>${copy.scopeTitle}</h2></div><div><p>${copy.scope}</p><p>${copy.rights}</p><div class="legal-inline-links"><a href="/${locale}/practice/language/french/">${ru ? "Французский пилот" : "French pilot"} →</a><a href="/${locale}/licensing/">${ru ? "Права и лицензирование" : "Rights and licensing"} →</a></div></div></section></section>`;
-  return layout({ locale, pathname, title: locale === "en" ? "Language Annotation & Pattern Library | Metkagram" : "Библиотека разметки и языковых паттернов | Metkagram", description: t.statementDetail, body, bodyClass: "home-studio" });
+
+  const body = `<section class="studio-home studio-home-v2" aria-labelledby="home-title">
+    <div class="studio-hero-v2"><div class="studio-manifest">
+      <h1 id="home-title">${copy.title}</h1>
+      <p class="studio-intro">${copy.intro}</p>
+      ${lineIndex >= 0 ? `<figure class="home-reading-example">
+        <blockquote class="annotated-line" lang="en">${annotationLine(source.annotations[lineIndex], locale, "english", "home")}</blockquote>
+        <figcaption><a href="${itemUrl(locale, "english", "dialogues", source)}#sentence-${lineIndex + 1}">${ru ? "Из диалога об учёбе" : "From a dialogue about study habits"} <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>` : ""}
+      <a class="studio-primary-action" data-product-entry="reading" href="/${locale}/explore/">${copy.action}<span aria-hidden="true">→</span></a>
+    </div></div>
+    <nav class="studio-audiences" aria-label="${copy.pathsLabel}">
+      ${copy.paths.map(([label, detail, route]) => `<a href="/${locale}/${route}/"><strong>${label}</strong><small>${detail}</small><b aria-hidden="true">→</b></a>`).join("")}
+    </nav>
+    <div class="home-notes">
+      <section class="home-research" aria-labelledby="home-research-title">
+        <h2 id="home-research-title"><a href="/${locale}/research/">${copy.research} <span aria-hidden="true">→</span></a></h2>
+        <p>${copy.question}</p>
+      </section>
+      <div class="home-utilities">
+        <a href="/${locale}/contact/#annotation-request">${ru ? "Предложить текст для разметки" : "Request an annotation"}</a>
+        <details data-current-capabilities>
+          <summary>${copy.about}</summary>
+          <p>${copy.scope}</p><p>${copy.rights}</p>
+          <div class="legal-inline-links">
+            <a href="/${locale}/practice/language/french/">${ru ? "Французский пилот" : "French pilot"}</a>
+            <a href="/${locale}/licensing/">${ru ? "Права и лицензирование" : "Rights and licensing"}</a>
+            <a href="/${locale}/ideas/">${ru ? "Предложить идею" : "Propose an idea"}</a>
+          </div>
+        </details>
+        <details class="home-share">
+          <summary>${ru ? "Поделиться или распечатать" : "Share or print"}</summary>
+          ${shareBar(locale, `/${locale}/`, copy.metaTitle)}
+        </details>
+      </div>
+    </div>
+  </section>`;
+  return layout({ locale, pathname: `/${locale}/`, title: copy.metaTitle, description: ui[locale].statementDetail, body, bodyClass: "home-studio" });
 }
 
-export function explorePage(locale, content) {
-  const t = ui[locale];
-  const pathname = `/${locale}/explore/`;
-  const body = `<section class="studio-route studio-route--explore"><div class="studio-route-backdrop" aria-hidden="true"></div><div class="studio-route-board"><section class="page-head section-pad"><p class="eyebrow">${t.navExplore}</p><h1>${t.exploreTitle}</h1><p class="lede">${t.exploreIntro}</p></section>
-  <section class="language-planes section-pad ruled">${Object.values(targetMeta).map((target) => `<article><p class="language-code">${target.flag}</p><h2>${t[target.key]} <span>${locale === "ru" ? "Разметка и паттерны" : "Annotation and patterns"} · ${target.native}</span></h2><ul>${collectionKeys.map((key) => `<li><a href="/${locale}/explore/${target.key}/${key}/"><span>${t[key]}</span><strong>${content.collections[target.key][key].documents.length}</strong></a></li>`).join("")}<li><a href="/${locale}/explore/${target.key}/annotation-rules/"><span>${t.rules}</span><span aria-hidden="true">↗</span></a></li></ul></article>`).join("")}</section></div></section>`;
-  return layout({ locale, pathname, title: locale === "en" ? "Annotated English & German Phrases | Metkagram" : "Размеченные фразы на английском и немецком | Metkagram", description: t.exploreIntro, body, structuredData: [breadcrumbJson(pathname, t.navExplore, locale)], bodyClass: "studio-route-body" });
-}
-
-export function languageHub(locale, targetKey, content) {
-  const t = ui[locale];
-  const target = targetMeta[targetKey];
-  const pathname = `/${locale}/explore/${targetKey}/`;
-  const body = `${breadcrumbs(locale, [{ href: `/${locale}/`, label: t.home }, { href: `/${locale}/explore/`, label: t.navExplore }, { href: pathname, label: t[targetKey] }])}<section class="page-head section-pad compact"><p class="eyebrow">${target.flag} · ${target.native}</p><h1>${t[targetKey]} — ${t.collections.toLowerCase()}</h1>${languageTabs(locale, targetKey)}</section><section class="entry-list section-pad ruled">${collectionKeys.map((key, index) => `<a href="/${locale}/explore/${targetKey}/${key}/"><span class="entry-index">0${index + 1}</span><strong>${t[key]}</strong><span>${content.collections[targetKey][key].documents.length} ${t.sets}</span><span aria-hidden="true">↗</span></a>`).join("")}<a href="/${locale}/explore/${targetKey}/annotation-rules/"><span class="entry-index">04</span><strong>${t.rules}</strong><span>${t.notation}</span><span aria-hidden="true">↗</span></a></section>`;
-  const description = locale === "en"
-    ? `Browse ${target.native} dialogues, annotated patterns and reference sets, with grammar marks kept beside each phrase.`
-    : `Диалоги, паттерны и справочные наборы на ${target.native}: грамматическая разметка остаётся рядом с каждой фразой.`;
-  return layout({ locale, pathname, title: locale === "en" ? `${t[targetKey]} language patterns and dialogues — Metkagram` : `${t[targetKey]}: коллекции языковых паттернов — Metkagram`, description, body, structuredData: [breadcrumbJson(pathname, t[targetKey], locale)] });
+function readingLabel(locale, key) {
+  if (key === "library") return locale === "ru" ? "Короткие тексты" : "Short texts";
+  if (key === "patterns") return locale === "ru" ? "Паттерны" : "Patterns";
+  return ui[locale][key];
 }
 
 function itemUrl(locale, targetKey, collection, document) {
   return `/${locale}/explore/${targetKey}/${collection}/${document.id}/`;
 }
 
-export function collectionPage(locale, targetKey, collectionKey, collection) {
+// Search only published readings. The same link works without JS and can
+// point to an exact sentence when the reader searches inside a text.
+function readingList(locale, groups, browse = "") {
+  const ru = locale === "ru";
+  const bilingual = new Set(groups.map(group => group.targetKey)).size > 1;
+  const entries = groups.flatMap(({ targetKey, key, documents }) => documents.map(doc => {
+    const lines = doc.annotations.map(a => a.original_text);
+    const lang = targetMeta[targetKey].dataKey;
+    const language = bilingual ? `${ui[locale][targetKey]} · ` : "";
+    const context = groups.length > 1 ? `${language}${readingLabel(locale, key)} · ` : "";
+    const unit = ru ? "предл." : "sentences";
+    return `<a class="reading-entry" href="${itemUrl(locale, targetKey, key, doc)}" data-sentences="${escapeHtml(JSON.stringify(lines))}">
+      <strong lang="${lang}">${escapeHtml(doc.title)}</strong>
+      <small>${context}${lines.length} ${unit}</small>
+      <span class="reading-preview" lang="${lang}">${escapeHtml(lines[0])}</span>
+    </a>`;
+  }));
+  const label = ru ? "Поиск по названию или фразе" : "Search by title or phrase";
+  return `<div class="reading-search" hidden>
+      <input type="search" data-collection-search aria-controls="reading-results" aria-label="${label}" placeholder="${label}" autocomplete="off">
+      <button type="button" data-clear-search hidden>${ru ? "Сбросить" : "Clear"}</button>
+    </div>
+    <output class="reading-count" data-collection-count aria-live="polite"></output>
+    ${browse}
+    <div id="reading-results" data-collection-list${browse ? " hidden" : ""}>${entries.join("")}</div>`;
+}
+
+function readingLinks(locale, links) {
+  return `<section class="reading-links" data-internal-discovery-continuation aria-label="${locale === "ru" ? "Смотрите также" : "Explore more"}">
+    ${links.map(([path, label]) => `<a class="reading-link" href="/${locale}/${path}/">${label} <span aria-hidden="true">→</span></a>`).join("")}
+  </section>`;
+}
+
+function contentsMenu(locale, links) {
+  const label = locale === "ru" ? "На этой странице" : "On this page";
+  return `<details class="page-contents">
+    <summary>${label}</summary>
+    <nav aria-label="${label}">${links.map(([id, text]) => `<a href="#${id}">${text}</a>`).join("")}</nav>
+  </details>`;
+}
+
+function libraryTools(locale, pathname, title) {
+  return `<details class="reader-extras"><summary>${ui[locale].readingExtras}</summary>${shareBar(locale, pathname, title)}</details>`;
+}
+
+export function explorePage(locale, content) {
+  const t = ui[locale];
+  const pathname = `/${locale}/explore/`;
+  const ru = locale === "ru";
+  const groups = [];
+  const languages = Object.values(targetMeta).map((target) => {
+    const collections = content.collections[target.key];
+    const dialogue = collections.dialogues.documents.find((doc) => doc.annotations.length);
+    const example = dialogue && dialogue.annotations[0];
+    const base = `/${locale}/explore/${target.key}/`;
+    const links = collectionKeys.map((key) => {
+      const { documents } = collections[key];
+      groups.push({ targetKey: target.key, key, documents });
+      return `<li><a href="${base}${key}/"><span>${readingLabel(locale, key)}</span><small>${documents.length}</small></a></li>`;
+    }).join("");
+    return `<article class="reading-shelf" aria-labelledby="shelf-${target.key}">
+      <h2 id="shelf-${target.key}">${t[target.key]}</h2>
+      ${example ? `<p class="annotated-line shelf-excerpt" lang="${target.dataKey}">${annotationLine(example, locale, target.key, target.key)}</p>
+      <a class="reading-link" href="${itemUrl(locale, target.key, "dialogues", dialogue)}" aria-label="${escapeHtml((ru ? "Читать диалог" : "Read the dialogue") + " — " + dialogue.title)}">${ru ? "Читать диалог" : "Read the dialogue"} <span aria-hidden="true">→</span></a>` : ""}
+      <ul>${links}<li><a href="${base}annotation-rules/">${t.rules} <span aria-hidden="true">→</span></a></li></ul>
+    </article>`;
+  }).join("");
+  const body = `<section class="reading-library">
+    <header><h1>${t.exploreTitle}</h1>
+      <p class="lede">${ru ? "Все тексты" : "Browse all texts in"} <a href="${pathname}english/">${ru ? "на английском" : t.english}</a> ${ru ? "или" : "or"} <a href="${pathname}german/">${ru ? "на немецком" : t.german}</a>.</p>
+    </header>
+    ${readingList(locale, groups, `<div class="reading-shelves">${languages}</div>`)}
+    <aside class="annotation-invitation"><p>${ru ? "Хотите прочитать другой текст с разметкой?" : "Have a text you’d like us to annotate?"}</p><a class="reading-link" href="/${locale}/contact/#annotation-request">${ru ? "Написать команде" : "Contact the team"} <span aria-hidden="true">→</span></a></aside>
+    ${readingLinks(locale, [["method", ru ? "Как читать метки" : "How the tags work"], ["practice", ru ? "Практика" : "Practise a pattern"]])}
+    ${libraryTools(locale, pathname, t.navExplore)}
+  </section>`;
+  return layout({ locale, pathname, title: locale === "en" ? "Annotated English & German Texts | Metkagram" : "Тексты с разметкой на английском и немецком | Metkagram", description: t.exploreIntro, body, structuredData: [breadcrumbJson(pathname, t.navExplore, locale)], bodyClass: "reading-library-page" });
+}
+
+function readingHeader(locale, targetKey, collectionKey) {
+  const t = ui[locale];
+  const base = `/${locale}/explore/`;
+  const languageLinks = Object.keys(targetMeta).map(key =>
+    `<a href="${base}${key}/${collectionKey ? collectionKey + "/" : ""}"${key === targetKey ? ' aria-current="page"' : ""}>${t[key]}</a>`).join("");
+  return `<header>
+    <div class="reading-picker">
+      <a href="${base}"><span aria-hidden="true">←</span> ${locale === "ru" ? "Все тексты" : "All texts"}</a>
+      <nav aria-label="${t.chooseTarget}">${languageLinks}</nav>
+    </div>
+    <h1>${collectionKey ? readingLabel(locale, collectionKey) : t[targetKey]}</h1>
+  </header>`;
+}
+
+export function languageHub(locale, targetKey, content) {
   const t = ui[locale];
   const target = targetMeta[targetKey];
-  const title = `${t[collectionKey]} · ${t[targetKey]}`;
+  const pathname = `/${locale}/explore/${targetKey}/`;
+  const groups = collectionKeys.map(key => ({ targetKey, key, documents: content.collections[targetKey][key].documents }));
+  const body = `<section class="reading-library reading-collection">
+    ${readingHeader(locale, targetKey)}
+    ${readingLinks(locale, collectionKeys.map(key => [`explore/${targetKey}/${key}`, readingLabel(locale, key)]))}
+    ${readingList(locale, groups)}
+    <a class="reading-link" href="${pathname}annotation-rules/">${t.rules} <span aria-hidden="true">→</span></a>
+    ${libraryTools(locale, pathname, t[targetKey])}
+  </section>`;
+  const description = locale === "en"
+    ? `Browse ${target.native} dialogues, annotated patterns and short texts with grammar tags before the words.`
+    : `Диалоги, паттерны и короткие тексты с метками перед словами. Язык — ${t[targetKey].toLowerCase()}.`;
+  return layout({ locale, pathname, title: locale === "en" ? `${t[targetKey]} language patterns and dialogues — Metkagram` : `${t[targetKey]}: коллекции языковых паттернов — Metkagram`, description, body, structuredData: [breadcrumbJson(pathname, t[targetKey], locale)], bodyClass: "reading-library-page" });
+}
+
+export function collectionPage(locale, targetKey, collectionKey, collection) {
+  const t = ui[locale];
+  const title = `${readingLabel(locale, collectionKey)} · ${t[targetKey]}`;
   const pathname = `/${locale}/explore/${targetKey}/${collectionKey}/`;
   const totalSentences = collection.documents.reduce((sum, doc) => sum + doc.annotations.length, 0);
-  const body = `${breadcrumbs(locale, [{ href: `/${locale}/`, label: t.home }, { href: `/${locale}/explore/`, label: t.navExplore }, { href: `/${locale}/explore/${targetKey}/`, label: t[targetKey] }, { href: pathname, label: t[collectionKey] }])}
-  <section class="page-head section-pad compact collection-head"><p class="eyebrow">${target.flag} · ${target.native}</p><h1>${title}</h1><p class="lede"><strong>${collection.documents.length}</strong> ${t.sets} · <strong>${totalSentences.toLocaleString(locale === "ru" ? "ru-RU" : "en-US")}</strong> ${t.sentences}</p>${languageTabs(locale, targetKey, `${collectionKey}/`)}</section>
-  <section class="collection-tools section-pad ruled"><div class="collection-toolbar"><div><p class="eyebrow">${t.allItems}</p><output class="result-count" data-collection-count aria-live="polite">${t.visibleSets} ${collection.documents.length} ${t.of} ${collection.documents.length} ${t.sets}</output></div><label class="search-field">${t.search}<input type="search" data-collection-search autocomplete="off"></label></div></section>
-  <section class="document-index section-pad" data-collection-list>${collection.documents.map((doc, index) => `<a href="${itemUrl(locale, targetKey, collectionKey, doc)}" data-search-text="${escapeHtml(doc.title.toLowerCase())}"><span class="document-number">${String(index + 1).padStart(3, "0")}</span><span><strong>${escapeHtml(doc.title)}</strong><small>${doc.annotations.length} ${t.sentences}</small></span><span aria-hidden="true">↗</span></a>`).join("")}<p class="empty-state" data-empty-state hidden>${t.noResults}</p></section>`;
+  const others = collectionKeys.filter(key => key !== collectionKey).map(key => [`explore/${targetKey}/${key}`, readingLabel(locale, key)]);
+  const body = `<section class="reading-library reading-collection">
+    ${readingHeader(locale, targetKey, collectionKey)}
+    ${readingList(locale, [{ targetKey, key: collectionKey, documents: collection.documents }])}
+    ${readingLinks(locale, [...others, [`explore/${targetKey}/annotation-rules`, t.rules]])}
+    ${libraryTools(locale, pathname, title)}
+  </section>`;
   const itemList = collection.documents.map((doc, index) => ({ "@type": "ListItem", position: index + 1, name: doc.title, url: `${SITE_URL}${itemUrl(locale, targetKey, collectionKey, doc)}` }));
-  return layout({ locale, pathname, title: locale === "en" ? `${t[collectionKey]} in ${t[targetKey]} — ${collection.documents.length} annotated sets | Metkagram` : `${t[collectionKey]}: ${t[targetKey]} — ${collection.documents.length} наборов | Metkagram`, description: locale === "en" ? `${collection.documents.length} ${t[collectionKey].toLowerCase()} sets in ${t[targetKey]}, with ${totalSentences.toLocaleString("en-US")} annotated sentences to read and reuse.` : `${collection.documents.length} наборов ${t[collectionKey].toLowerCase()} на ${t[targetKey].toLowerCase()}: ${totalSentences.toLocaleString("ru-RU")} аннотированных предложений для чтения и практики.`, body, structuredData: [breadcrumbJson(pathname, title, locale), { "@context": "https://schema.org", "@type": "ItemList", name: title, itemListElement: itemList }] });
+  return layout({ locale, pathname, title: locale === "en" ? `${t[collectionKey]} in ${t[targetKey]} — ${collection.documents.length} annotated sets | Metkagram` : `${t[collectionKey]}: ${t[targetKey]} — ${collection.documents.length} наборов | Metkagram`, description: locale === "en" ? `${collection.documents.length} ${t[collectionKey].toLowerCase()} sets in ${t[targetKey]}, with ${totalSentences.toLocaleString("en-US")} annotated sentences to read and reuse.` : `${collection.documents.length} наборов ${t[collectionKey].toLowerCase()} на ${t[targetKey].toLowerCase()}: ${totalSentences.toLocaleString("ru-RU")} аннотированных предложений для чтения и практики.`, body, bodyClass: "reading-library-page", structuredData: [breadcrumbJson(pathname, title, locale), { "@context": "https://schema.org", "@type": "ItemList", name: title, itemListElement: itemList }] });
 }
 
 function flattenSpan(node, output = []) {
@@ -411,7 +555,6 @@ function germanGender(span, targetKey) {
 }
 
 function renderTaggedSpan(span, text, locale, targetKey, tooltipId, renderedText = null) {
-  const t = ui[locale];
   const tag = span.label;
   const gender = germanGender(span, targetKey);
   const markedText = gender
@@ -420,46 +563,127 @@ function renderTaggedSpan(span, text, locale, targetKey, tooltipId, renderedText
   if (gender && (span.role === "gender" || tag === "Gender")) {
     return `<span class="annotated-token gender-only" aria-label="${escapeHtml(`${text.trim()}, ${gender} gender`)}">${markedText}</span>`;
   }
+  const prefix = span.prefix ? tagButton(span.prefix, locale, targetKey, `${tooltipId}-prefix`) : "";
+  return `<span class="annotated-token ${tokenClass(tag)}">${prefix}${tagButton(span, locale, targetKey, tooltipId)}<span class="annotated-word">${markedText}</span></span>`;
+}
+
+function tagButton(span, locale, targetKey, tooltipId) {
+  const t = ui[locale];
+  const tag = span.label;
   const isPast = targetKey === "german" && String(span.tense || span.role || "").toLowerCase() === "past";
   const rule = tagRule(locale, targetKey, tag, span.role);
-  const pastLabel = isPast ? `${tag}, past tense` : tag;
-  return `<span class="annotated-token ${tokenClass(tag)}"><button class="grammar-tag tag-trigger ${tokenClass(tag)}${isPast ? " tense-past" : ""}" type="button" aria-label="${escapeHtml(pastLabel)}" aria-expanded="false" aria-describedby="${tooltipId}" data-tag-trigger>${escapeHtml(tag)}<span class="tag-tooltip" id="${tooltipId}" role="tooltip"><strong>${escapeHtml(rule.title)}</strong><span>${escapeHtml(rule.description)}</span><small><b>${t.tagRuleUse}</b> ${escapeHtml(rule.use)}</small></span></button>&nbsp;<span class="annotated-word">${markedText}</span></span>`;
+  if (targetKey === "german" && span.role === "conditional helper") {
+    rule.title = locale === "ru" ? "Условное наклонение" : "Conditional helper";
+    rule.description = locale === "ru" ? "Форма würde с инфинитивом выражает условие или предположение." : "Würde with an infinitive describes what someone would do.";
+  }
+  const focus = span.focus ? `<span class="tag-focus" lang="${targetMeta[targetKey].dataKey}">${escapeHtml(span.focus)}</span>` : "";
+  const pastLabel = isPast ? `${tag}, ${locale === "ru" ? "прошедшее время" : "past tense"}` : tag;
+  return `<button class="grammar-tag tag-trigger ${tokenClass(tag)}${isPast ? " tense-past" : ""}" type="button" aria-label="${escapeHtml(pastLabel)}" aria-expanded="false" aria-describedby="${tooltipId}" data-tag-trigger>${escapeHtml(tag)}<span class="tag-tooltip" id="${tooltipId}" role="tooltip" lang="${locale}">${focus}<strong>${escapeHtml(rule.title)}</strong><span>${escapeHtml(rule.description)}</span><small><b>${t.tagRuleUse}</b> ${escapeHtml(rule.use)}</small></span></button>&nbsp;`;
 }
 
-function renderAnnotation(annotation, locale, targetKey, index) {
-  const t = ui[locale];
-  const lineNumber = String(index + 1).padStart(2, "0");
-  const reviewOff = locale === "ru" ? "Отметить повторённым" : "Mark as repeated";
-  const reviewOn = locale === "ru" ? "Повторено" : "Reviewed";
+function annotationLine(annotation, locale, targetKey, lineKey) {
   const canonical = legacyAnnotationToCanonical(annotation, { language: targetMeta[targetKey].dataKey, dataset: "site" });
-  const tokens = renderCanonicalText(canonical, (span, text, inner) => {
-      const tooltipId = `tag-rule-${index + 1}-${span.id}`;
-      return renderTaggedSpan(span, text, locale, targetKey, tooltipId, inner);
-  });
-  const russianTranslation = annotation.translations?.ru || annotation.translated_text;
-  return `<article class="annotation-row" id="sentence-${index + 1}" data-review-card><button class="annotation-review-toggle" type="button" aria-pressed="false" aria-label="${reviewOff}" data-review-toggle data-review-id="sentence-${index + 1}" data-review-off="${reviewOff}" data-review-on="${reviewOn}">${lineNumber} · ${reviewOff}</button><span class="line-number">${lineNumber}</span><div><p class="annotated-line">${tokens || escapeHtml(annotation.original_text)}</p><details data-annotation-details><summary>${t.openExplanation}</summary><div class="annotation-explanation"><p class="plain-sentence">${escapeHtml(annotation.original_text)}</p>${russianTranslation || annotation.chunkList ? `<dl class="annotation-notes">${russianTranslation ? `<div data-native-translation hidden><dt>${t.translation}</dt><dd lang="ru">${escapeHtml(russianTranslation)}</dd></div>` : ""}${annotation.chunkList ? `<div><dt>${t.patterns}</dt><dd>${escapeHtml(annotation.chunkList)}</dd></div>` : ""}</dl>` : ""}</div></details></div></article>`;
+  return renderCanonicalText(readingSpans(canonical), (span, text, inner) => {
+    const tooltipId = `tag-rule-${lineKey}-${span.id}`;
+    const mark = { ...span, focus: span.focus || text };
+    return renderTaggedSpan(mark, text, locale, targetKey, tooltipId, inner);
+  }) || escapeHtml(annotation.original_text);
 }
 
-export function documentPage(locale, targetKey, collectionKey, document) {
+// Keep the marks together before a contraction. The source spans and emphasis
+// still distinguish the pronoun from the auxiliary in e.g. "I’ll".
+function readingSpans(record) {
+  if (record.language !== "en") return record;
+  const spans = [];
+  for (const mark of record.spans) {
+    const suffix = record.text.slice(mark.start, mark.end);
+    const word = /^['’](?:ll|re|m|s|ve|d)$/i.test(suffix) && record.text.slice(0, mark.start).match(/\b[a-z]+$/i);
+    if (!word) {
+      spans.push(mark);
+      continue;
+    }
+    const previous = spans.at(-1);
+    let prefix = previous?.start === word.index && previous.end === mark.start ? spans.pop() : null;
+    const start = !prefix && previous?.end > word.index ? mark.start : word.index;
+    if (prefix) prefix = { ...prefix, focus: word[0] };
+    spans.push({ ...mark, start, prefix, focus: suffix });
+  }
+  return { ...record, spans };
+}
+
+function readingSentence(annotation, number, locale, targetKey) {
+  const reviewOff = locale === "ru" ? "Отметить как прочитанное" : "Mark as read";
+  const reviewOn = locale === "ru" ? "Прочитано" : "Marked as read";
+  const language = targetMeta[targetKey].dataKey;
+  const tokens = annotationLine(annotation, locale, targetKey, number);
+  const chunks = [...new Set((annotation.chunkList || "").split("^").map(s => s.trim()).filter(Boolean))];
+  // Legacy translated_text can be in any of several languages.
+  const ru = annotation.translations?.ru;
+  const en = language === "de" && annotation.translations?.en;
+  const notes = [
+    en && `<span lang="en" data-english-translation>${escapeHtml(en)}</span>`,
+    ru && `<span lang="ru" data-native-translation hidden>${escapeHtml(ru)}</span>`,
+    chunks.length && `<span lang="${language}" class="reader-chunks">${chunks.map(escapeHtml).join(" · ")}</span>`,
+    `<!--sentence-links-${number}-->`,
+    `<button type="button" aria-pressed="false" data-review-toggle data-review-id="sentence-${number}" data-review-off="${reviewOff}" data-review-on="${reviewOn}">${reviewOff}</button>`
+  ].filter(Boolean).join("");
+  return `<span class="reader-sentence" id="sentence-${number}" data-review-card><span class="annotated-line">${tokens}</span><span class="reader-note" role="note" lang="${locale}">${notes}</span></span>`;
+}
+
+export function documentPage(locale, targetKey, collectionKey, document, next) {
   const t = ui[locale];
   const target = targetMeta[targetKey];
   const pathname = itemUrl(locale, targetKey, collectionKey, document);
-  const body = `${breadcrumbs(locale, [{ href: `/${locale}/`, label: t.home }, { href: `/${locale}/explore/`, label: t.navExplore }, { href: `/${locale}/explore/${targetKey}/`, label: t[targetKey] }, { href: `/${locale}/explore/${targetKey}/${collectionKey}/`, label: t[collectionKey] }, { href: pathname, label: document.title }])}
-  <article class="document-page"><header class="document-head section-pad"><p class="eyebrow">${target.flag} · ${t[collectionKey]}</p><h1>${escapeHtml(document.title)}</h1><div class="document-context"><p>${t.documentContains} <strong>${document.annotations.length}</strong> ${t.sentences}.</p><p class="document-guide">${t.readingGuide}</p></div>${document.version ? `<p class="version">${t.updated}: ${escapeHtml(document.version)}</p>` : ""}</header><section class="annotation-controls section-pad" data-annotation-controls data-reading-copy="${escapeHtml(t.annotationModeReading)}" data-study-copy="${escapeHtml(t.annotationModeStudyActive)}" aria-label="${t.annotationModeLabel}"><div class="annotation-controls-copy"><span class="annotation-session-count" aria-hidden="true">01—${String(document.annotations.length).padStart(2, "0")}</span><div><p class="eyebrow">${t.annotationModeLabel}</p><p data-annotation-mode-copy>${t.annotationModeReading}</p></div></div><div class="segmented annotation-mode-switch" role="group" aria-label="${t.annotationModeLabel}"><button type="button" data-annotation-mode="reading" aria-pressed="true">${t.annotationModeReadingButton}</button><button type="button" data-annotation-mode="study" aria-pressed="false">${t.annotationModeStudyButton}</button></div></section><div class="annotation-sheet section-pad">${document.annotations.map((annotation, index) => renderAnnotation(annotation, locale, targetKey, index)).join("")}</div>${shareBar(locale, pathname, document.title)}</article>`;
+  const collectionUrl = `/${locale}/explore/${targetKey}/${collectionKey}/`;
+  const collectionName = readingLabel(locale, collectionKey);
+  const joins = paragraphContinuations.get(document.id);
+  const paragraphs = [];
+  document.annotations.forEach((annotation, index) => {
+    if (!joins?.includes(index + 1)) paragraphs.push([]);
+    paragraphs.at(-1).push(readingSentence(annotation, index + 1, locale, targetKey));
+  });
+  const prose = paragraphs.map(p => `<p class="reader-paragraph">${p.join(" ")}</p>`).join("\n");
+  const body = `<article class="reader-article" data-reading-layout="sentences">
+    <header class="reader-heading">
+      <div class="reader-toolbar">
+        <a href="${collectionUrl}"><span aria-hidden="true">←</span> ${collectionName}</a>
+        <label>${t.sentenceNotes}<input type="checkbox" role="switch" aria-controls="reader-text" autocomplete="off" data-reader-notes></label>
+      </div>
+      <h1 lang="${target.dataKey}">${escapeHtml(document.title)}</h1>
+      ${prose.includes("data-native-translation") ? nativeLanguageControl(locale) : ""}
+    </header>
+    <div class="reader-navigation" hidden>
+      <div class="reader-layout" role="group" aria-label="${t.readingLayout}">
+        <button type="button" data-layout="sentences" aria-controls="reader-text" aria-pressed="true">${t.bySentence}</button>
+        <button type="button" data-layout="article" aria-controls="reader-text" aria-pressed="false">${t.asArticle}</button>
+      </div>
+      <div class="reader-steps">
+        <output aria-live="polite" aria-atomic="true"><span data-current-number>1</span> / ${document.annotations.length}</output>
+        <button type="button" data-previous-sentence aria-label="${t.previousSentence}" aria-keyshortcuts="ArrowLeft" disabled>←</button>
+        <button type="button" data-next-sentence aria-label="${t.nextSentence}" aria-keyshortcuts="ArrowRight">→</button>
+      </div>
+    </div>
+    <div class="annotation-sheet reader-text" data-collection="${collectionKey}" lang="${target.dataKey}" id="reader-text">${prose}</div>
+    <section class="reader-end" data-internal-discovery-continuation>
+      <a href="${collectionUrl}">← ${collectionName}</a>
+      ${next ? `<a href="${itemUrl(locale, targetKey, collectionKey, next)}">${t.readNext} →<strong lang="${target.dataKey}">${escapeHtml(next.title)}</strong></a>` : ""}
+    </section>
+    <details class="reader-extras"><summary>${t.readingExtras}</summary>${shareBar(locale, pathname, document.title)}</details>
+  </article>`;
   const learningResource = { "@context": "https://schema.org", "@type": "LearningResource", name: document.title, identifier: document.id, url: `${SITE_URL}${pathname}`, inLanguage: target.dataKey, educationalLevel: "Intermediate to advanced", learningResourceType: collectionLabel(locale, collectionKey), isAccessibleForFree: true };
   const metaTitle = identifiedMetaTitle(document.title, document.id);
   const metaDescription = locale === "en"
     ? `${document.title} (${document.id.slice(0, 8)}): read ${document.annotations.length} annotated ${target.native} sentences and open grammar explanations when needed.`
     : `${document.title} (${document.id.slice(0, 8)}): ${document.annotations.length} аннотированных предложений на ${target.native} с объяснениями по запросу.`;
-  return layout({ locale, pathname, title: metaTitle, description: metaDescription, body, type: "article", structuredData: [breadcrumbJson(pathname, document.title, locale), learningResource] });
+  return layout({ locale, pathname, title: metaTitle, description: metaDescription, body, type: "article", bodyClass: "article-reader", structuredData: [breadcrumbJson(pathname, document.title, locale), learningResource] });
 }
 
 const rules = {
   english: [
-    ["S", "Subject", "The main actor or receiver in the sentence."], ["S*", "Subject, emphasized", "A subject highlighted in a trainer prompt."], ["st", "State", "A condition or state."], ["st*", "Passive state", "A state used in passive constructions."], ["v2", "Second verb", "A secondary verb paired with a helper."], ["p2", "Predicate", "Predicate detail connected to the subject."], ["vI", "Infinitive", "A verb in infinitive form."], ["vP", "Participle", "A participle used in a compound tense."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "A helper showing a completed result."], ["Hst", "State helper", "A helper emphasizing an ongoing state."], ["pA", "Placeholder A", "A structural placeholder in a rule."], ["pS", "Placeholder S", "A secondary structural placeholder."], ["Hf", "Future helper", "A helper projecting action into the future."], ["V", "Main verb", "The primary action or state."], ["M", "Modal verb", "A modal verb for ability, possibility, permission or obligation."]
+    ["S", "Subject", "The main actor or receiver in the sentence."], ["S*", "Subject, emphasized", "A subject highlighted in a trainer prompt."], ["st", "State", "A condition or state."], ["st*", "Passive state", "A state used in passive constructions."], ["v2", "Second verb", "A secondary verb paired with a helper."], ["p2", "Complement", "A word or phrase that describes or identifies the subject."], ["vI", "Infinitive", "A verb in infinitive form."], ["vP", "Participle", "A verb form that can pair with a helper or describe another action."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "A helper showing a completed result."], ["Hst", "State helper", "A helper emphasizing an ongoing state."], ["pA", "Placeholder A", "A structural placeholder in a rule."], ["pS", "Placeholder S", "A secondary structural placeholder."], ["Hf", "Future helper", "A helper projecting action into the future."], ["V", "Main verb", "The primary action or state."], ["M", "Modal verb", "A modal verb for ability, possibility, permission or obligation."]
   ],
   german: [
-    ["S", "Subject (Subjekt)", "The person or thing taking part in the sentence."], ["S*", "Emphasised subject", "A subject brought forward for emphasis."], ["st", "State (Zustand)", "A condition or state."], ["st*", "Passive state", "A state marker used in passive constructions."], ["v2", "Second verb", "A verb element in second position."], ["vI", "Infinitive", "A verb in infinitive form."], ["/→", "Accusative", "The direct object: whom or what?"], ["\\→", "Dative", "The indirect object: to or for whom?"], ["\\?", "Genitive", "Possession or belonging: whose?"], ["←…", "Inversion", "A change from the usual word order."], ["vP", "Participle", "A participle used in a compound tense."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "A helper verb marking a completed result."], ["Hst", "State helper", "A helper verb marking a change of state."], ["Hf", "Future helper", "A helper verb pointing forward in time."], ["V", "Main verb", "The central verb of the statement."], ["M", "Modal verb", "A modal verb for ability, permission or obligation."]
+    ["S", "Subject (Subjekt)", "The person or thing taking part in the sentence."], ["S*", "Emphasised subject", "A subject brought forward for emphasis."], ["st", "State (Zustand)", "A condition or state."], ["st*", "Passive state", "A state marker used in passive constructions."], ["v2", "Second verb", "A verb element in second position."], ["vI", "Infinitive", "A verb in infinitive form."], ["/→", "Accusative", "The direct object: whom or what?"], ["\\→", "Dative", "The indirect object: to or for whom?"], ["\\?", "Genitive", "Possession or belonging: whose?"], ["←…", "Inversion", "A change from the usual word order."], ["vP", "Participle", "A verb form that can pair with a helper or describe another action."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "A helper verb marking a completed result."], ["Hst", "State helper", "A helper verb marking a change of state."], ["Hf", "Future helper", "A helper verb pointing forward in time."], ["V", "Main verb", "The central verb of the statement."], ["M", "Modal verb", "A modal verb for ability, permission or obligation."]
   ]
 };
 
@@ -490,7 +714,10 @@ function tagRule(locale, targetKey, tag, extra) {
     object: ui[locale].tagRuleObjectUse,
     helper: ui[locale].tagRuleHelperUse
   };
-  return { title, description, use: useByClass[tokenClass(tag)] };
+  const use = tag === "p2"
+    ? (locale === "ru" ? "понять, что говорится о подлежащем." : "see what the sentence tells you about the subject.")
+    : useByClass[tokenClass(tag)];
+  return { title, description, use };
 }
 
 export function rulesPage(locale, targetKey) {
@@ -570,10 +797,12 @@ export function practicePage(locale, patterns, studySets) {
   const ru = locale === "ru";
   const patternCount = patterns.length.toLocaleString(ru ? "ru-RU" : "en-US");
   const categories = [...new Set(patterns.map((pattern) => pattern.group_id))].sort();
-  const entryCopy = ru
-    ? { label: "Начните здесь", title: "Что вы хотите сказать?", detail: "Выберите реальную речевую задачу — например, вежливо не согласиться, сравнить варианты или объяснить причину.", action: "Выбрать намерение", secondaryLabel: "Другие способы поиска", atlas: "Атлас паттернов", frames: "Логические каркасы", paths: "Учебные маршруты", search: "Поиск по всем паттернам", agent: "Подключить к агенту" }
-    : { label: "Start here", title: "What do you want to say?", detail: "Choose a real communication goal—such as disagreeing politely, comparing options, or explaining a cause.", action: "Choose an intent", secondaryLabel: "Other ways to explore", atlas: "Pattern Atlas", frames: "Reasoning Frames", paths: "Learning paths", search: "Search all patterns", agent: "Connect an agent" };
-  const body = `<section class="page-head section-pad practice-intro"><p class="eyebrow">B2–C1 · ${patternCount} ${t.patterns.toLowerCase()}</p><h1>${t.practiceTitle}</h1><p class="lede">${t.practiceIntro}</p><nav class="practice-entry" data-practice-entry aria-label="${escapeHtml(entryCopy.title)}"><a class="practice-entry-primary" href="#intent-discovery"><span class="eyebrow">${entryCopy.label}</span><strong>${entryCopy.title}</strong><small>${entryCopy.detail}</small><b>${entryCopy.action} <span aria-hidden="true">→</span></b></a><div class="practice-entry-secondary"><p>${entryCopy.secondaryLabel}</p><a href="#pattern-atlas">${entryCopy.atlas}</a><a href="#reasoning-frames">${entryCopy.frames}</a><a href="#learning-paths">${entryCopy.paths}</a><a href="#all-patterns">${entryCopy.search} · ${patternCount}</a></div></nav><a class="practice-agent-link" href="/${locale}/ai/#connectors">${entryCopy.agent} →</a></section><section id="all-patterns" class="practice-tools section-pad ruled"><div class="filter-field"><p class="filter-label">${t.chooseTarget}</p><div class="segmented" aria-label="${t.chooseTarget}"><button type="button" data-language-filter="en" aria-pressed="true">EN · ${t.english}</button><button type="button" data-language-filter="de" aria-pressed="true">DE · ${t.german}</button></div></div><label>${t.category}<select data-category-filter><option value="">${t.allCategories}</option>${categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}</select></label><label>${t.search}<input type="search" data-pattern-search></label><output class="result-count practice-count" data-pattern-count aria-live="polite">${t.visibleSets} ${patterns.length} ${t.patterns.toLowerCase()}</output></section><section class="pattern-index section-pad" data-pattern-list>${patterns.map((pattern, index) => `<a href="${patternPath(locale, pattern)}" data-pattern-id="${escapeHtml(pattern.id)}" data-language="${pattern.langs.map((lang) => lang.lang).join(" ")}" data-category="${escapeHtml(pattern.group_id)}" data-search-text="${escapeHtml(`${pattern.id} ${pattern.title_ru} ${pattern.formulas?.join(" ") || ""}`.toLowerCase())}"><span class="document-number">${String(index + 1).padStart(4, "0")}</span><span><strong>${escapeHtml(patternTitle(pattern, locale))}</strong><small>${escapeHtml(pattern.id)} · ${escapeHtml(pattern.set_id)} · ${pattern.langs.map((lang) => lang.lang.toUpperCase()).join(" / ")}</small></span><span aria-hidden="true">↗</span></a>`).join("")}<p class="empty-state" data-empty-state hidden>${t.noResults}</p></section>`;
+  const body = `<section class="page-head section-pad practice-intro">
+    <p class="eyebrow">B2–C1 · ${patternCount} ${t.patterns.toLowerCase()}</p><h1>${t.practiceTitle}</h1><p class="lede">${t.practiceIntro}</p>
+    <nav class="practice-jumps" data-practice-entry aria-label="${ru ? "Найти паттерн" : "Find a pattern"}">
+      <a href="#intent-discovery">${ru ? "Выбрать задачу" : "Browse by goal"} <span aria-hidden="true">↓</span></a>
+      <a href="#all-patterns">${ru ? "Поиск по каталогу" : "Search the catalogue"} <span aria-hidden="true">↓</span></a>
+    </nav></section><section id="all-patterns" class="practice-tools section-pad ruled"><div class="filter-field"><p class="filter-label">${t.chooseTarget}</p><div class="segmented" aria-label="${t.chooseTarget}"><button type="button" data-language-filter="en" aria-pressed="true">EN · ${t.english}</button><button type="button" data-language-filter="de" aria-pressed="true">DE · ${t.german}</button></div></div><label>${t.category}<select data-category-filter><option value="">${t.allCategories}</option>${categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}</select></label><label>${ru ? "Поиск по паттернам" : "Search patterns"}<input type="search" data-pattern-search></label><output class="result-count practice-count" data-pattern-count aria-live="polite">${t.visibleSets} ${patterns.length} ${t.patterns.toLowerCase()}</output></section><section class="pattern-index section-pad" data-pattern-list>${patterns.map((pattern, index) => `<a href="${patternPath(locale, pattern)}" data-pattern-id="${escapeHtml(pattern.id)}" data-language="${pattern.langs.map((lang) => lang.lang).join(" ")}" data-category="${escapeHtml(pattern.group_id)}" data-search-text="${escapeHtml(`${pattern.id} ${patternTitle(pattern, locale)} ${pattern.title_ru} ${pattern.langs.map((lang) => lang.formula).join(" ")}`.toLowerCase())}"><span class="document-number">${String(index + 1).padStart(4, "0")}</span><span><strong>${escapeHtml(patternTitle(pattern, locale))}</strong><small>${escapeHtml(pattern.id)} · ${escapeHtml(pattern.set_id)} · ${pattern.langs.map((lang) => lang.lang.toUpperCase()).join(" / ")}</small></span><span aria-hidden="true">↗</span></a>`).join("")}<p class="empty-state" data-empty-state hidden>${ru ? "Подходящих паттернов нет." : "No matching patterns."} <button type="button" data-reset-patterns>${ru ? "Сбросить фильтры" : "Clear filters"}</button></p></section><p class="practice-reference"><a href="/${locale}/mcp/">${ru ? "Библиотека для ИИ-тьютора" : "Use the library with an AI tutor"}</a></p>`;
   return layout({ locale, pathname, title: `${t.practiceTitle} — ${patterns.length.toLocaleString()} B2–C1 patterns | Metkagram`, description: t.practiceIntro, body, structuredData: [breadcrumbJson(pathname, t.practiceTitle, locale), { "@context": "https://schema.org", "@type": "ItemList", name: t.practiceTitle, numberOfItems: patterns.length }] });
 }
 
@@ -586,22 +815,25 @@ export function studySetPage(locale, set, patterns) {
   return layout({ locale, pathname, title: `${title} — ${patterns.length} B2–C1 patterns | Metkagram`, description, body, structuredData: [breadcrumbJson(pathname, title, locale), { "@context": "https://schema.org", "@type": "LearningResource", name: title, identifier: set.id, description, url: `${SITE_URL}${pathname}`, learningResourceType: locale === "ru" ? "Тематический сет языковых паттернов" : "Language pattern topic set", educationalLevel: "B2–C1", inLanguage: corpusLanguages(), teaches: patterns.slice(0, 12).map((pattern) => pattern.langs.find((lang) => lang.lang === "en")?.formula || pattern.id), isAccessibleForFree: true, numberOfItems: patterns.length }] });
 }
 
-export function methodPage(locale) {
+export function methodPage(locale, content) {
   const ru = locale === "ru";
   const pathname = `/${locale}/method/`;
   const c = ru ? {
-    eyebrow: "Metkagram · метод разметки", title: "Паттерн внутри фразы.", intro: "Короткие метки показывают роль слова, не разрушая контекст. Так фраза превращается в повторяемый паттерн для учёбы, сравнения языков и машинного анализа.", loop: "От фразы к паттерну", before: "Фраза до и после разметки", variation: "Паттерн в новых контекстах", original: "Единая система разметки", evidence: "Принципы метода", limits: "Границы метода", sources: "Проверяемые источники", data: "Публично доступный для изучения корпус с функциональной разметкой на уровне слов", recall: "Сначала восстановите паттерн, затем откройте подсказку.", stages: ["Фраза", "Метка", "Структура", "Паттерн", "Вариация", "Воспроизведение", "Повторение"], stageText: ["Прочитайте фразу целиком.", "Заметьте короткую метку рядом со словом.", "Свяжите метку с нужным фрагментом.", "Выделите повторяемый грамматический паттерн.", "Сравните его в другом лице, времени и контексте.", "Восстановите паттерн без подсказки.", "Вернитесь к нему через подходящий интервал."], originalText: "Metkagram объединяет функциональную разметку, живые фразы, переводы, формулы и системные вариации. Получается публично доступная для изучения библиотека для учёбы и NLP-анализа: в ней можно прослеживать роли слов, сравнивать паттерны между английским и немецким и строить воспроизводимые эксперименты.", evidenceText: ["Короткая визуальная метка направляет внимание на одну важную деталь.", "Разметка остаётся внутри осмысленной фразы и не отделяет форму от содержания.", "Токеновая схема понятна человеку и пригодна для вычислительного анализа.", "Метка рядом со словом снижает необходимость переключаться между фразой и правилом.", "Целая фраза помогает запомнить паттерн в контексте и перенести его в новую ситуацию.", "Попытка вспомнить до подсказки укрепляет доступ к паттерну.", "Интервалы и вариации показывают, что в структуре меняется, а что остаётся постоянным."], limitsText: "Разметка помогает увидеть структуру, но не заменяет чтение, разговор, обратную связь, словарную работу и регулярную практику."
+    eyebrow: "Metkagram · метод разметки", title: "Паттерн внутри фразы.", intro: "Сначала прочитайте фразу целиком. Нажмите на [S], чтобы найти подлежащее, или на [V], чтобы найти основной глагол.", loop: "От фразы к паттерну", before: "Фраза до и после разметки", variation: "Паттерн в новых контекстах", original: "Единая система разметки", evidence: "Принципы метода", limits: "Границы метода", sources: "Проверяемые источники", data: "Публично доступный для изучения корпус с функциональной разметкой на уровне слов", recall: "Сначала восстановите паттерн, затем откройте подсказку.", stages: ["Фраза", "Метка", "Структура", "Паттерн", "Вариация", "Воспроизведение", "Повторение"], stageText: ["Прочитайте фразу целиком.", "Заметьте короткую метку рядом со словом.", "Свяжите метку с нужным фрагментом.", "Выделите повторяемый грамматический паттерн.", "Сравните его в другом лице, времени и контексте.", "Восстановите паттерн без подсказки.", "Вернитесь к нему через подходящий интервал."], originalText: "Metkagram объединяет функциональную разметку, живые фразы, переводы, формулы и системные вариации. Получается публично доступная для изучения библиотека для учёбы и NLP-анализа: в ней можно прослеживать роли слов, сравнивать паттерны между английским и немецким и строить воспроизводимые эксперименты.", evidenceText: ["Короткая визуальная метка направляет внимание на одну важную деталь.", "Разметка остаётся внутри осмысленной фразы и не отделяет форму от содержания.", "Токеновая схема понятна человеку и пригодна для вычислительного анализа.", "Метка рядом со словом снижает необходимость переключаться между фразой и правилом.", "Целая фраза помогает запомнить паттерн в контексте и перенести его в новую ситуацию.", "Попытка вспомнить до подсказки укрепляет доступ к паттерну.", "Интервалы и вариации показывают, что в структуре меняется, а что остаётся постоянным."], limitsText: "Разметка помогает увидеть структуру, но не заменяет чтение, разговор, обратную связь, словарную работу и регулярную практику."
   } : {
-    eyebrow: "Metkagram · annotation method", title: "The pattern inside the sentence.", intro: "Compact functional tags reveal the role of a word without breaking the context. Each sentence becomes a reusable pattern for learning, cross-language comparison and machine analysis.", loop: "From sentence to pattern", before: "Before and after annotation", variation: "A pattern across contexts", original: "One coherent annotation system", evidence: "Principles behind the method", limits: "Method boundaries", sources: "Verified sources", data: "A publicly inspectable, machine-readable corpus with token-level functional annotation", recall: "Retrieve the pattern first, then reveal the cue.", stages: ["Sentence", "Tag", "Structure", "Pattern", "Variation", "Recall", "Spaced review"], stageText: ["Read one complete, meaningful sentence.", "Notice a compact tag beside a word or span.", "Connect the tag to the exact part it describes.", "Identify the reusable grammatical pattern.", "Compare it across people, questions, negatives, tenses and contexts.", "Retrieve the pattern before revealing the cue.", "Return to it later through spaced review."], originalText: "Metkagram combines token-level functional annotation with natural sentences, translations, formulas and systematic variation. The result is a publicly inspectable English–German library for learning and NLP analysis: word roles remain traceable, patterns can be compared across languages, and reproducible experiments can use the same structured evidence.", evidenceText: ["A selective visual tag directs attention to one functionally relevant detail.", "Inline annotation keeps form inside a meaningful sentence.", "A token-level scheme stays readable for people and usable for computational analysis.", "A short tag beside its word reduces switching between the sentence and a separate rule.", "A complete sentence supports contextual encoding and transfer to a new situation.", "Retrieving a pattern before feedback can strengthen later access to it.", "Spaced return and systematic variation reveal what changes and what stays reusable."], limitsText: "Annotation makes structure easier to see, but it does not replace reading, conversation, feedback, vocabulary work or regular practice."
+    eyebrow: "Metkagram · annotation method", title: "The pattern inside the sentence.", intro: "Read for meaning first. Then select [S] to find the subject or [V] to find the main verb.", loop: "From sentence to pattern", before: "Before and after annotation", variation: "A pattern across contexts", original: "One coherent annotation system", evidence: "Principles behind the method", limits: "Method boundaries", sources: "Verified sources", data: "A publicly inspectable, machine-readable corpus with token-level functional annotation", recall: "Retrieve the pattern first, then reveal the cue.", stages: ["Sentence", "Tag", "Structure", "Pattern", "Variation", "Recall", "Spaced review"], stageText: ["Read one complete, meaningful sentence.", "Look at the tag before a word or group of words.", "Connect the tag to the exact part it describes.", "Identify the reusable grammatical pattern.", "Compare it across people, questions, negatives, tenses and contexts.", "Retrieve the pattern before revealing the cue.", "Return to it later through spaced review."], originalText: "Metkagram combines token-level functional annotation with natural sentences, translations, formulas and systematic variation. The result is a publicly inspectable English–German library for learning and NLP analysis: word roles remain traceable, patterns can be compared across languages, and reproducible experiments can use the same structured evidence.", evidenceText: ["A selective visual tag directs attention to one functionally relevant detail.", "Inline annotation keeps form inside a meaningful sentence.", "A token-level scheme stays readable for people and usable for computational analysis.", "A short tag beside its word reduces switching between the sentence and a separate rule.", "A complete sentence supports contextual encoding and transfer to a new situation.", "Retrieving a pattern before feedback can strengthen later access to it.", "Spaced return and systematic variation reveal what changes and what stays reusable."], limitsText: "Annotation makes structure easier to see, but it does not replace reading, conversation, feedback, vocabulary work or regular practice."
   };
-  const tagInfo = ru ? { S: ["Подлежащее", "Кто действует или о ком говорится."], V: ["Главный глагол", "Основное действие или состояние."], vI: ["Инфинитив", "Глагол в начальной форме."], M: ["Модальный глагол", "Показывает возможность, просьбу или необходимость."], v2: ["Второй глагол", "Глагольная форма после служебного или модального глагола."], Hr: ["Служебный глагол результата", "Связывает действие с завершённым опытом или результатом."] } : { S: ["Subject", "Who acts or who the sentence is about."], V: ["Main verb", "The primary action or state."], vI: ["Infinitive", "A verb in its base form."], M: ["Modal verb", "Signals possibility, a request, or necessity."], v2: ["Second verb", "The verb form following a helper or modal."], Hr: ["Result helper", "Connects an action to completed experience or result."] };
-  let methodTagIndex = 0;
-  const tag = (kind, label, text) => { const id = `method-tag-${++methodTagIndex}`; const [title, description] = tagInfo[label]; return `<span class="method-token"><button class="grammar-tag tag-trigger ${kind}" type="button" aria-expanded="false" aria-describedby="${id}" data-tag-trigger>${label}<span class="tag-tooltip" id="${id}" role="tooltip"><strong>${title}</strong><span>${description}</span></span></button>&nbsp;${text}</span>`; };
-  const examples = [
-    `<p>${tag("subject", "S", "I")} ${tag("verb", "V", "want")} ${tag("verb", "vI", "to develop")} more effective study habits.</p>`,
-    `<p>${tag("helper", "M", "Can")} ${tag("subject", "S", "you")} ${tag("verb", "v2", "help")}?</p>`,
-    `<p>${tag("helper", "Hr", "Have")} ${tag("subject", "S", "you")} ${tag("verb", "v2", "tried")} spaced repetition?</p>`
+  const dialogue = studyHabitsDialogue(content);
+  const selectedIds = [
+    "LIB-329392f5-3e0f-46dc-a803-bcbd47581942",
+    "LIB-9fcb6630-ca02-4e17-9a28-4a6aabbdf5a8",
+    "LIB-9b346f3b-9265-4b8a-8dab-9f37fd532143"
   ];
+  const passage = selectedIds.map((id) => dialogue?.annotations.find((line) => line.id === id));
+  const conditional = content.advancedPatterns.find((pattern) => pattern.id === "CON001");
+  if (passage.some((line) => !line) || !conditional) throw new Error("Missing published source for the Method page");
+  const examples = passage.map((line, index) => `<p class="annotated-line" lang="en">${annotationLine(line, locale, "english", `method-${index}`)}</p>`);
+  const parallels = conditional.langs.map((record) => `<p lang="${record.lang}">${markdownStrong(record.example)}</p>`).join("");
   const sources = [
     ["https://pmc.ncbi.nlm.nih.gov/articles/PMC3390154/", "Posner & Rothbart (2007) · Research on attention networks"],
     ["https://pmc.ncbi.nlm.nih.gov/articles/PMC5002427/", "Loewen (2015) · Introduction to instructed second language acquisition"],
@@ -610,8 +842,8 @@ export function methodPage(locale) {
   ];
   const loopFormula = ru ? "Фраза → Метка → Структура → Паттерн → Вариация → Воспроизведение" : "Sentence → Tag → Structure → Pattern → Variation → Recall";
   const methodNav = (ru ? ["Процесс", "Разметка", "Вариации", "Система", "Принципы", "Границы", "Источники"] : ["Process", "Annotation", "Variations", "System", "Principles", "Boundaries", "Sources"])
-    .map((label, index) => `<a href="#method-${index + 1}"><span>${String(index + 1).padStart(2, "0")}</span><strong>${label}</strong></a>`).join("");
-  const body = `${breadcrumbs(locale, [{ href: `/${locale}/`, label: ui[locale].home }, { href: pathname, label: ui[locale].navMethod }])}<section class="studio-route studio-route--method"><div class="studio-route-backdrop" aria-hidden="true"></div><article class="method-page studio-route-board"><section class="method-hero section-pad"><div><p class="eyebrow">${c.eyebrow}</p><h1>${c.title}</h1><p class="lede">${c.intro}</p></div><div class="method-sentence" aria-label="Annotated sentence examples"><p class="method-sentence-label">${ru ? "Живая разметка" : "Live annotation"}</p>${examples.join("")}</div></section><nav class="method-index" aria-label="${ru ? "Разделы метода" : "Method sections"}">${methodNav}</nav><section class="method-loop section-pad ruled" id="method-1"><div><p class="eyebrow">01 · ${c.loop}</p><h2>${loopFormula}</h2></div><ol>${c.stages.map((stage, index) => `<li><span>${String(index + 1).padStart(2, "0")}</span><strong>${stage}</strong><p>${c.stageText[index]}</p></li>`).join("")}</ol></section><section class="method-compare section-pad ruled" id="method-2"><div><p class="eyebrow">02 · ${c.before}</p><h2>${ru ? "Сначала смысл, затем метка" : "Meaning first, tag second"}</h2></div><div class="method-compare-lines"><p>I want to develop more effective study habits.</p><p>${tag("subject", "S", "I")} ${tag("verb", "V", "want")} ${tag("verb", "vI", "to develop")} more effective study habits.</p><small>${c.recall}</small></div></section><section class="method-compare section-pad ruled" id="method-3"><div><p class="eyebrow">03 · ${c.variation}</p><h2>${ru ? "Один паттерн — новые ситуации" : "One pattern, new situations"}</h2></div><div class="method-compare-lines"><p><strong>If + Past Simple, would + V</strong></p><p>If I had more time, I would start a side project.</p><p>Wenn ich mehr Zeit hätte, würde ich ein Nebenprojekt starten.</p><small>${ru ? "Вопрос, отрицание, другое лицо и время меняют фразу, но сохраняют узнаваемый паттерн." : "Questions, negatives, people and tenses change the sentence while preserving a recognisable pattern."}</small></div></section><section class="method-original section-pad ruled" id="method-4"><p class="eyebrow">04 · ${c.original}</p><h2>${c.original}</h2><p class="lede">${c.originalText}</p><p class="method-data">${c.data}</p></section><section class="method-evidence section-pad ruled" id="method-5"><div><p class="eyebrow">05 · ${c.evidence}</p><h2>${ru ? "Исследования объясняют принципы, а не обещают результат." : "Research explains the principles; it does not promise an outcome."}</h2></div><div class="method-evidence-grid">${c.evidenceText.map((text, index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><p>${text}</p></article>`).join("")}</div></section><section class="method-boundary section-pad ruled" id="method-6"><div><p class="eyebrow">06 · ${c.limits}</p><h2>${c.limits}</h2></div><p class="lede">${c.limitsText}</p></section><section class="method-sources section-pad ruled" id="method-7"><div><p class="eyebrow">07 · ${c.sources}</p><h2>${c.sources}</h2><p class="lede">${ru ? "Названия, авторы, годы и ссылки отделяют результаты исследований от интерпретации Metkagram." : "Titles, authors, dates and links separate research findings from Metkagram’s interpretation."}</p></div><ol>${sources.map(([href, label], index) => `<li><a href="${href}" target="_blank" rel="noreferrer"><span>${String(index + 1).padStart(2, "0")}</span>${label}<b aria-hidden="true">↗</b></a></li>`).join("")}</ol></section>${shareBar(locale, pathname, c.title)}</article></section>`;
+    .map((label, index) => [`method-${index + 1}`, label]);
+  const body = `<section class="studio-route studio-route--method"><div class="studio-route-backdrop" aria-hidden="true"></div><article class="method-page studio-route-board"><section class="method-hero section-pad"><div><p class="eyebrow">${c.eyebrow}</p><h1>${c.title}</h1><p class="lede">${c.intro}</p></div><div class="method-sentence" aria-label="${ru ? "Примеры разметки" : "Annotated sentences"}">${examples.join("")}<a class="method-source-link" href="${itemUrl(locale, "english", "dialogues", dialogue)}">${ru ? "Читать весь диалог" : "Read the full dialogue"} <span aria-hidden="true">→</span></a></div></section>${contentsMenu(locale, methodNav)}<section class="method-loop section-pad ruled" id="method-1"><div><p class="eyebrow">01 · ${c.loop}</p><h2>${loopFormula}</h2></div><ol>${c.stages.map((stage, index) => `<li><span>${String(index + 1).padStart(2, "0")}</span><strong>${stage}</strong><p>${c.stageText[index]}</p></li>`).join("")}</ol></section><section class="method-compare section-pad ruled" id="method-2"><div><p class="eyebrow">02 · ${c.before}</p><h2>${ru ? "Сначала смысл, затем метка" : "Meaning first, tag second"}</h2></div><div class="method-compare-lines"><p lang="en">${escapeHtml(passage[0].original_text)}</p><p class="annotated-line" lang="en">${annotationLine(passage[0], locale, "english", "method-compare")}</p><small>${c.recall}</small></div></section><section class="method-compare section-pad ruled" id="method-3"><div><p class="eyebrow">03 · ${c.variation}</p><h2>${ru ? "Один паттерн — новые ситуации" : "One pattern, new situations"}</h2></div><div class="method-compare-lines"><p><strong lang="en">${escapeHtml(conditional.langs.find((record) => record.lang === "en").formula)}</strong></p>${parallels}<a class="reading-link" href="${patternPath(locale, conditional)}">${ru ? "Все примеры с этой конструкцией" : "Read more examples of this pattern"} <span aria-hidden="true">→</span></a></div></section><section class="method-original section-pad ruled" id="method-4"><h2>${c.original}</h2><p class="lede">${c.originalText}</p><p class="method-data">${c.data}</p></section><section class="method-evidence section-pad ruled" id="method-5"><div><p class="eyebrow">05 · ${c.evidence}</p><h2>${ru ? "Исследования объясняют принципы, а не обещают результат." : "What the research can tell us"}</h2></div><div class="method-evidence-grid">${c.evidenceText.map((text, index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><p>${text}</p></article>`).join("")}</div></section><section class="method-boundary section-pad ruled" id="method-6"><div><h2>${c.limits}</h2></div><p class="lede">${c.limitsText}</p></section><section class="method-sources section-pad ruled" id="method-7"><div><h2>${c.sources}</h2><p class="lede">${ru ? "Названия, авторы, годы и ссылки отделяют результаты исследований от интерпретации Metkagram." : "Titles, authors, dates and links separate research findings from Metkagram’s interpretation."}</p></div><ol>${sources.map(([href, label], index) => `<li><a href="${href}" target="_blank" rel="noreferrer"><span>${String(index + 1).padStart(2, "0")}</span>${label}<b aria-hidden="true">↗</b></a></li>`).join("")}</ol></section>${shareBar(locale, pathname, c.title)}</article></section>`;
   const structuredData = { "@context": "https://schema.org", "@type": "LearningResource", name: c.title, learningResourceType: "Language learning method", educationalLevel: "B2–C1", inLanguage: locale, teaches: ["Inline functional annotation", "Reusable language patterns", "Active recall", "Spaced review"], isAccessibleForFree: true, url: `${SITE_URL}${pathname}` };
   return layout({ locale, pathname, title: ru ? "Как работает метод Metkagram" : "How the Metkagram method works", description: c.intro, body, structuredData: [breadcrumbJson(pathname, c.title, locale), structuredData], bodyClass: "studio-route-body" });
 }
@@ -684,10 +916,10 @@ export function appsPage(locale) {
     ? "История мобильного этапа Metkagram. Активная разработка продолжается в веб-проекте вокруг языковых моделей, сравнений и практики."
     : "Product history of the Metkagram mobile stage. Active development continues on the web around reusable patterns, contrasts and practice.";
   const body = ru
-    ? `<section class="app-hero section-pad"><p class="eyebrow">Metkagram · история продукта</p><h1>Мобильное приложение стало этапом исследования.</h1><p class="lede">Android и iOS приложения были важной частью эксперимента с карточками, разметкой и интервальным повторением. Активный продукт теперь развивается в вебе.</p></section><section class="app-details section-pad ruled"><div><p class="eyebrow">Что осталось</p><h2>Идея пережила приложение.</h2></div><div class="app-feature-list"><article><span>01</span><h3>Разметка</h3><p>Структура остаётся видимой внутри целой фразы.</p></article><article><span>02</span><h3>Речевые модели</h3><p>Полезные конструкции превращаются в стабильные объекты для повторного использования.</p></article><article><span>03</span><h3>Практика</h3><p>Модели возвращаются через активное извлечение вместо бесконечного перечитывания.</p></article></div></section><section class="app-trust section-pad ruled"><div><p class="eyebrow">Текущий Metkagram</p><h2>Продолжение находится в вебе.</h2></div><div><p class="lede">Начните с Pattern Lens, Pattern Atlas, сравнений или каталога практики. Эта страница сохраняется только как история продукта.</p><p class="legal-inline-links"><a href="/${locale}/lens/">Pattern Lens</a><a href="/${locale}/practice/">Речевые модели</a><a href="/${locale}/contrasts/">Сравнения</a><a href="/${locale}/history/">История проекта</a></p></div></section>`
-    : `<section class="app-hero section-pad"><p class="eyebrow">Metkagram · product history</p><h1>The mobile app became a research stage.</h1><p class="lede">The Android and iOS apps were an important experiment with cards, annotation and spaced return. Active product development now happens on the web.</p></section><section class="app-details section-pad ruled"><div><p class="eyebrow">What survived</p><h2>The idea outlived the app.</h2></div><div class="app-feature-list"><article><span>01</span><h3>Visible structure</h3><p>Grammar and function stay attached to the complete sentence.</p></article><article><span>02</span><h3>Reusable patterns</h3><p>Useful structures become stable learning objects that can travel to new contexts.</p></article><article><span>03</span><h3>Active practice</h3><p>Patterns return through retrieval instead of endless rereading.</p></article></div></section><section class="app-trust section-pad ruled"><div><p class="eyebrow">Current Metkagram</p><h2>Continue on the web.</h2></div><div><p class="lede">Start with Pattern Lens, Pattern Atlas, pattern contrasts or the Practice catalogue. This page remains only as product history.</p><p class="legal-inline-links"><a href="/${locale}/lens/">Pattern Lens</a><a href="/${locale}/practice/">Pattern Practice</a><a href="/${locale}/contrasts/">Pattern contrasts</a><a href="/${locale}/history/">Project history</a></p></div></section>`;
-  const html = layout({ locale, pathname, title, description, body, bodyClass: "pattern-lens-page", robots: "noindex,follow" });
-  return html.replace("</head>", "  <link rel=\"stylesheet\" href=\"/assets/pattern-lens.css\">\n</head>");
+    ? `<section class="app-hero section-pad"><p class="eyebrow">Metkagram · история продукта</p><h1>Мобильное приложение стало этапом исследования.</h1><p class="lede">Android и iOS приложения были важной частью эксперимента с карточками, разметкой и интервальным повторением. Активный продукт теперь развивается в вебе.</p></section><section class="app-details section-pad ruled"><div><p class="eyebrow">Что осталось</p><h2>Идея пережила приложение.</h2></div><div class="app-feature-list"><article><span>01</span><h3>Разметка</h3><p>Структура остаётся видимой внутри целой фразы.</p></article><article><span>02</span><h3>Речевые модели</h3><p>Полезные конструкции превращаются в стабильные объекты для повторного использования.</p></article><article><span>03</span><h3>Практика</h3><p>Модели возвращаются через активное извлечение вместо бесконечного перечитывания.</p></article></div></section><section class="app-trust section-pad ruled"><div><p class="eyebrow">Текущий Metkagram</p><h2>Продолжение находится в вебе.</h2></div><div><p class="lede">Откройте текст с разметкой, а затем найдите знакомую конструкцию в каталоге.</p><p class="legal-inline-links"><a href="/${locale}/explore/">${ui[locale].navExplore}</a><a href="/${locale}/practice/">Речевые модели</a><a href="/${locale}/contrasts/">Сравнения</a><a href="/${locale}/history/">История проекта</a></p></div></section>`
+    : `<section class="app-hero section-pad"><p class="eyebrow">Metkagram · product history</p><h1>The mobile app became a research stage.</h1><p class="lede">The Android and iOS apps were an important experiment with cards, annotation and spaced return. Active product development now happens on the web.</p></section><section class="app-details section-pad ruled"><div><p class="eyebrow">What survived</p><h2>The idea outlived the app.</h2></div><div class="app-feature-list"><article><span>01</span><h3>Visible structure</h3><p>Grammar and function stay attached to the complete sentence.</p></article><article><span>02</span><h3>Reusable patterns</h3><p>Useful structures become stable learning objects that can travel to new contexts.</p></article><article><span>03</span><h3>Active practice</h3><p>Patterns return through retrieval instead of endless rereading.</p></article></div></section><section class="app-trust section-pad ruled"><div><p class="eyebrow">Current Metkagram</p><h2>Continue on the web.</h2></div><div><p class="lede">Open an annotated text, then look for a familiar construction in the pattern library.</p><p class="legal-inline-links"><a href="/${locale}/explore/">${ui[locale].navExplore}</a><a href="/${locale}/practice/">Pattern Practice</a><a href="/${locale}/contrasts/">Pattern contrasts</a><a href="/${locale}/history/">Project history</a></p></div></section>`;
+  const html = layout({ locale, pathname, title, description, body, robots: "noindex,follow" });
+  return html;
 }
 
 export function legalPage(locale, kind) {
@@ -729,9 +961,9 @@ export function researchPage(locale, counts) {
   const ru = locale === "ru";
   const pathname = `/${locale}/research/`;
   const c = ru ? {
-    eyebrow: "Metkagram · исследовательская программа",
-    title: "Измерять метод, а не только описывать его.",
-    intro: "Metkagram ведёт открытую прикладную программу исследований на пересечении изучения второго языка, извлечения из памяти и функциональной разметки. Здесь зафиксированы гипотезы до получения результатов, чтобы будущие выводы можно было проверить.",
+    eyebrow: "Исследования Metkagram",
+    title: "Что замечает читатель?",
+    intro: "В первом исследовании участники определяют роль слова во фразе. Одни видят обычный текст, другие — ту же фразу с метками. Мы сравниваем ответы и время, которое они заняли.",
     status: "Статус · протоколы подготовлены, заявления об эффекте не сделаны",
     questionsTitle: "Вопросы исследования",
     questions: [
@@ -749,9 +981,9 @@ export function researchPage(locale, counts) {
     collaborateTitle: "Предложить исследование",
     collaborate: "Мы открыты к preregistered-пилотам, корпусным исследованиям, проверке качества аннотаций и совместным студенческим проектам."
   } : {
-    eyebrow: "Metkagram · internal research programme",
-    title: "Measure the method, not just describe it.",
-    intro: "Metkagram maintains an applied research programme at the intersection of second-language learning, retrieval practice and functional annotation. Hypotheses are recorded before results exist, so future claims can be tested rather than retrofitted.",
+    eyebrow: "Metkagram Research Lab",
+    title: "What do readers notice?",
+    intro: "Our first study asks people to identify the role of a word. Some read a plain sentence. Others see the same sentence with tags. We compare their answers and the time they take.",
     status: "Status · protocols prepared, no efficacy claim made",
     questionsTitle: "Research questions",
     questions: [
@@ -770,7 +1002,18 @@ export function researchPage(locale, counts) {
     collaborate: "We welcome preregistered pilots, corpus studies, annotation-quality reviews and supervised student research."
   };
   const metrics = projectMetrics(counts, locale);
-  const body = `${breadcrumbs(locale, [{ href: `/${locale}/`, label: ui[locale].home }, { href: `/${locale}/method/`, label: ui[locale].navMethod }, { href: pathname, label: ru ? "Исследования" : "Research" }])}<article class="research-page"><section class="research-hero section-pad"><div><p class="eyebrow">${c.eyebrow}</p><h1>${c.title}</h1><p class="lede">${c.intro}</p><p class="research-status">${c.status}</p></div><dl class="project-metrics">${metrics.map(([, value, label]) => `<div><dt>${value}</dt><dd>${label}</dd></div>`).join("")}</dl></section><section class="research-questions section-pad ruled"><div><p class="eyebrow">01 · ${c.questionsTitle}</p><h2>${c.questionsTitle}</h2></div><ol>${c.questions.map(([title, question, measure], index) => `<li><span>${String(index + 1).padStart(2, "0")}</span><div><h3>${title}</h3><p>${question}</p><small><b>${ru ? "Основной показатель" : "Primary measure"}:</b> ${measure}</small></div></li>`).join("")}</ol></section><section class="research-protocol section-pad ruled"><div><p class="eyebrow">02 · ${c.protocolTitle}</p><h2>${c.protocolTitle}</h2></div><ol>${c.protocol.map((item, index) => `<li><span>${String(index + 1).padStart(2, "0")}</span>${item}</li>`).join("")}</ol></section><section class="research-assets section-pad ruled"><div><p class="eyebrow">03 · ${c.assetsTitle}</p><h2>${c.assetsTitle}</h2><p>${c.assetsIntro}</p></div><nav class="research-links"><a href="/${locale}/method/"><strong>${ru ? "Основания метода" : "Method and references"}</strong><span>${ru ? "Логика, ограничения и первичные источники" : "Design logic, limitations and primary sources"} →</span></a><a href="/${locale}/ai/"><strong>${ru ? "Датасеты и API" : "Datasets and API"}</strong><span>${ru ? "Версионированные данные и происхождение записей" : "Versioned data with record-level provenance"} →</span></a><a href="/data/schema.json"><strong>${ru ? "Схема данных" : "Data schema"}</strong><span>${ru ? "Машиночитаемые контракты" : "Machine-readable contracts"} →</span></a></nav></section><section class="research-boundary section-pad ruled"><div><p class="eyebrow">04 · ${c.claimsTitle}</p><h2>${c.claimsTitle}</h2></div><p class="lede">${c.claims}</p></section><section class="research-collaborate section-pad ruled"><div><p class="eyebrow">05 · ${c.collaborateTitle}</p><h2>${c.collaborateTitle}</h2></div><div><p class="lede">${c.collaborate}</p><a class="primary-link" href="/${locale}/support/">${ru ? "Обсудить исследование" : "Discuss a research partnership"} <span aria-hidden="true">→</span></a></div></section></article>`;
+  // The English build has additional chapters from enhance-research and annotation-research.
+  const sections = [
+    ...ru ? [] : [["evidence-notes", "Evidence notes"]],
+    ["questions", c.questionsTitle],
+    ["protocol", c.protocolTitle],
+    ...ru ? [] : [["annotation-system-audit", "Inline annotation"], ["experiment-queue", "Experiments"]],
+    ["assets", c.assetsTitle],
+    ...ru ? [] : [["research-measurement", "Measurement"], ["research-decisions", "Product decisions"]],
+    ["limits", c.claimsTitle],
+    ["collaborate", c.collaborateTitle]
+  ];
+  const body = `<article class="research-page"><section class="research-hero section-pad"><div><p class="eyebrow">${c.eyebrow}</p><h1>${c.title}</h1><p class="lede">${c.intro}</p><p class="research-status">${c.status}</p><a class="reading-link" href="/${locale}/research/pilot-h1/">${ru ? "Посмотреть исследование" : "Explore the reading study"} <span aria-hidden="true">→</span></a></div><dl class="project-metrics">${metrics.map(([, value, label]) => `<div><dt>${value}</dt><dd>${label}</dd></div>`).join("")}</dl></section>${contentsMenu(locale, sections)}<section class="research-questions section-pad ruled" id="questions"><div><h2>${c.questionsTitle}</h2></div><ol>${c.questions.map(([title, question, measure], index) => `<li><span>${String(index + 1).padStart(2, "0")}</span><div><h3>${title}</h3><p>${question}</p><small><b>${ru ? "Основной показатель" : "Primary measure"}:</b> ${measure}</small></div></li>`).join("")}</ol></section><section class="research-protocol section-pad ruled" id="protocol"><div><h2>${c.protocolTitle}</h2></div><ol>${c.protocol.map((item, index) => `<li><span>${String(index + 1).padStart(2, "0")}</span>${item}</li>`).join("")}</ol></section><section class="research-assets section-pad ruled" id="assets"><div><h2>${c.assetsTitle}</h2><p>${c.assetsIntro}</p></div><nav class="research-links"><a href="/${locale}/method/"><strong>${ru ? "Основания метода" : "Method and references"}</strong><span>${ru ? "Логика, ограничения и первичные источники" : "Design logic, limitations and primary sources"} →</span></a><a href="/${locale}/ai/"><strong>${ru ? "Датасеты и API" : "Datasets and API"}</strong><span>${ru ? "Версионированные данные и происхождение записей" : "Versioned data with record-level provenance"} →</span></a><a href="/data/schema.json"><strong>${ru ? "Схема данных" : "Data schema"}</strong><span>${ru ? "Машиночитаемые контракты" : "Machine-readable contracts"} →</span></a></nav></section><section class="research-boundary section-pad ruled" id="limits"><div><h2>${c.claimsTitle}</h2></div><p class="lede">${c.claims}</p></section><section class="research-collaborate section-pad ruled" id="collaborate"><div><h2>${c.collaborateTitle}</h2></div><div><p class="lede">${c.collaborate}</p><a class="primary-link" href="/${locale}/support/">${ru ? "Обсудить исследование" : "Discuss a research partnership"} <span aria-hidden="true">→</span></a></div></section></article>`;
   const title = ru ? "Исследовательская программа Metkagram" : "Metkagram research programme for language learning";
   const structuredData = [
     breadcrumbJson(pathname, ru ? "Исследования" : "Research", locale),
@@ -803,7 +1046,7 @@ export function ideasPage(locale) {
       ["Учебный сценарий", "Конкретная задача учащегося, преподавателя или автора курса, где фразы и паттерны могут сократить путь к применению."],
       ["Исследовательский вопрос", "Гипотеза о разметке, извлечении из памяти или переносе паттернов, которую можно проверить на ясной метрике."],
       ["Язык или контент", "Новая коллекция, язык, набор примеров или редакторская проверка, повышающая качество публично доступного для изучения корпуса."],
-      ["Инструмент или интеграция", "Сценарий для Pattern Lens, API, ИИ-агента или учебного продукта с прозрачным происхождением данных."]
+      ["Инструмент или интеграция", "Предложите, как использовать тексты с разметкой или открытый API в учебном проекте."]
     ],
     partnershipsTitle: "Как можно работать вместе",
     partnerships: [
@@ -836,7 +1079,7 @@ export function ideasPage(locale) {
       ["Learning scenario", "A concrete learner, teacher, or course-author problem where phrases and patterns could shorten the path to use."],
       ["Research question", "A hypothesis about annotation, retrieval, or pattern transfer that can be tested against a clear measure."],
       ["Language or content", "A new collection, language, example set, or editorial review that improves the quality of the publicly inspectable corpus."],
-      ["Tool or integration", "A Pattern Lens, API, AI-agent, or learning-product workflow with transparent data provenance."]
+      ["Tool or integration", "Suggest a way to use the annotated texts or public API in a teaching tool."]
     ],
     partnershipsTitle: "Ways to work together",
     partnerships: [
@@ -867,9 +1110,9 @@ export function supportPage(locale, counts) {
   const ru = locale === "ru";
   const pathname = `/${locale}/support/`;
   const c = ru ? {
-    eyebrow: "Metkagram · партнёрство и финансирование", title: "Помогите превратить исследовательский языковой корпус в проверяемую учебную систему.", intro: "Metkagram объединяет модели B2–C1, выбранные примеры с разметкой, Pattern Lens, Pattern Atlas, проверяемые сравнения и статический слой для агентов. Нужны конкретные исследовательские, преподавательские, EdTech и лицензионные пилоты, без выдуманных заявлений об аудитории или результатах.", snapshotTitle: "Проект сегодня", thesisTitle: "Почему проект может масштабироваться", thesis: [["Структурированный актив", "Ценность хранится не в отдельных страницах, а в версионированном корпусе, схеме разметки и связях между предложениями, паттернами и наборами."], ["Два канала продукта", "Один проверенный pattern ID может использоваться в Lens, Atlas, сравнении, практике, преподавательском экспорте и ответе ИИ без конкурирующих определений."], ["Статическая экономика", "Основной сайт работает без runtime-бэкенда: публикация воспроизводима, обслуживание недорого, а контент остаётся доступным офлайн и на GitHub Pages."], ["Локализация по контракту", "Новые языки добавляются через единые поля, валидаторы и fallback на английский, а не через копирование интерфейса вручную."]], prioritiesTitle: "На что пойдёт следующий ресурс", priorities: [["01", "Проверка метода", "Пилотное исследование с заранее зарегистрированными гипотезами, контрольными условиями и открытым отчётом."], ["02", "Редакционное качество", "Лингвистическая проверка корпуса, согласие разметчиков и исправление слабых или искусственных примеров."], ["03", "Новые языки", "Локализационный pipeline, языковые правила и первый дополнительный целевой язык после English и German."], ["04", "Удержание учащихся", "Личные маршруты, активное извлечение и измеримые циклы возвращения к паттернам."]], modelsTitle: "Форматы участия", ways: [["Преподавательский / EdTech пилот", "Проверить Metkagram в реальном учебном или AI-tutor сценарии с конкретным результатом и обратной связью."], ["Исследовательское партнёрство", "Провести учебный или NLP-эксперимент на корпусе с воспроизводимой методикой и явной атрибуцией."], ["Контент и экспертиза", "Помочь с редактурой, лингвистической проверкой, сценариями использования или новыми языковыми коллекциями."], ["Технологическое партнёрство", "Поддержать API, агентские интеграции, инструменты качества данных, доступность или хостинг."]], promiseTitle: "Что остаётся защищённым", promise: ["Публичный учебный каталог остаётся доступным на сайте; существенное переиспользование регулируется текущими условиями лицензирования.", "Спонсоры не получают права менять результаты исследований, разметку или рекомендации под свои интересы.", "Партнёрства и вклад обозначаются прозрачно; данные сохраняют происхождение и атрибуцию.", "Показатели аудитории, эффекта и выручки публикуются только тогда, когда их можно подтвердить."], contactTitle: "Начнём с конкретного предложения", contact: "Откройте контакты Metkagram и выберите email или LinkedIn. Укажите, кто вы, какой ресурс или компетенцию предлагаете и какой результат хотите получить — в ответ мы предложим подходящий этап, артефакт и показатель успеха.", contactLink: "Обсудить инвестиции или партнёрство", sourceLink: "Проверить публичный репозиторий"
+    eyebrow: "Metkagram · партнёрство и финансирование", title: "Помогите превратить исследовательский языковой корпус в проверяемую учебную систему.", intro: "Metkagram объединяет модели B2–C1, опубликованные тексты с разметкой, Pattern Atlas, проверяемые сравнения и статический слой для агентов. Нужны конкретные исследовательские, преподавательские, EdTech и лицензионные пилоты, без выдуманных заявлений об аудитории или результатах.", snapshotTitle: "Проект сегодня", thesisTitle: "Почему проект может масштабироваться", thesis: [["Структурированный актив", "Ценность хранится не в отдельных страницах, а в версионированном корпусе, схеме разметки и связях между предложениями, паттернами и наборами."], ["Два канала продукта", "Один проверенный pattern ID может использоваться в атласе, сравнении, практике, преподавательском экспорте и ответе ИИ без конкурирующих определений."], ["Статическая экономика", "Основной сайт работает без runtime-бэкенда: публикация воспроизводима, обслуживание недорого, а контент остаётся доступным офлайн и на GitHub Pages."], ["Локализация по контракту", "Новые языки добавляются через единые поля, валидаторы и fallback на английский, а не через копирование интерфейса вручную."]], prioritiesTitle: "На что пойдёт следующий ресурс", priorities: [["01", "Проверка метода", "Пилотное исследование с заранее зарегистрированными гипотезами, контрольными условиями и открытым отчётом."], ["02", "Редакционное качество", "Лингвистическая проверка корпуса, согласие разметчиков и исправление слабых или искусственных примеров."], ["03", "Новые языки", "Локализационный pipeline, языковые правила и первый дополнительный целевой язык после English и German."], ["04", "Удержание учащихся", "Личные маршруты, активное извлечение и измеримые циклы возвращения к паттернам."]], modelsTitle: "Форматы участия", ways: [["Преподавательский / EdTech пилот", "Проверить Metkagram в реальном учебном или AI-tutor сценарии с конкретным результатом и обратной связью."], ["Исследовательское партнёрство", "Провести учебный или NLP-эксперимент на корпусе с воспроизводимой методикой и явной атрибуцией."], ["Контент и экспертиза", "Помочь с редактурой, лингвистической проверкой, сценариями использования или новыми языковыми коллекциями."], ["Технологическое партнёрство", "Поддержать API, агентские интеграции, инструменты качества данных, доступность или хостинг."]], promiseTitle: "Что остаётся защищённым", promise: ["Публичный учебный каталог остаётся доступным на сайте; существенное переиспользование регулируется текущими условиями лицензирования.", "Спонсоры не получают права менять результаты исследований, разметку или рекомендации под свои интересы.", "Партнёрства и вклад обозначаются прозрачно; данные сохраняют происхождение и атрибуцию.", "Показатели аудитории, эффекта и выручки публикуются только тогда, когда их можно подтвердить."], contactTitle: "Начнём с конкретного предложения", contact: "Откройте контакты Metkagram и выберите email или LinkedIn. Укажите, кто вы, какой ресурс или компетенцию предлагаете и какой результат хотите получить — в ответ мы предложим подходящий этап, артефакт и показатель успеха.", contactLink: "Обсудить инвестиции или партнёрство", sourceLink: "Проверить публичный репозиторий"
   } : {
-    eyebrow: "Metkagram · partnerships and funding", title: "Turn a research language corpus into a testable learning system.", intro: "Metkagram combines reusable B2–C1 patterns, selected annotated examples, Pattern Lens, Pattern Atlas, reviewed contrasts and a static agent-facing reference layer. We are looking for concrete research, teaching, EdTech and licensing pilots, without inventing traction claims.", snapshotTitle: "Project snapshot", thesisTitle: "Why this can compound", thesis: [["Structured asset", "Value lives beyond individual pages in a versioned corpus, annotation schema and links between sentences, patterns and study sets."], ["Two product surfaces", "One reviewed pattern ID can travel through Lens, Atlas, contrasts, practice, teacher exports and AI-tutor answers without competing definitions."], ["Static economics", "The core site needs no runtime backend: publication is reproducible, maintenance stays lean, and content remains available on GitHub Pages."], ["Localization by contract", "New languages can enter through shared fields, validators and English fallback rules instead of copied interfaces."]], prioritiesTitle: "What the next resources unlock", priorities: [["01", "Method validation", "A preregistered pilot with comparison conditions, defined outcomes and a public report."], ["02", "Editorial quality", "Linguistic review, inter-annotator agreement and correction of weak or artificial examples."], ["03", "New languages", "A localization pipeline, language-specific rules and the first target language beyond English and German."], ["04", "Learner retention", "Personal paths, active retrieval and measurable return loops around useful patterns."]], modelsTitle: "Ways to participate", ways: [["Teacher / EdTech pilot", "Test Metkagram in a real teaching or AI-tutor workflow with a concrete outcome and editorial feedback."], ["Research partnership", "Run a learning or NLP experiment on the corpus with a reproducible approach and clear attribution."], ["Content and expertise", "Contribute editorial work, linguistic review, use cases or new language collections."], ["Technology partnership", "Support API access, agent integrations, data-quality tooling, accessibility or hosting."]], promiseTitle: "What stays protected", promise: ["The public learner-facing catalogue remains accessible on the hosted site; substantial reuse follows the current licensing terms.", "Sponsors do not receive the right to alter research findings, annotations or recommendations for their own interests.", "Partnerships and contributions are acknowledged transparently; data keeps its provenance and attribution.", "Audience, efficacy and revenue metrics are published only when they can be verified."], contactTitle: "Start with a concrete proposal", contact: "Open Metkagram contact options and choose email or LinkedIn. Tell us who you are, the resource or expertise you can contribute and the outcome you want; we will reply with a suitable milestone, artifact and measure of success.", contactLink: "Discuss investment or partnership", sourceLink: "Inspect the public repository"
+    eyebrow: "Metkagram · partnerships and funding", title: "Turn a research language corpus into a testable learning system.", intro: "Metkagram combines reusable B2–C1 patterns, published annotated texts, Pattern Atlas, reviewed contrasts and a static agent-facing reference layer. We are looking for concrete research, teaching, EdTech and licensing pilots, without inventing traction claims.", snapshotTitle: "Project snapshot", thesisTitle: "Why this can compound", thesis: [["Structured asset", "Value lives beyond individual pages in a versioned corpus, annotation schema and links between sentences, patterns and study sets."], ["Two product surfaces", "One reviewed pattern ID can travel through the Atlas, contrasts, practice, teacher exports and AI-tutor answers without competing definitions."], ["Static economics", "The core site needs no runtime backend: publication is reproducible, maintenance stays lean, and content remains available on GitHub Pages."], ["Localization by contract", "New languages can enter through shared fields, validators and English fallback rules instead of copied interfaces."]], prioritiesTitle: "What the next resources unlock", priorities: [["01", "Method validation", "A preregistered pilot with comparison conditions, defined outcomes and a public report."], ["02", "Editorial quality", "Linguistic review, inter-annotator agreement and correction of weak or artificial examples."], ["03", "New languages", "A localization pipeline, language-specific rules and the first target language beyond English and German."], ["04", "Learner retention", "Personal paths, active retrieval and measurable return loops around useful patterns."]], modelsTitle: "Ways to participate", ways: [["Teacher / EdTech pilot", "Test Metkagram in a real teaching or AI-tutor workflow with a concrete outcome and editorial feedback."], ["Research partnership", "Run a learning or NLP experiment on the corpus with a reproducible approach and clear attribution."], ["Content and expertise", "Contribute editorial work, linguistic review, use cases or new language collections."], ["Technology partnership", "Support API access, agent integrations, data-quality tooling, accessibility or hosting."]], promiseTitle: "What stays protected", promise: ["The public learner-facing catalogue remains accessible on the hosted site; substantial reuse follows the current licensing terms.", "Sponsors do not receive the right to alter research findings, annotations or recommendations for their own interests.", "Partnerships and contributions are acknowledged transparently; data keeps its provenance and attribution.", "Audience, efficacy and revenue metrics are published only when they can be verified."], contactTitle: "Start with a concrete proposal", contact: "Open Metkagram contact options and choose email or LinkedIn. Tell us who you are, the resource or expertise you can contribute and the outcome you want; we will reply with a suitable milestone, artifact and measure of success.", contactLink: "Discuss investment or partnership", sourceLink: "Inspect the public repository"
   };
   const metrics = projectMetrics(counts, locale);
   const body = `<section class="partner-hero section-pad"><div><p class="eyebrow">${c.eyebrow}</p><h1>${c.title}</h1><p class="lede">${c.intro}</p><a class="primary-link" href="/${locale}/contact/">${c.contactLink} <span aria-hidden="true">→</span></a></div><dl class="project-metrics" aria-label="${c.snapshotTitle}">${metrics.map(([, value, label]) => `<div><dt>${value}</dt><dd>${label}</dd></div>`).join("")}</dl></section><section class="partner-thesis section-pad ruled"><div><p class="eyebrow">01 · ${c.thesisTitle}</p><h2>${c.thesisTitle}</h2></div><div>${c.thesis.map(([title, detail], index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><div><h3>${title}</h3><p>${detail}</p></div></article>`).join("")}</div></section><section class="partner-priorities section-pad ruled"><div><p class="eyebrow">02 · ${c.prioritiesTitle}</p><h2>${c.prioritiesTitle}</h2></div><ol>${c.priorities.map(([index, title, detail]) => `<li><span>${index}</span><div><h3>${title}</h3><p>${detail}</p></div></li>`).join("")}</ol></section><section class="support-ways section-pad ruled"><div><p class="eyebrow">03 · ${c.modelsTitle}</p><h2>${c.modelsTitle}</h2></div><div>${c.ways.map(([title, detail], index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><div><h3>${title}</h3><p>${detail}</p></div></article>`).join("")}</div></section><section class="support-promise section-pad ruled"><div><p class="eyebrow">04 · ${c.promiseTitle}</p><h2>${c.promiseTitle}</h2></div><ul>${c.promise.map((item) => `<li>${item}</li>`).join("")}</ul></section><section class="support-contact section-pad ruled"><div><p class="eyebrow">05 · ${c.contactTitle}</p><h2>${c.contactTitle}</h2></div><div><p class="lede">${c.contact}</p><nav class="download-list"><a href="/${locale}/contact/">${ru ? "Открыть контакты" : "Open contact options"} →</a><a href="${ATTRIBUTION.contact_url}" target="_blank" rel="noreferrer">${ru ? "LinkedIn MetalHatsCats" : "MetalHatsCats on LinkedIn"} ↗</a><a href="/${locale}/research/">${ru ? "Открыть исследовательскую программу" : "Read the research programme"} →</a><a href="${ATTRIBUTION.source_repository}">${c.sourceLink} ↗</a></nav></div></section>`;
@@ -886,7 +1129,10 @@ export function contactPage(locale) {
     eyebrow: "Metkagram · contact", title: "Start with a clear question.", intro: "Tell us about the work in front of you: learning, research, language, data, or an agent integration. We will point you to the right place to begin with Metkagram.", channelsTitle: "Choose the channel that fits", emailTitle: "Write by email", emailDetail: "Best for a specific question, partnership, or proposal. It opens your email app.", emailAction: "Open an email", linkedinTitle: "Message on LinkedIn", linkedinDetail: "A good route for a first professional conversation with the MetalHatsCats team.", linkedinAction: "Open LinkedIn", preparationTitle: "Help us give a useful answer", preparation: [["01", "Context", "Briefly say who you are and what you are trying to do."], ["02", "Desired outcome", "Name the topic: language learning, data, research, partnership, or an AI integration."], ["03", "Next step", "Add a link, time frame, or preferred conversation format if you already have one."],], note: "Please do not include learner-private data or access keys in your message."
   };
   const subject = encodeURIComponent(ru ? "Запрос по Metkagram" : "Metkagram inquiry");
-  const body = `<article class="contact-page"><section class="contact-hero section-pad"><p class="eyebrow">${c.eyebrow}</p><h1>${c.title}</h1><p class="lede">${c.intro}</p></section><section class="contact-channels section-pad ruled" aria-labelledby="contact-channels-title"><div><p class="eyebrow">01 · ${c.channelsTitle}</p><h2 id="contact-channels-title">${c.channelsTitle}</h2></div><div class="contact-channel-grid"><a class="contact-channel contact-channel--email" href="mailto:${ATTRIBUTION.contact_email}?subject=${subject}"><span class="contact-channel-index">01</span><h3>${c.emailTitle}</h3><p>${c.emailDetail}</p><strong>${ATTRIBUTION.contact_email} <i aria-hidden="true">→</i></strong><small>${c.emailAction}</small></a><a class="contact-channel contact-channel--linkedin" href="${ATTRIBUTION.contact_url}" target="_blank" rel="noreferrer"><span class="contact-channel-index">02</span><h3>${c.linkedinTitle}</h3><p>${c.linkedinDetail}</p><strong>MetalHatsCats <i aria-hidden="true">↗</i></strong><small>${c.linkedinAction}</small></a></div></section><section class="contact-preparation section-pad ruled"><div><p class="eyebrow">02 · ${c.preparationTitle}</p><h2>${c.preparationTitle}</h2></div><ol>${c.preparation.map(([index, title, detail]) => `<li><span>${index}</span><div><h3>${title}</h3><p>${detail}</p></div></li>`).join("")}</ol><p class="contact-note">${c.note}</p></section></article>`;
+  const body = `<article class="contact-page"><section class="contact-hero section-pad"><p class="eyebrow">${c.eyebrow}</p><h1>${c.title}</h1><p class="lede">${c.intro}</p></section><section class="annotation-request section-pad" id="annotation-request" aria-labelledby="annotation-request-title">
+    <h2 id="annotation-request-title">${ru ? "Разметка вашего текста" : "Request an annotation"}</h2>
+    <div><p>${ru ? "Напишите нам, какой текст вы хотели бы прочитать с разметкой. Можно прислать ссылку или короткий отрывок и указать язык." : "Tell us which text you’d like to read with Metkagram tags. Send a link or a short excerpt and let us know the language."}</p>
+    <a class="reading-link" href="mailto:${ATTRIBUTION.contact_email}?subject=${encodeURIComponent(ru ? "Запрос на разметку текста" : "Text annotation request")}">${ru ? "Написать команде" : "Email the team"} <span aria-hidden="true">→</span></a></div></section><section class="contact-channels section-pad ruled" aria-labelledby="contact-channels-title"><div><p class="eyebrow">01 · ${c.channelsTitle}</p><h2 id="contact-channels-title">${c.channelsTitle}</h2></div><div class="contact-channel-grid"><a class="contact-channel contact-channel--email" href="mailto:${ATTRIBUTION.contact_email}?subject=${subject}"><span class="contact-channel-index">01</span><h3>${c.emailTitle}</h3><p>${c.emailDetail}</p><strong>${ATTRIBUTION.contact_email} <i aria-hidden="true">→</i></strong><small>${c.emailAction}</small></a><a class="contact-channel contact-channel--linkedin" href="${ATTRIBUTION.contact_url}" target="_blank" rel="noreferrer"><span class="contact-channel-index">02</span><h3>${c.linkedinTitle}</h3><p>${c.linkedinDetail}</p><strong>MetalHatsCats <i aria-hidden="true">↗</i></strong><small>${c.linkedinAction}</small></a></div></section><section class="contact-preparation section-pad ruled"><div><p class="eyebrow">02 · ${c.preparationTitle}</p><h2>${c.preparationTitle}</h2></div><ol>${c.preparation.map(([index, title, detail]) => `<li><span>${index}</span><div><h3>${title}</h3><p>${detail}</p></div></li>`).join("")}</ol><p class="contact-note">${c.note}</p></section></article>`;
   return layout({ locale, pathname, title: ru ? "Контакты Metkagram" : "Contact Metkagram", description: c.intro, body: `${body}${shareBar(locale, pathname, ru ? "Контакты Metkagram" : "Contact Metkagram")}`, pageType: "ContactPage", structuredData: [breadcrumbJson(pathname, ru ? "Контакты" : "Contact", locale)] });
 }
 

@@ -249,7 +249,7 @@ function patchFeatureResolvers(model, manifest) {
       const root = value.data && typeof value.data === "object" ? value.data : value;
       root.canonicalFrameResolver = resolver;
       for (const surface of root.surfaces || []) {
-        if (["pattern-lens", "pattern-atlas", "pattern-map", "pattern-contrasts", "pattern-choice", "pattern-routes", "pattern-bridge"].includes(surface.id)) {
+        if (["pattern-atlas", "pattern-map", "pattern-contrasts", "pattern-choice", "pattern-routes", "pattern-bridge"].includes(surface.id)) {
           surface.canonicalFrameResolver = manifest.datasets.patternIndex;
         }
       }

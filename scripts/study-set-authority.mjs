@@ -269,9 +269,9 @@ function continuation(locale, selected, relationIndex) {
   const relations = firstRelations(selected, relationIndex);
   const links = [
     {
-      href: `/${locale}/lens/`,
-      title: "Pattern Lens",
-      detail: ru ? "Разберите новую фразу и найдите подходящие канонические паттерны." : "Inspect a new sentence and resolve it to canonical Metkagram patterns."
+      href: `/${locale}/explore/`,
+      title: ru ? "Тексты с разметкой" : "Annotated texts",
+      detail: ru ? "Прочитайте диалог с грамматическими метками перед словами." : "Read a dialogue with grammatical tags before the words."
     }
   ];
   if (relations.contrast) links.push({
@@ -301,8 +301,8 @@ function authorityLayer(locale, config, set, selected, relationIndex, setById) {
   return `<section id="study-set-authority" data-study-set-authority="${COHORT_ID}" class="page-head section-pad compact ruled"><p class="eyebrow">${ru ? "Задача ученика" : "Learner job"} · ${escapeHtml(set.id)}</p><h2>${escapeHtml(setJob)}</h2><p>${escapeHtml(when)}</p></section>
 <section id="curated-core-frames" class="page-head section-pad compact ruled"><p class="eyebrow">01 · ${ru ? "Разные модели" : "Distinct core Frames"}</p><h2>${ru ? "Сначала выучите разные речевые ходы" : "Start with genuinely different ways to do the job"}</h2><p>${ru ? `Ниже — ${selected.length} канонических индексируемых моделей после удаления контекстных дублей по структуре формулы.` : `${selected.length} canonical indexable Frames, deduplicated by reusable formula structure rather than contextual noun substitution.`}</p></section><section class="document-index section-pad" data-curated-frame-list>${curatedFrames(locale, selected)}</section>
 <section id="when-to-use" class="page-head section-pad compact ruled"><p class="eyebrow">02 · ${ru ? "Когда использовать" : "When to use"}</p><h2>${ru ? "Не путайте соседние речевые задачи" : "Choose the job before the wording"}</h2><p>${escapeHtml(nearby)}</p></section><section class="document-index section-pad" data-nearby-set-list>${nearbyLinks(locale, config, setById)}</section>
-<section id="active-retrieval" class="page-head section-pad compact ruled"><p class="eyebrow">03 · ${ru ? "Активное извлечение" : "Active retrieval"}</p><h2>${ru ? "Скажите фразу до того, как откроете ответ" : "Produce one sentence before you reveal a model"}</h2><p>${ru ? `Сформулируйте одну фразу для задачи «${escapeHtml(setJob)}». Затем откройте одну из моделей выше, сравните речевой ход и перепишите свою фразу для другого контекста.` : `Say or write one sentence for this job: “${escapeHtml(setJob)}” Then open one Frame above, compare the language move, and rewrite your sentence for a different context.`}</p></section>
-<section id="reviewed-continuation" class="page-head section-pad compact ruled"><p class="eyebrow">04 · ${ru ? "Продолжить" : "Continue with reviewed relations"}</p><h2>${ru ? "От модели к различию, выбору и новой фразе" : "Move from a Frame to a distinction, choice or new sentence"}</h2><p>${ru ? "Показываются только уже опубликованные связи. Отсутствующая связь не выводится и не придумывается." : "Only already-published relations are shown. Missing relations are not inferred or invented."}</p></section><section class="document-index section-pad" data-reviewed-continuation>${continuation(locale, selected, relationIndex)}</section>`;
+<section id="active-retrieval" class="page-head section-pad compact ruled"><p class="eyebrow">03 · ${ru ? "Активное извлечение" : "Active retrieval"}</p><h2>${ru ? "Вспомните фразу из примера" : "Recall a phrase from the text"}</h2><p>${ru ? `Прочитайте один из примеров выше. Отведите взгляд, вспомните фразу и сверьтесь с текстом. Какая часть повторяется в следующем примере?` : `Read one of the examples above. Look away, recall the phrase and check it against the text. Which part shows up again in the next example?`}</p></section>
+<section id="reviewed-continuation" class="page-head section-pad compact ruled"><p class="eyebrow">04 · ${ru ? "Продолжить" : "Continue with reviewed relations"}</p><h2>${ru ? "Сравните близкие конструкции" : "Compare related patterns"}</h2><p>${ru ? "Показываются только уже опубликованные связи. Отсутствующая связь не выводится и не придумывается." : "Only already-published relations are shown. Missing relations are not inferred or invented."}</p></section><section class="document-index section-pad" data-reviewed-continuation>${continuation(locale, selected, relationIndex)}</section>`;
 }
 
 function patchPage(locale, config, set, selected, relationIndex, setById) {

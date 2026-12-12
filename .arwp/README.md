@@ -6,7 +6,7 @@ Contract revision: 2026-09-12. General ARWP validation and Internal Discovery & 
 
 ## Current contracts
 
-- `adoption.json` — production discoverability/adoption contract. Its useful action follows the current learner loop from a real sentence through Pattern Lens to reviewed reuse and continuation; engineering, user and search evidence remain separate.
+- `adoption.json` — production discoverability/adoption contract. Its primary action takes readers into published texts to inspect tags in context.
 - `site-focus.json` — Cite Goose Site Focus v0.3 problem, scope, navigation and experience contract.
 - `internal-discovery.json` — Internal Discovery & Distribution record for rendered contextual learning links and extension of the existing page share bar.
 - `../ai/site-profile.json` — machine/agent service map for real published interfaces.

@@ -92,7 +92,7 @@ Use these names consistently in public copy:
 | Canonical name | Job | Replaces / clarifies |
 |---|---|---|
 | **Pattern Practice** | browse and practise canonical patterns | existing name |
-| **Pattern Lens** | real text → relevant patterns | existing name |
+| **Annotation Library** | read published texts and inspect tags before words | former Lens URLs redirect here |
 | **Pattern Atlas** | communicative job → relevant patterns | existing name |
 | **Pattern Map** | inspect reviewed relations | Pattern Graph in learner-facing copy |
 | **Pattern Contrasts** | compare nearby patterns | Contrast Library |

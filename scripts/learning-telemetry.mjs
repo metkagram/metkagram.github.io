@@ -33,9 +33,9 @@ function copy(locale) {
         eyebrow: "Metkagram · Local activity",
         heading: "Ваш учебный журнал остаётся у вас.",
         intro: "Metkagram может локально записывать несколько действий, чтобы вы видели свой путь по patterns, contrasts, drills и reasoning routes. Эти данные не отправляются на сервер автоматически.",
-        note: "Записываются только тип события, stable object ID, локаль, путь страницы, время и случайный ID текущей вкладки. Текст, который вы вставляете в Pattern Lens, не сохраняется.",
+        note: "Записываются только тип события, stable object ID, локаль, путь страницы, время и случайный ID текущей вкладки.",
         privacy: "Что принципиально не собирается",
-        points: ["текст пользователя и содержимое Pattern Lens", "email, имя, IP или постоянный user ID", "cookies для аналитики и cross-site identifiers", "автоматическая отправка событий Metkagram или третьим сторонам"],
+        points: ["текст пользователя", "email, имя, IP или постоянный user ID", "cookies для аналитики и cross-site identifiers", "автоматическая отправка событий Metkagram или третьим сторонам"],
         schema: "Открыть схему событий",
       }
     : {
@@ -44,9 +44,9 @@ function copy(locale) {
         eyebrow: "Metkagram · Local activity",
         heading: "Your learning trail stays with you.",
         intro: "Metkagram can record a small set of learning actions locally so you can inspect your route through patterns, contrasts, drills and reasoning routes. Nothing is uploaded automatically.",
-        note: "Only the event type, stable object ID, locale, page path, time and a random current-tab session ID are stored. Text pasted into Pattern Lens is never recorded.",
+        note: "Only the event type, stable object ID, locale, page path, time and a random current-tab session ID are stored.",
         privacy: "Deliberately not collected",
-        points: ["learner text or Pattern Lens input", "email, name, IP address or persistent user ID", "analytics cookies or cross-site identifiers", "automatic event uploads to Metkagram or third parties"],
+        points: ["learner text", "email, name, IP address or persistent user ID", "analytics cookies or cross-site identifiers", "automatic event uploads to Metkagram or third parties"],
         schema: "Open event schema",
       };
 }
@@ -74,7 +74,7 @@ function activityPage(locale) {
 }
 
 function injectRuntime() {
-  const roots = ["lens", "clinic", "packs", "transfer", "exports"];
+  const roots = ["clinic", "packs", "transfer", "exports"];
   for (const locale of ["en", "ru"]) {
     for (const rootName of roots) {
       const root = path.join(DIST, locale, rootName);
@@ -110,8 +110,8 @@ function patchPrivacyPages() {
     if (html.includes("data-local-learning-privacy")) continue;
     const title = locale === "ru" ? "Локальная учебная активность" : "Local learning activity";
     const text = locale === "ru"
-      ? "Metkagram хранит ограниченный журнал учебных действий только в localStorage этого браузера. Текст Pattern Lens не записывается, события не отправляются автоматически. Пользователь может посмотреть, экспортировать или удалить журнал на странице Local activity."
-      : "Metkagram keeps a bounded learning-action log only in this browser's localStorage. Pattern Lens text is not recorded and events are not uploaded automatically. The learner can inspect, export or delete the log on the Local activity page.";
+      ? "Metkagram хранит ограниченный журнал учебных действий только в localStorage этого браузера. Журнал остаётся на устройстве. Пользователь может посмотреть, экспортировать или удалить журнал на странице Local activity."
+      : "Metkagram keeps a bounded learning-action log only in this browser's localStorage. Events stay on this device. The learner can inspect, export or delete the log on the Local activity page.";
     const section = `<section data-local-learning-privacy><h2>${title}</h2><p>${text}</p><p><a href="/${locale}/activity/">${title} →</a></p></section>`;
     html = html.replace("</main>", `${section}</main>`);
     fs.writeFileSync(target, html);
@@ -149,7 +149,7 @@ function patchDiscovery() {
   if (fs.existsSync(llms)) {
     let text = fs.readFileSync(llms, "utf8");
     if (!text.includes("## Local learning activity")) {
-      text += `\n## Local learning activity\n\n- Activity page: ${SITE_URL}/en/activity/\n- Event schema: ${SITE_URL}/api/v1/learning-event-schema.json\n- Events remain in browser localStorage and are not uploaded automatically. Pattern Lens input text is never recorded.\n`;
+      text += `\n## Local learning activity\n\n- Activity page: ${SITE_URL}/en/activity/\n- Event schema: ${SITE_URL}/api/v1/learning-event-schema.json\n- Events remain in browser localStorage and are not uploaded automatically.\n`;
       fs.writeFileSync(llms, text);
     }
   }

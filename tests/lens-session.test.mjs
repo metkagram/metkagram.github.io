@@ -7,7 +7,7 @@ const ROOT = process.cwd();
 const read = (relative) => fs.readFileSync(path.join(ROOT, relative), "utf8");
 
 test("Pattern Lens promotes one match into an inline reuse session", () => {
-  const source = read("public/assets/lens-practice-bridge.js");
+  const source = read("research/archive/pattern-lens/lens-practice-bridge.js");
   assert.match(source, /evaluatePracticeStructure/);
   assert.match(source, /lens-card--primary/);
   assert.match(source, /lens-card--alternative/);
@@ -18,15 +18,16 @@ test("Pattern Lens promotes one match into an inline reuse session", () => {
 });
 
 test("Lens session keeps canonical deep practice as the next layer", () => {
-  const source = read("public/assets/lens-practice-bridge.js");
+  const source = read("research/archive/pattern-lens/lens-practice-bridge.js");
   assert.match(source, /active-practice/);
   assert.match(source, /Examples, contrasts, and review/);
   assert.match(source, /Примеры, контрасты и повторение/);
 });
 
-test("built English and Russian Lens pages load the product-session bridge", () => {
+test("legacy reading redirects omit the sentence-entry client", () => {
   for (const locale of ["en", "ru"]) {
     const html = read(`dist/${locale}/lens/index.html`);
-    assert.match(html, /type="module" src="\/assets\/lens-practice-bridge\.js"/);
+    assert.doesNotMatch(html, /lens-practice-bridge|data-lens-form/);
+    assert.ok(html.includes(`href="/${locale}/explore/"`));
   }
 });

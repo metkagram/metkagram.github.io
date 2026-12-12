@@ -25,7 +25,7 @@ The core chain is:
 Learner-facing product surfaces use one consistent family of names:
 
 - **Pattern Practice** — browse and practise the public curriculum;
-- **Pattern Lens** — real text → relevant patterns;
+- **Annotation Library** — read published texts and inspect tags in context;
 - **Pattern Atlas** — communicative job → relevant patterns;
 - **Pattern Map** — inspect reviewed relationships;
 - **Pattern Contrasts** — compare nearby patterns;
@@ -49,15 +49,11 @@ The additive **Thinking in Language** layer currently contributes 40 reviewed Fr
 
 Status: public and build-validated.
 
-### 2. Pattern Lens
+### 2. Annotation Library
 
-Pattern Lens is the text-to-pattern entry point. A learner brings a sentence or short paragraph. Metkagram identifies high-confidence reusable structures, highlights stable form and abstains when evidence is weak.
+Readers start with an existing English or German dialogue, pattern or reference text. Each Mark sits before its word. Readers can inspect the Mark, open the explanation for one sentence or for the whole text, or continue into the pattern collection.
 
-Lens is precision-first. The larger library is a candidate space, not permission to attach plausible-looking explanations to every sentence.
-
-A confirmed match can continue from the stable pattern ID into reviewed Contrasts, Choices, Routes and Bridges. If no reviewed relation exists, Lens stops instead of inventing one.
-
-Status: implemented and regression-tested.
+The team accepts annotation requests for existing texts through the contact page. The former Pattern Lens entry points redirect to the Annotation Library. Its bounded retrieval evaluations remain available as research records.
 
 ### 3. Pattern Atlas
 
@@ -264,6 +260,6 @@ A feature should be deferred when it mainly adds generic app surface area, new t
 
 The working sequence is:
 
-**Pattern Practice → Pattern Lens + Pattern Atlas → Pattern Map → Pattern Contrasts → Pattern Choice → Pattern Routes → Pattern Bridge → active practice → research/evaluation → agent, teacher and spoken-practice integrations → additional reviewed language capabilities**
+**Annotation Library → Pattern Practice + Pattern Atlas → Pattern Map → Pattern Contrasts → Pattern Choice → Pattern Routes → Pattern Bridge → active practice → research/evaluation → agent, teacher and spoken-practice integrations → additional reviewed language capabilities**
 
 The sequence is a dependency map, not a requirement that every learner visit every screen.

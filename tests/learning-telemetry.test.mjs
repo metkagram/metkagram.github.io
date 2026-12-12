@@ -38,7 +38,7 @@ test("browser runtime is local-only and has no network transport", () => {
 });
 
 test("Lens practice funnel records only bounded object-level signals", () => {
-  const source = read("public/assets/lens-practice-bridge.js");
+  const source = read("research/archive/pattern-lens/lens-practice-bridge.js");
   assert.match(source, /lens_practice_attempt/);
   assert.match(source, /lens_practice_complete/);
   assert.match(source, /object_type: 'pattern'/);
@@ -58,12 +58,10 @@ test("build publishes localized activity pages with explicit learner control", (
 
 test("learning runtime is wired into the reviewed product surfaces", () => {
   const routes = [
-    "en/lens/index.html",
     "en/clinic/index.html",
     "en/packs/index.html",
     "en/transfer/index.html",
     "en/exports/index.html",
-    "ru/lens/index.html",
     "ru/clinic/index.html",
     "ru/packs/index.html",
     "ru/transfer/index.html",

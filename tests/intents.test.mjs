@@ -70,7 +70,7 @@ test("practice search text includes human intent language", () => {
   assert.match(practice, /data-intent-discovery="practice"/);
   assert.match(practice, /id="intent-discovery"/);
   assert.match(practice, /What do you want to say\?/);
-  assert.match(practice, /Browse all 18 intents/);
+  assert.match(practice, /Explore all 18 goals/);
   assert.match(practice, /disagree politely/);
   assert.match(practice, /correct an assumption/);
   assert.match(practice, /data-practice-secondary="atlas"/);

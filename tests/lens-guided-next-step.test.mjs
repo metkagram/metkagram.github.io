@@ -7,7 +7,7 @@ const ROOT = process.cwd();
 const read = (relative) => fs.readFileSync(path.join(ROOT, relative), "utf8");
 
 test("Lens practice emits a text-free completion signal after a real check", () => {
-  const source = read("public/assets/lens-practice-bridge.js");
+  const source = read("research/archive/pattern-lens/lens-practice-bridge.js");
   assert.match(source, /lensPracticeComplete = 'true'/);
   assert.match(source, /metkagram:lens-practice-complete/);
   assert.match(source, /detail: \{ patternId \}/);
@@ -16,7 +16,7 @@ test("Lens practice emits a text-free completion signal after a real check", () 
 });
 
 test("reviewed Lens relations belong only to the focused result and stay gated before reuse", () => {
-  const source = read("public/assets/lens-knowledge-bridge.js");
+  const source = read("research/archive/pattern-lens/lens-knowledge-bridge.js");
   assert.match(source, /querySelector\("\.lens-card--primary"\)/);
   assert.doesNotMatch(source, /for \(const card of results\.querySelectorAll\("\.lens-card"\)\)/);
   assert.match(source, /section\.hidden = card\.dataset\.lensPracticeComplete !== "true"/);
@@ -26,7 +26,7 @@ test("reviewed Lens relations belong only to the focused result and stay gated b
 });
 
 test("guided next step preserves reviewed Contrast, Choice and Route destinations", () => {
-  const source = read("public/assets/lens-knowledge-bridge.js");
+  const source = read("research/archive/pattern-lens/lens-knowledge-bridge.js");
   assert.match(source, /data-relation-kind="contrast"/);
   assert.match(source, /data-relation-kind="drill"/);
   assert.match(source, /data-relation-kind="pack"/);

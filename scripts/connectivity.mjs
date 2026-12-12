@@ -317,25 +317,16 @@ function enhancePattern(html, locale, pattern, graph, patternById) {
   return stylesheet(enhanced);
 }
 
-function injectSentenceLink(html, locale, relation, patternById) {
-  const pattern = patternById.get(relation.pattern_id);
-  if (!pattern) return html;
-  const startMarker = `<article class="annotation-row" id="sentence-${relation.sentence_index}">`;
-  const start = html.indexOf(startMarker);
-  if (start < 0) return html;
-  const end = html.indexOf("</article>", start);
-  if (end < 0) return html;
-  const row = html.slice(start, end + 10);
-  if (row.includes("sentence-pattern-link")) return html;
-  const note = `<p class="sentence-pattern-link"><strong>${localized(locale, "Reusable pattern", "Переиспользуемый паттерн")}:</strong> <a href="${patternPath(locale, relation.pattern_id)}">${escapeHtml(patternLabel(pattern, locale, relation.formula?.startsWith("Wenn") ? "de" : "en"))}</a></p>`;
-  const updatedRow = row.replace("</details>", `${note}</details>`);
-  return `${html.slice(0, start)}${updatedRow}${html.slice(end + 10)}`;
+function injectSentenceLink(html, locale, relation, language) {
+  const marker = `<!--sentence-links-${relation.sentence_index}-->`;
+  const note = `<span class="sentence-pattern-link">${localized(locale, "Related practice", "Похожее упражнение")} · <a lang="${language}" href="${patternPath(locale, relation.pattern_id)}">${escapeHtml(relation.formula)}</a></span>`;
+  return html.replace(marker, () => note + marker);
 }
 
 function enhanceDocument(html, locale, relation, patternById) {
   if (!relation || html.includes('data-connectivity="document"')) return html;
   let enhanced = html;
-  for (const sentenceRelation of relation.sentence_links) enhanced = injectSentenceLink(enhanced, locale, sentenceRelation, patternById);
+  for (const sentenceRelation of relation.sentence_links) enhanced = injectSentenceLink(enhanced, locale, sentenceRelation, relation.language);
   if (relation.patterns.length) {
     const cards = relation.patterns.map((item) => {
       const pattern = patternById.get(item.pattern_id);

@@ -68,7 +68,7 @@ const terminology = [
 
 const surfaceNames = [
   { canonical: "Pattern Practice", legacy: null, job: "Browse and practise canonical patterns." },
-  { canonical: "Pattern Lens", legacy: null, job: "Find patterns in real text." },
+  { canonical: "Annotation Library", legacy: null, job: "Read published texts with marks before words." },
   { canonical: "Pattern Atlas", legacy: null, job: "Start from a communicative job and discover patterns." },
   { canonical: "Pattern Map", legacy: "Pattern Graph", job: "Inspect reviewed relations between patterns." },
   { canonical: "Pattern Contrasts", legacy: "Contrast Library", job: "Compare nearby patterns." },

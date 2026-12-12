@@ -12,9 +12,9 @@
 // - intent-discovery creates the intents pages that reasoning-evaluation and
 //   public-learning extend;
 // - reasoning-evaluation publishes the benchmark JSON that benchmark-publication reads;
-// - pattern-lens creates lens pages + teaching-manifest; lens-catalogue then replaces
-//   the starter/remote catalogue with the bounded job-balanced selection before the
-//   lens evaluations, active-practice and lens-knowledge-bridge consume those pages;
+// - pattern-lens publishes the teaching manifest; lens-catalogue and the retrieval
+//   evaluations publish bounded research artifacts. Legacy learner URLs redirect
+//   to the reading library in the base build;
 // - discovery-growth creates the Pattern Atlas pages that practice-intent-growth
 //   regenerates with extension topics and contrast-library links from;
 // - contrast-library → contrast-growth → pattern-choice-clinic → reasoning-packs
@@ -24,7 +24,7 @@
 // - reviewed-discovery follows Routes and the handoff API so Practice can lead with
 //   explicit A/B readiness while preserving the complete canonical reference catalogue;
 // - lens-knowledge-bridge writes pattern-relations.json read by cross-language-transfer;
-// - learning-telemetry decorates lens/clinic/packs/transfer/exports pages and must
+// - learning-telemetry decorates clinic/packs/transfer/exports pages and must
 //   follow their renderers;
 // - ai-adoption creates the build-with-metkagram pages; agent-integration-cookbook
 //   then validates exact current API objects and adds provider-neutral integration

@@ -64,14 +64,14 @@ test("Reasoning Pack membership resolves transitively through contrast and drill
   }
 });
 
-test("Pattern Lens loads the relation bridge in both locales", () => {
+test("legacy reading redirects do not ship the archived client", () => {
   for (const locale of ["en", "ru"]) {
     const page = fs.readFileSync(path.join(DIST, locale, "lens", "index.html"), "utf8");
-    assert.match(page, /\/assets\/lens-knowledge-bridge\.css/);
-    assert.match(page, /\/assets\/lens-knowledge-bridge\.js/);
+    assert.doesNotMatch(page, /\/assets\/lens-knowledge-bridge\.css/);
+    assert.doesNotMatch(page, /\/assets\/lens-knowledge-bridge\.js/);
   }
-  assert.ok(fs.existsSync(path.join(DIST, "assets", "lens-knowledge-bridge.js")));
-  assert.ok(fs.existsSync(path.join(DIST, "assets", "lens-knowledge-bridge.css")));
+  assert.ok(!fs.existsSync(path.join(DIST, "assets", "lens-knowledge-bridge.js")));
+  assert.ok(!fs.existsSync(path.join(DIST, "assets", "lens-knowledge-bridge.css")));
 });
 
 test("relation index is exposed to API, MCP, teaching and discovery surfaces", () => {
@@ -93,6 +93,6 @@ test("relation index is exposed to API, MCP, teaching and discovery surfaces", (
   assert.ok(teaching.recommended_workflows.some((workflow) => workflow.id === "continue_from_pattern_match"));
 
   const discovery = JSON.parse(fs.readFileSync(path.join(DIST, "data", "discovery.json"), "utf8"));
-  const lens = discovery.surfaces.find((surface) => surface.id === "pattern-lens");
-  assert.match(lens.relationIndex, /pattern-relations\.json$/);
+  const practice = discovery.surfaces.find((surface) => surface.id === "practice");
+  assert.match(practice.relationIndex, /pattern-relations\.json$/);
 });

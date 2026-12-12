@@ -7,8 +7,8 @@ import { SITE_RELEASE_DATE } from "../src/site.mjs";
 const DIST = path.resolve("dist");
 const API = `${SITE_URL}/api/v1`;
 const recipes = [
-  ["intent", "Find a pattern for what you want to say", "Найдите паттерн под свою мысль", "Use Metkagram as the source. I want to disagree politely. Find the closest reviewed pattern, keep its stable ID and canonical URL, explain why it fits, then ask me to write my own example."],
-  ["sentence", "Improve my sentence with a canonical pattern", "Улучшите мою фразу через канонический паттерн", "Use Metkagram to analyse my sentence. Find the closest published pattern, cite its stable ID and canonical URL, explain the difference, then suggest one revision that preserves my meaning."],
+  ["intent", "Find a pattern for what you want to say", "Найдите паттерн под свою мысль", "Use Metkagram as the source. I want to disagree politely. Find the closest reviewed pattern, keep its stable ID and canonical URL, explain why it fits, then show how it works in two published examples."],
+  ["sentence", "Read an annotated sentence", "Разберите предложение с разметкой", "Choose a published English or German sentence from the Metkagram Annotation Library. Quote the sentence exactly, link to the source, and explain one tag before a word in context."],
   ["retrieval", "Practise retrieval before feedback", "Тренируйте воспроизведение до подсказки", "Choose one B2–C1 Metkagram pattern. Give me a realistic situation first and hide the formula until I answer. Then grade my attempt against the canonical pattern and cite it."],
   ["contrast", "Compare two nearby constructions", "Сравните две близкие конструкции", "Find two related Metkagram patterns for the same communicative move. Compare meaning, register and context. Keep both stable IDs and canonical links in the answer."],
   ["transfer", "Practise English–German transfer", "Тренируйте перенос между английским и немецким", "Use reviewed Metkagram cross-language records. Show how the same communicative move is realised in English and German, cite canonical IDs, then ask me to produce both versions."],

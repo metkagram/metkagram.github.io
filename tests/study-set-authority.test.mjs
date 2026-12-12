@@ -51,7 +51,7 @@ test("authority layer upgrades canonical EN/RU set pages without replacing the e
       assert.ok(html.includes('id="when-to-use"'), `${record.setId}/${locale} when-to-use guidance`);
       assert.ok(html.includes('id="active-retrieval"'), `${record.setId}/${locale} active retrieval`);
       assert.ok(html.includes('id="reviewed-continuation"'), `${record.setId}/${locale} reviewed continuation`);
-      assert.ok(html.includes(`href="/${locale}/lens/"`), `${record.setId}/${locale} Pattern Lens continuation`);
+      assert.ok(html.includes(`href="/${locale}/explore/"`), `${record.setId}/${locale} annotated reading continuation`);
       assert.ok(html.indexOf('data-study-set-authority=') < html.indexOf('id="practice-set-guide"'), `${record.setId}/${locale} authority layer precedes the generic guide`);
       for (const id of record.curatedPatternIds) {
         assert.ok(html.includes(`data-curated-pattern="${id}"`), `${record.setId}/${locale} exposes curated ${id}`);

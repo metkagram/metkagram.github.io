@@ -32,6 +32,6 @@ test("hard Pattern Lens report gates reviewed retrieval and abstention", () => {
 
   const research = fs.readFileSync("dist/en/research/index.html", "utf8");
   assert.match(research, /data-pattern-lens-hard-evaluation/);
-  assert.match(research, /Generalisation and abstention/);
+  assert.match(research, /When a sentence has no match/);
   assert.match(research, /statistical precision\/recall/i);
 });

@@ -13,7 +13,7 @@ if (!fs.existsSync(sitemapFile)) throw new Error("dist/sitemap.xml is missing; r
 if (!fs.existsSync(seoInventoryFile)) throw new Error("dist/seo/site-pages.json is missing; run the base render first");
 
 const title = "Metkagram: Language Patterns and Annotated Examples";
-const description = "Explore annotated English and German phrases, reusable B2–C1 language patterns, contrasts and practice resources from Metkagram.";
+const description = "Read annotated English and German sentences and practise using their patterns in your own words.";
 const socialImage = `${SITE_URL}/assets/social/metkagram-social-preview-1200x630.png`;
 const logo = `${SITE_URL}/assets/icons/metkagram-icon-512x512.png`;
 const repositoryUrl = "https://github.com/metkagram/metkagram.github.io";
@@ -110,16 +110,16 @@ const html = `<!doctype html>
     h1{font-size:clamp(2.8rem,6vw,5.5rem);line-height:.95;letter-spacing:-.065em;margin:0;max-width:10ch}p.lede{font-size:clamp(1.05rem,1.8vw,1.35rem);max-width:680px;margin:28px 0;color:#686862}
     nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}a{color:inherit;text-decoration:none;border:1px solid var(--ink);padding:11px 16px;font-weight:700}a.primary{background:var(--ink);color:var(--paper)}a:hover{background:#f4f2ec}
     .entity-links{margin-top:16px;gap:10px 24px}.entity-links a{border:0;padding:4px 0;text-decoration:underline;text-underline-offset:4px;font-weight:700}
-    .note{margin-top:28px;font-size:.92rem;max-width:700px}.accent{color:var(--accent)}
+    .accent{color:var(--accent)}
   </style>
 </head>
 <body>
 <main>
   <section class="gateway" aria-labelledby="title">
     <img class="mark" src="/assets/icons/metkagram-icon-512x512.png" width="72" height="72" alt="">
-    <p class="kicker">Language patterns · annotated examples · deliberate practice</p>
+    <p class="kicker">Language learning through text annotation</p>
     <h1 id="title">Metka<span class="accent">gram</span>.</h1>
-    <p class="lede">Annotated English and German phrases, reusable B2–C1 patterns, contrasts and practice resources. Start with the interface you want; the underlying language library stays the same.</p>
+    <p class="lede">${description}</p>
     <nav aria-label="Choose Metkagram interface">
       <a class="primary" href="/en/" hreflang="en">Open in English</a>
       <a href="/ru/" hreflang="ru" lang="ru">Открыть на русском</a>
@@ -130,7 +130,6 @@ const html = `<!doctype html>
       <a href="/en/cite/">Cite</a>
       <a href="${repositoryUrl}" rel="external">Repository</a>
     </nav>
-    <p class="note">For learners, teachers and language tools. Browse annotations, compare patterns, inspect the method, or use the machine-readable data without an account.</p>
   </section>
 </main>
 </body>

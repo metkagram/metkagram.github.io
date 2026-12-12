@@ -125,5 +125,6 @@ test('production build keeps active practice off pattern pages and applies reade
   assert.equal(fs.existsSync(path.join(dist, 'assets', 'pattern-progress-core.js')), true);
 
   const lensHtml = fs.readFileSync(path.join(dist, 'en', 'lens', 'index.html'), 'utf8');
-  assert.match(lensHtml, /\/assets\/lens-practice-bridge\.js/);
+  assert.doesNotMatch(lensHtml, /lens-practice-bridge/);
+  assert.ok(lensHtml.includes('href="/en/explore/"'));
 });

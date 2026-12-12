@@ -35,7 +35,7 @@ The core domain chain is:
 
 `Pattern` remains the familiar learner-facing umbrella term and the compatibility term used by existing stable IDs, URLs and datasets.
 
-Learner-facing surfaces use one naming family: **Pattern Practice, Pattern Lens, Pattern Atlas, Pattern Map, Pattern Contrasts, Pattern Choice, Pattern Routes and Pattern Bridge**.
+Learner-facing surfaces use one naming family: **Annotation Library, Pattern Practice, Pattern Atlas, Pattern Map, Pattern Contrasts, Pattern Choice, Pattern Routes and Pattern Bridge**.
 
 Legacy technical names may remain in filenames and URLs while compatibility requires them. Stable identifiers are intentionally not mass-renamed for cosmetic consistency.
 
@@ -47,9 +47,9 @@ The public curriculum contains 600+ reusable B2–C1 English/German patterns org
 
 A reasoning-enabled layer adds reviewed Moves and relation metadata. The **Thinking in Language** curriculum currently contributes 40 additive Frames across eight sets: problem framing, uncertainty, systems thinking, decision quality, causal diagnosis, hypothesis testing, perspective taking and metacognitive learning. These sets extend the curriculum rather than replacing established material.
 
-### Pattern Lens
+### Annotation Library
 
-`/en/lens/` and `/ru/lens/` are the text-to-pattern entry points. Lens looks for high-confidence reusable structures in a sentence or short paragraph and abstains when the available rules do not support a reliable match.
+Readers open published English and German texts at `/en/explore/` or `/ru/explore/` and select a tag before a word to inspect its role. To request annotation of an existing text, they can contact the team at `/en/contact/#annotation-request`. Former Lens bookmarks redirect to the library in the same interface language.
 
 ### Pattern Atlas
 
@@ -120,7 +120,7 @@ Public visibility does not remove the current licensing and attribution terms. S
 
 ## Product sequence
 
-**Pattern Practice → Pattern Lens + Pattern Atlas → Pattern Map → Pattern Contrasts → Pattern Choice → Pattern Routes → Pattern Bridge → active practice → research/evaluation → agent, teacher and spoken-practice integrations → additional reviewed language capabilities**
+**Annotation Library → Pattern Practice + Pattern Atlas → Pattern Map → Pattern Contrasts → Pattern Choice → Pattern Routes → Pattern Bridge → active practice → research/evaluation → agent, teacher and spoken-practice integrations → additional reviewed language capabilities**
 
 ## Local development
 

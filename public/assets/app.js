@@ -1,7 +1,7 @@
 const locale = document.documentElement.lang === "ru" ? "ru" : "en";
 const copy = {
-  en: { showing: "Showing", of: "of", sets: "sets", patterns: "patterns" },
-  ru: { showing: "Показано", of: "из", sets: "наборов", patterns: "паттернов" }
+  en: { showing: "Showing", of: "of", patterns: "patterns", noMatch: "No texts found. Try a shorter phrase." },
+  ru: { showing: "Показано", of: "из", patterns: "паттернов", noMatch: "Ничего не найдено. Попробуйте более короткую фразу." }
 }[locale];
 
 const reasoningSources = [
@@ -18,11 +18,22 @@ function setupMenu() {
   const button = document.querySelector("[data-menu-toggle]");
   const nav = document.querySelector("#site-nav");
   if (!button || !nav) return;
-  button.addEventListener("click", () => {
-    const open = button.getAttribute("aria-expanded") !== "true";
+  function setOpen(open) {
     button.setAttribute("aria-expanded", String(open));
     nav.dataset.open = String(open);
+  }
+  button.addEventListener("click", () => setOpen(nav.dataset.open !== "true"));
+  document.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || nav.dataset.open !== "true") return;
+    setOpen(false);
+    button.focus();
   });
+  function closeOutside(event) {
+    if (nav.dataset.open === "true" && !nav.contains(event.target) && !button.contains(event.target)) setOpen(false);
+  }
+  document.addEventListener("focusin", closeOutside);
+  document.addEventListener("click", closeOutside);
+  window.addEventListener("pageshow", () => setOpen(false));
 }
 
 function setupLocaleSuggestion() {
@@ -42,7 +53,8 @@ function setupNativeLanguage() {
   // preference from /ru/ must never leak into an English page (or vice versa).
   const key = `metkagram:native-language:${locale}`;
   const labels = controls.map((control) => Object.fromEntries([...control.querySelectorAll("option")].map((option) => [option.value, option.textContent])));
-  const saved = localStorage.getItem(key);
+  let saved;
+  try { saved = localStorage.getItem(key); } catch { /* Storage is optional. */ }
   const value = locale === "en"
     ? "en"
     : (["en", "ru", "other"].includes(saved) ? saved : "ru");
@@ -54,7 +66,7 @@ function setupNativeLanguage() {
       control.querySelector("[data-native-language-select]").value = next;
       control.querySelector("[data-native-language-summary]").textContent = labels[index][next];
     });
-    localStorage.setItem(key, next);
+    try { localStorage.setItem(key, next); } catch { /* Keep this page usable without storage. */ }
   };
   controls.forEach((control) => control.querySelector("[data-native-language-select]").addEventListener("change", (event) => apply(event.target.value)));
   apply(value);
@@ -70,13 +82,22 @@ function setupTagRules() {
     const positionTooltip = () => {
       const tooltip = trigger.querySelector(".tag-tooltip");
       if (!tooltip) return;
-      if (getComputedStyle(tooltip).position === "fixed") { tooltip.style.left = ""; return; }
+      tooltip.removeAttribute("data-below");
+      if (getComputedStyle(tooltip).position === "fixed") {
+        tooltip.style.left = "";
+        // Keep a tapped rule above the optional analytics prompt.
+        const prompt = document.querySelector(".analytics-consent");
+        tooltip.style.bottom = prompt ? `${innerHeight - prompt.getBoundingClientRect().top + 8}px` : "";
+        return;
+      }
+      tooltip.style.bottom = "";
       tooltip.style.left = "0px";
       const rect = tooltip.getBoundingClientRect();
+      const controls = document.querySelector(".reader-navigation") || document.querySelector(".site-header");
+      if (rect.top < (controls?.getBoundingClientRect().bottom ?? 0) + 12) tooltip.setAttribute("data-below", "");
       const shift = Math.min(0, innerWidth - 16 - rect.right);
       tooltip.style.left = `${Math.max(shift, 16 - rect.left)}px`;
     };
-    trigger.addEventListener("pointerenter", positionTooltip);
     trigger.addEventListener("focus", positionTooltip);
     trigger.addEventListener("click", () => {
       const next = trigger.getAttribute("aria-expanded") !== "true";
@@ -96,20 +117,93 @@ function setupTagRules() {
   });
 }
 
-function setupAnnotationMode() {
-  const controls = document.querySelector("[data-annotation-controls]");
-  if (!controls) return;
-  const buttons = [...controls.querySelectorAll("[data-annotation-mode]")];
-  const details = [...document.querySelectorAll("[data-annotation-details]")];
-  const copy = controls.querySelector("[data-annotation-mode-copy]");
-  const messages = { reading: controls.dataset.readingCopy, study: controls.dataset.studyCopy };
-  const setMode = (mode) => {
-    const studying = mode === "study";
-    details.forEach((item) => { item.open = studying; });
-    buttons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.annotationMode === mode)));
-    if (copy) copy.textContent = messages[mode];
-  };
-  buttons.forEach((button) => button.addEventListener("click", () => setMode(button.dataset.annotationMode)));
+function setupReadingLayout() {
+  const reader = document.querySelector(".reader-article");
+  if (!reader) return;
+  const text = reader.querySelector(".reader-text");
+  const lines = [...text.querySelectorAll(".reader-sentence")];
+  if (!lines.length) return;
+  const navigation = reader.querySelector(".reader-navigation");
+  const layouts = navigation.querySelectorAll("[data-layout]");
+  const previous = navigation.querySelector("[data-previous-sentence]");
+  const next = navigation.querySelector("[data-next-sentence]");
+  const number = navigation.querySelector("[data-current-number]");
+  const bySentence = () => reader.dataset.readingLayout === "sentences";
+  const layoutKey = "metkagram:reading-layout";
+  function setLayout(value) {
+    reader.dataset.readingLayout = value;
+    layouts.forEach(item => item.setAttribute("aria-pressed", String(item.dataset.layout === value)));
+  }
+  try {
+    if (sessionStorage.getItem(layoutKey) === "article") setLayout("article");
+  } catch { /* Keep the default when storage is disabled. */ }
+  let current = -1;
+  function select(index) {
+    if (!lines[index] || index === current) return;
+    lines[current]?.removeAttribute("aria-current");
+    current = index;
+    if (bySentence()) lines[current].setAttribute("aria-current", "step");
+    number.textContent = String(current + 1);
+    previous.disabled = current === 0;
+    next.disabled = current === lines.length - 1;
+  }
+  const selectTarget = () => select(Math.max(0, lines.findIndex(line => '#' + line.id === location.hash)));
+  navigation.hidden = false;
+  selectTarget();
+  window.addEventListener("hashchange", selectTarget);
+
+  // Let a reader scroll freely. Only move the marker once the current
+  // sentence has passed behind the toolbar or left the bottom of the page.
+  function followPage() {
+    if (!bySentence()) return;
+    const top = navigation.getBoundingClientRect().bottom;
+    const rect = lines[current].getBoundingClientRect();
+    if (rect.bottom <= top) {
+      const first = lines.findIndex(line => line.getBoundingClientRect().bottom > top + 8);
+      select(first < 0 ? lines.length - 1 : first);
+    } else if (rect.top >= innerHeight) {
+      select(lines.findLastIndex(line => line.getBoundingClientRect().top < innerHeight - 8));
+    }
+  }
+  window.addEventListener("scroll", followPage, { passive: true });
+  function step(delta) {
+    if (!lines[current + delta]) return;
+    select(current + delta);
+    const line = lines[current];
+    const rect = line.getBoundingClientRect();
+    const bottom = document.querySelector(".analytics-consent")?.getBoundingClientRect().top ?? innerHeight;
+    if (rect.top < navigation.getBoundingClientRect().bottom || rect.bottom > bottom - 12) {
+      line.scrollIntoView({ block: "center", behavior: "instant" });
+    }
+  }
+  previous.addEventListener("click", () => step(-1));
+  next.addEventListener("click", () => step(1));
+  document.addEventListener("keydown", event => {
+    if (!bySentence() || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    if (event.target !== document.body && !navigation.contains(event.target)) return;
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    if (text.getBoundingClientRect().bottom <= 0 || text.getBoundingClientRect().top >= innerHeight) return;
+    event.preventDefault();
+    step(event.key === "ArrowRight" ? 1 : -1);
+  });
+  function pickLine(event) {
+    const line = event.target.closest(".reader-sentence");
+    if (line && (event.type === "focusin" || window.getSelection()?.isCollapsed)) select(lines.indexOf(line));
+  }
+  text.addEventListener("click", pickLine);
+  text.addEventListener("focusin", pickLine);
+  layouts.forEach(button => button.addEventListener("click", () => {
+    if (button.dataset.layout === reader.dataset.readingLayout) return;
+    const line = lines[current];
+    const before = line.getBoundingClientRect().top;
+    setLayout(button.dataset.layout);
+    try { sessionStorage.setItem(layoutKey, button.dataset.layout); } catch { /* Optional preference. */ }
+    if (bySentence()) line.setAttribute("aria-current", "step");
+    else line.removeAttribute("aria-current");
+    if (navigation.getBoundingClientRect().top <= 0) {
+      window.scrollBy({ top: line.getBoundingClientRect().top - before, behavior: "instant" });
+    }
+  }));
 }
 
 function setupReviewCards() {
@@ -124,11 +218,10 @@ function setupReviewCards() {
   };
   const apply = (button, reviewed) => {
     const card = button.closest("[data-review-card]");
-    const line = card?.querySelector(".line-number")?.textContent?.trim() || "";
     card?.classList.toggle("is-reviewed", reviewed);
     button.setAttribute("aria-pressed", String(reviewed));
     button.setAttribute("aria-label", reviewed ? button.dataset.reviewOn : button.dataset.reviewOff);
-    button.textContent = `${line} · ${reviewed ? button.dataset.reviewOn : button.dataset.reviewOff}`;
+    button.textContent = reviewed ? button.dataset.reviewOn : button.dataset.reviewOff;
   };
   toggles.forEach((button) => {
     const key = `${storagePrefix}${button.dataset.reviewId}`;
@@ -145,20 +238,64 @@ function setupCollectionSearch() {
   const input = document.querySelector("[data-collection-search]");
   const list = document.querySelector("[data-collection-list]");
   if (!input || !list) return;
-  const items = [...list.querySelectorAll("a[data-search-text]")];
-  const empty = list.querySelector("[data-empty-state]");
+  const shelves = document.querySelector(".reading-shelves");
+  const clear = document.querySelector("[data-clear-search]");
   const count = document.querySelector("[data-collection-count]");
-  input.addEventListener("input", () => {
-    const query = input.value.trim().toLocaleLowerCase(locale);
+  const normalize = value => value.normalize("NFC").toLowerCase().replaceAll("’", "'");
+  const items = [...list.querySelectorAll("[data-sentences]")].map(link => {
+    const sentences = JSON.parse(link.dataset.sentences);
+    const title = link.querySelector("strong");
+    return {
+      link, href: link.getAttribute("href"), title, name: title.textContent, sentences,
+      preview: link.querySelector(".reading-preview"), lines: sentences.map(normalize)
+    };
+  });
+  function highlight(element, text, query) {
+    const start = query ? normalize(text).indexOf(query) : -1;
+    if (start === -1) {
+      element.textContent = text;
+      return;
+    }
+    const mark = document.createElement("mark");
+    mark.textContent = text.slice(start, start + query.length);
+    element.replaceChildren(text.slice(0, start), mark, text.slice(start + query.length));
+  }
+  function apply() {
+    const query = normalize(input.value.trim().replace(/\s+/g, " "));
+    clear.hidden = !input.value;
+    if (shelves) {
+      shelves.hidden = Boolean(query);
+      list.hidden = !query;
+    }
     let visible = 0;
     for (const item of items) {
-      const match = !query || item.dataset.searchText.includes(query);
-      item.hidden = !match;
-      if (match) visible += 1;
+      const titleMatch = normalize(item.name).includes(query);
+      const index = titleMatch ? -1 : item.lines.findIndex(line => line.includes(query));
+      item.link.hidden = !titleMatch && index === -1;
+      if (item.link.hidden) continue;
+      visible++;
+      item.link.href = index < 0 ? item.href : item.href + "#sentence-" + (index + 1);
+      highlight(item.title, item.name, query);
+      highlight(item.preview, item.sentences[Math.max(index, 0)], query);
     }
-    if (empty) empty.hidden = visible > 0;
-    if (count) count.textContent = `${copy.showing} ${visible} ${copy.of} ${items.length} ${copy.sets}`;
+    count.textContent = !query ? "" : visible ? `${copy.showing} ${visible} ${copy.of} ${items.length}` : copy.noMatch;
+  }
+  input.closest(".reading-search").hidden = false;
+  input.addEventListener("input", apply);
+  // Remember a search only when opening a result. Never put it in shared URLs.
+  list.addEventListener("click", event => {
+    if (event.target.closest("a")) history.replaceState({ ...history.state, readingQuery: input.value }, "");
   });
+  clear.addEventListener("click", () => {
+    input.value = "";
+    apply();
+    input.focus();
+  });
+  if (history.state?.readingQuery) {
+    input.value = history.state.readingQuery;
+    history.replaceState({ ...history.state, readingQuery: "" }, "");
+    apply();
+  }
 }
 
 function patternIdFromHref(href = "") {
@@ -186,7 +323,7 @@ function setupPatternFilters(reasoningFrames = new Map()) {
   const count = document.querySelector("[data-pattern-count]");
 
   for (const item of items) {
-    const frame = reasoningFrames.get(patternIdFromHref(item.getAttribute("href")));
+    const frame = reasoningFrames.get(item.dataset.patternId || patternIdFromHref(item.getAttribute("href")));
     const move = frame?.reasoning?.move || "";
     item.dataset.reasoning = move;
     if (frame) {
@@ -242,6 +379,14 @@ function setupPatternFilters(reasoningFrames = new Map()) {
     button.setAttribute("aria-pressed", String(next));
     apply();
   }));
+  empty?.querySelector("[data-reset-patterns]")?.addEventListener("click", () => {
+    buttons.forEach((button) => button.setAttribute("aria-pressed", "true"));
+    if (category) category.value = "";
+    if (reasoning) reasoning.value = "";
+    if (search) search.value = "";
+    apply();
+    search?.focus();
+  });
   category?.addEventListener("change", apply);
   reasoning?.addEventListener("change", apply);
   search?.addEventListener("input", apply);
@@ -374,8 +519,8 @@ function setupHomeMotion() {
 setupMenu();
 setupLocaleSuggestion();
 setupNativeLanguage();
+setupReadingLayout();
 setupTagRules();
-setupAnnotationMode();
 setupReviewCards();
 setupCollectionSearch();
 setupShareBars();

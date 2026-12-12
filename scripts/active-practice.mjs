@@ -34,7 +34,6 @@ function ensureStylesheet(file, href) {
 
 let practicePages = 0;
 let patternPages = 0;
-let lensPages = 0;
 
 for (const locale of ['en', 'ru']) {
   for (const file of htmlFiles(path.join(DIST, locale, 'practice'))) {
@@ -46,13 +45,13 @@ for (const locale of ['en', 'ru']) {
       continue;
     }
 
-    if (addModuleScript(file, '/assets/practice-loop.js') || fs.readFileSync(file, 'utf8').includes('src="/assets/practice-loop.js"')) practicePages += 1;
+    if (file === path.join(DIST, locale, 'practice', 'index.html')) {
+      addModuleScript(file, '/assets/practice-loop.js');
+      practicePages += 1;
+    }
   }
-
-  const lens = path.join(DIST, locale, 'lens', 'index.html');
-  if (addModuleScript(lens, '/assets/lens-practice-bridge.js') || (fs.existsSync(lens) && fs.readFileSync(lens, 'utf8').includes('src="/assets/lens-practice-bridge.js"'))) lensPages += 1;
 }
 
-if (!practicePages) throw new Error('Active practice runtime was not attached to any non-pattern practice pages');
+if (practicePages !== 2) throw new Error('Both practice indexes must load the local review queue');
 if (!patternPages) throw new Error('Pattern reading assets were not attached to any pattern pages');
-console.log(`Active practice wired into ${practicePages} non-pattern practice pages; reading assets wired into ${patternPages} pattern pages; Lens bridge wired into ${lensPages} Pattern Lens pages.`);
+console.log(`Review queue wired into ${practicePages} practice indexes; reading assets wired into ${patternPages} pattern pages.`);

@@ -79,7 +79,7 @@ function patchResearch(locale, report) {
   const caveat = locale === "ru"
     ? "Это robustness regression, а не независимый тест эффективности обучения или статистическая оценка precision/recall. Кейсы специально проверяют generalisation, abstention и false positives."
     : "This is a robustness regression, not independent evidence of learning efficacy or a statistical precision/recall estimate. The cases deliberately probe generalisation, abstention and false positives.";
-  const block = `<section class="section-pad ruled" data-pattern-lens-hard-evaluation><p class="eyebrow">Pattern Lens · hard benchmark</p><h2>Generalisation and abstention</h2><p class="lede">${text}</p><p>${caveat}</p><p><a href="/data/pattern-lens-hard-evaluation.json">Machine-readable hard report →</a></p></section>`;
+  const block = `<section class="section-pad ruled" data-pattern-lens-hard-evaluation><p class="eyebrow">${locale === "ru" ? "Архив исследований" : "Research archive"}</p><h2>${locale === "ru" ? "Когда совпадения нет" : "When a sentence has no match"}</h2><p class="lede">${text}</p><p>${caveat}</p><p><a href="/data/pattern-lens-hard-evaluation.json">${locale === "ru" ? "Отчёт в формате JSON" : "Read the JSON report"} →</a></p></section>`;
   html = html.replace("</main>", `${block}</main>`);
   fs.writeFileSync(file, html);
 }

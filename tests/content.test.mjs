@@ -61,25 +61,35 @@ test("GitHub Pages artifact has a canonical hostname root and localized HTML", (
   assert.doesNotMatch(root, /location\.replace\(/);
   assert.doesNotMatch(root, /<meta http-equiv="refresh"/);
   assert.match(en, /<html lang="en">/);
-  assert.match(en, /<span>Learn<\/span><span>a language<\/span><span>through<\/span><mark>patterns\.<\/mark>/);
-  assert.match(en, /ANNOTATION STUDIO/);
-  assert.match(en, /class="studio-primary-action" data-product-entry="lens" href="\/en\/lens\/">Start with a real sentence/);
+  assert.match(en, /<h1 id="home-title">Learn a language with annotated sentences\.<\/h1>/);
+  assert.match(en, /class="studio-primary-action" data-product-entry="reading" href="\/en\/explore\/">Read annotated texts/);
   assert.match(en, /data-product-entry="library" href="\/en\/practice\/">Patterns<\/a>/);
   assert.doesNotMatch(en, /Open a topic set/);
   assert.doesNotMatch(en, /Разметить\./);
   assert.match(ru, /<html lang="ru">/);
-  assert.match(ru, /<span>Учите<\/span><span>язык<\/span><span>через<\/span><mark>паттерны\.<\/mark>/);
-  assert.match(ru, /СТУДИЯ РАЗМЕТКИ/);
-  assert.match(ru, /class="studio-primary-action" data-product-entry="lens" href="\/ru\/lens\/">Начать с реальной фразы/);
+  assert.match(ru, /<h1 id="home-title">Учите язык по текстам с разметкой\.<\/h1>/);
+  assert.match(ru, /class="studio-primary-action" data-product-entry="reading" href="\/ru\/explore\/">Читать тексты с разметкой/);
   assert.match(ru, /data-product-entry="library" href="\/ru\/practice\/">Паттерны<\/a>/);
   assert.doesNotMatch(ru, /Открыть тематический сет/);
   assert.doesNotMatch(ru, /<span>Mark\.<\/span>/);
   assert.ok(fs.existsSync(path.join(DIST, "en/lens/index.html")));
   assert.ok(fs.existsSync(path.join(DIST, "ru/lens/index.html")));
-  assert.match(en, /href="\/en\/lens\/"/);
-  assert.match(ru, /href="\/ru\/lens\/"/);
+  assert.match(en, /href="\/en\/explore\/"/);
+  assert.match(ru, /href="\/ru\/explore\/"/);
   assert.doesNotMatch(en, /https:\/\/play\.google\.com\/store\/apps/);
   assert.doesNotMatch(en, /https:\/\/apps\.apple\.com\/us\/app/);
+});
+
+test("localized homepage footers link directly to learning tools, research and contact", () => {
+  for (const [locale, contact] of [["en", "Contact"], ["ru", "Контакты"]]) {
+    const page = fs.readFileSync(path.join(DIST, locale, "index.html"), "utf8");
+    const footer = page.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/)?.[0];
+    assert.ok(footer, `missing ${locale} footer`);
+    for (const route of ["explore", "practice", "method", "research", "about", "legal/privacy", "legal/terms"]) {
+      assert.ok(footer.includes(`href="/${locale}/${route}/"`), `missing ${locale} footer link to ${route}`);
+    }
+    assert.ok(footer.includes(`href="/${locale}/contact/">${contact}</a>`));
+  }
 });
 
 test("primary navigation stays stable while About remains a secondary destination", () => {
@@ -91,21 +101,32 @@ test("primary navigation stays stable while About remains a secondary destinatio
     assert.doesNotMatch(header, /data-native-language-control/);
     assert.match(header, new RegExp(`href="/${locale}/practice/"`));
     assert.match(header, /class="locale-switch"/);
-    assert.match(page, new RegExp(`class="footer-links"[\\s\\S]*href="/${locale}/about/"`));
+    assert.match(primary, new RegExp(`href="/${locale}/research/"`));
+    const footer = page.match(/<footer\b[^>]*>[\s\S]*?<\/footer>/)?.[0];
+    for (const route of ["about", "ai", "ideas", "contact"]) {
+      assert.ok(footer?.includes(`href="/${locale}/${route}/"`), `missing secondary link to ${route}`);
+    }
     assert.match(page, /data-language-filter="en"/);
     assert.match(page, /data-language-filter="de"/);
   }
 });
 
-test("Pattern Lens keeps its interactive catalogue outside the initial document", () => {
-  const lens = fs.readFileSync(path.join(DIST, "en/lens/index.html"), "utf8");
-  const catalogue = fs.readFileSync(path.join(DIST, "data/pattern-lens-patterns.json"), "utf8");
-  assert.match(lens, /data-pattern-lens/);
-  assert.match(lens, /"locale":"en"/);
-  assert.doesNotMatch(lens, /"patterns":\[/);
-  assert.ok(Buffer.byteLength(lens) < 150_000, "Lens document should stay quick to parse");
-  assert.ok(Buffer.byteLength(catalogue) > 50_000, "the reviewed Lens preview catalogue remains available on demand");
-  assert.ok(Buffer.byteLength(catalogue) < 500_000, "the Lens preview catalogue must stay lightweight in a browser tab");
+test("old sentence-tool bookmarks lead to existing texts and custom annotation goes to the team", () => {
+  for (const locale of ["en", "ru"]) {
+    const read = (route) => fs.readFileSync(path.join(DIST, locale, route, "index.html"), "utf8");
+    const legacy = read("lens");
+    assert.ok(legacy.includes(`http-equiv="refresh" content="0;url=/${locale}/explore/"`));
+    assert.doesNotMatch(legacy, /<textarea|data-pattern-lens|pattern-lens-data/);
+    const library = read("explore");
+    assert.ok(library.includes(`href="/${locale}/contact/#annotation-request"`));
+    assert.equal((library.match(/class="shelf-excerpt|class="annotated-line shelf-excerpt/g) || []).length, 2);
+    assert.match(read("contact"), /id="annotation-request"[\s\S]*?href="mailto:/);
+    for (const route of ["", "explore", "practice", "method", "apps", "ai", "contact"]) {
+      const page = read(route);
+      assert.ok(!page.includes(`href="/${locale}/lens/"`), route);
+      assert.ok(page.slice(page.indexOf("<footer")).includes(`href="/${locale}/contact/#annotation-request"`), route);
+    }
+  }
 });
 
 test("localized route switch preserves path context", () => {
@@ -150,7 +171,7 @@ test("method routes keep the learning loop and annotation readable without JavaS
   assert.match(en, /publicly inspectable English–German library for learning and NLP analysis/);
   assert.match(en, /spaced repetition\?/);
   assert.match(en, /role="tooltip"/);
-  assert.match(en, /aria-describedby="method-tag-/);
+  assert.match(en, /aria-describedby="tag-rule-method-/);
   assert.match(ru, /Фраза → Метка → Структура → Паттерн → Вариация → Воспроизведение/);
   assert.match(ru, /Единая система разметки/);
   assert.match(ru, /Публично доступный для изучения корпус с функциональной разметкой на уровне слов/);
@@ -166,7 +187,7 @@ test("home pages make the unified annotation and pattern routes explicit", () =>
   assert.match(en, /href="\/en\/ai\/"/);
   assert.match(en, /href="\/en\/ideas\/"/);
   assert.match(en, /Propose an idea/);
-  assert.match(ru, /Изучать язык/);
+  assert.match(ru, /Читать тексты с разметкой/);
   assert.match(ru, /href="\/ru\/explore\/"/);
   assert.match(ru, /href="\/ru\/practice\/"/);
   assert.match(ru, /href="\/ru\/ai\/"/);
@@ -182,7 +203,9 @@ test("inline grammar tags keep a visible separator before their words", () => {
   const tags = [...dialogue.matchAll(/<button class="grammar-tag[\s\S]*?<\/button>([^<]*)/g)];
   assert.ok(tags.length > 20);
   for (const [, suffix] of tags) assert.match(suffix, /^&nbsp;/);
-  assert.match(method, /<\/button>&nbsp;I<\/span>/);
+  const methodTags = [...method.matchAll(/<button class="grammar-tag[\s\S]*?<\/button>([^<]*)<span class="annotated-word">/g)];
+  assert.ok(methodTags.length >= 8);
+  for (const [, suffix] of methodTags) assert.equal(suffix, "&nbsp;");
   assert.match(fs.readFileSync(path.join(ROOT, "public/assets/styles.css"), "utf8"), /\.annotated-token > \.grammar-tag[^\{]+\{ margin-inline-end: \.32rem; \}/);
 });
 
@@ -230,12 +253,12 @@ test("contact pages give learners and partners two direct, localized contact cha
 test("research programme publishes hypotheses, measures, evidence limits and reproducible assets", () => {
   const en = fs.readFileSync(path.join(DIST, "en/research/index.html"), "utf8");
   const ru = fs.readFileSync(path.join(DIST, "ru/research/index.html"), "utf8");
-  assert.match(en, /Measure the method, not just describe it\./);
+  assert.match(en, /What do readers notice\?/);
   assert.match(en, /Primary measure/);
   assert.match(en, /no efficacy claim made/);
   assert.match(en, /"@type":"ResearchProject"/);
   assert.match(en, /href="\/en\/ai\/"/);
-  assert.match(ru, /Измерять метод, а не только описывать его\./);
+  assert.match(ru, /Что замечает читатель\?/);
   assert.match(ru, /заявления об эффекте не сделаны/);
 });
 
@@ -277,7 +300,8 @@ test("canonical, hreflang and sitemap use the production Pages origin", () => {
   const sitemap = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
   assert.ok(sitemap.includes(patternUrl("en", "CLF041")));
   assert.match(sitemap, /https:\/\/metkagram\.github\.io\/en\/research\//);
-  assert.match(sitemap, /https:\/\/metkagram\.github\.io\/en\/lens\//);
+  assert.match(sitemap, /https:\/\/metkagram\.github\.io\/en\/explore\//);
+  assert.doesNotMatch(sitemap, /https:\/\/metkagram\.github\.io\/(en|ru)\/lens\//);
   assert.match(sitemap, /<loc>https:\/\/metkagram\.github\.io\/<\/loc>/);
   assert.ok(sitemap.includes(`<lastmod>${SITE_RELEASE_DATE}</lastmod>`));
 });
@@ -297,7 +321,7 @@ test("archived mobile app route points learners to the web product without activ
   const privacy = fs.readFileSync(path.join(DIST, "en/legal/privacy/index.html"), "utf8");
   const sitemap = fs.readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
   assert.match(apps, /The mobile app became a research stage/);
-  assert.match(apps, /href="\/en\/lens\/"/);
+  assert.match(apps, /href="\/en\/explore\/"/);
   assert.match(apps, /href="\/en\/practice\/"/);
   assert.doesNotMatch(apps, /https:\/\/play\.google\.com\/store\/apps/);
   assert.doesNotMatch(apps, /https:\/\/apps\.apple\.com\/us\/app/);
@@ -370,7 +394,7 @@ test("SEO inventory covers every generated indexable route", () => {
     assert.equal(new Set(localized.map((page) => page.title)).size, localized.length, `${language} SEO titles must be unique`);
     assert.equal(new Set(localized.map((page) => page.description)).size, localized.length, `${language} SEO descriptions must be unique`);
   }
-  for (const route of ["/en/", "/en/research/", "/en/data/", "/en/data/patterns/", "/en/support/", patternPath("en", "CLF041"), "/en/lens/"]) {
+  for (const route of ["/en/", "/en/research/", "/en/data/", "/en/data/patterns/", "/en/support/", patternPath("en", "CLF041"), "/en/explore/"]) {
     assert.ok(inventory.pages.some((page) => page.route === route), `SEO inventory missing ${route}`);
     assert.ok(sitemap.includes(`https://metkagram.github.io${route}`), `sitemap missing ${route}`);
   }
