@@ -6,85 +6,85 @@
       "id": "FUNOFR001",
       "group_id": "OFR",
       "set_id": "OFR",
-      "title_ru": "Я могу взять ответственность, если команде нужен ещё день для решения.",
-      "metaphor_ru": "Речевая задача: использовать функцию «предложения помощи» в живом контексте.",
+      "title_ru": "Предложить взять на себя ответственность при условии",
+      "metaphor_ru": "Take responsibility for и Verantwortung für etwas übernehmen обозначают готовность отвечать за задачу или результат. После английского for употребляется существительное или форма на -ing; после немецкого für — винительный падеж. Условие if/wenn обозначает, когда человек готов взять ответственность.",
       "langs": [
         {
           "lang": "en",
-          "formula": "I can take responsibility if [the team needs another day to decide].",
-          "example": "I can take responsibility if the team needs another day to decide.",
-          "translation": "Я могу взять ответственность, если команде нужен ещё день для решения.",
+          "formula": "[Subject] can / could / will take responsibility for [noun / verb-ing] if [condition].",
+          "example": "I can take responsibility for feeding the animals if you have to leave before dawn.",
+          "translation": "Я могу взять на себя кормление животных, если тебе нужно уехать до рассвета.",
           "examples": [
             {
-              "text": "**I can take responsibility if the team needs another day to decide.**",
-              "translation_ru": "Я могу взять ответственность, если команде нужен ещё день для решения."
+              "text": "**I can take responsibility for feeding the animals if you have to leave before dawn.**",
+              "translation_ru": "Я могу взять на себя кормление животных, если тебе нужно уехать до рассвета."
             },
             {
-              "text": "**I can take responsibility if the revised plan has not been shared yet.**",
-              "translation_ru": "Я могу взять ответственность, если обновлённым планом ещё не поделились."
+              "text": "**We could take responsibility for collecting the consent forms if the school provides a secure place to store them.**",
+              "translation_ru": "Мы могли бы взять на себя сбор согласий, если школа предоставит защищённое место для их хранения."
             },
             {
-              "text": "**I can take responsibility if we should compare the two options.**",
-              "translation_ru": "Я могу взять ответственность, если нам следует сравнить два варианта."
+              "text": "**I'll take responsibility for explaining the changes to the residents if you handle the written notices.**",
+              "translation_ru": "Я возьму на себя разъяснение изменений жильцам, если ты займёшься письменными уведомлениями."
             },
             {
-              "text": "**I can take responsibility if the client asked for more detail.**",
-              "translation_ru": "Я могу взять ответственность, если клиент попросил больше деталей."
+              "text": "**Could you take responsibility for the final safety check if I show you how the equipment works?**",
+              "translation_ru": "Можешь взять на себя заключительную проверку безопасности, если я покажу тебе, как работает оборудование?"
             },
             {
-              "text": "**I can take responsibility if the pilot may continue next month.**",
-              "translation_ru": "Я могу взять ответственность, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**My sister can take responsibility for arranging transport if everyone confirms their arrival time.**",
+              "translation_ru": "Моя сестра может взять на себя организацию транспорта, если все подтвердят время прибытия."
             },
             {
-              "text": "**I can take responsibility if the data need another check.**",
-              "translation_ru": "Я могу взять ответственность, если данные нужно проверить ещё раз."
+              "text": "**I'll take responsibility for correcting the published figures if we establish that the original calculation was wrong.**",
+              "translation_ru": "Я возьму на себя исправление опубликованных цифр, если мы установим, что исходный расчёт был ошибочным."
             },
             {
-              "text": "**I can take responsibility if the meeting was moved.**",
-              "translation_ru": "Я могу взять ответственность, если встречу перенесли."
+              "text": "**We can't take responsibility for maintaining the website if we have no access to the source files.**",
+              "translation_ru": "Мы не можем взять на себя ответственность за сопровождение сайта, если у нас нет доступа к исходным файлам."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Ich kann die Verantwortung übernehmen, wenn [das Team einen weiteren Tag für die Entscheidung braucht].",
-          "example": "Ich kann die Verantwortung übernehmen, wenn das Team einen weiteren Tag für die Entscheidung braucht.",
-          "translation": "Я могу взять ответственность, если команде нужен ещё день для решения.",
+          "formula": "[Subjekt] kann / könnte / wird die Verantwortung für [Akkusativ] übernehmen, wenn [Bedingung].",
+          "example": "Ich kann die Verantwortung für die Schlüsselübergabe übernehmen, wenn du am Freitag arbeiten musst.",
+          "translation": "Я могу взять на себя передачу ключей, если тебе нужно работать в пятницу.",
           "examples": [
             {
-              "text": "**Ich kann die Verantwortung übernehmen, wenn das Team einen weiteren Tag für die Entscheidung braucht.**",
-              "translation_ru": "Я могу взять ответственность, если команде нужен ещё день для решения."
+              "text": "**Ich kann die Verantwortung für die Schlüsselübergabe übernehmen, wenn du am Freitag arbeiten musst.**",
+              "translation_ru": "Я могу взять на себя передачу ключей, если тебе нужно работать в пятницу."
             },
             {
-              "text": "**Ich kann die Verantwortung übernehmen, wenn der überarbeitete Plan noch nicht geteilt wurde.**",
-              "translation_ru": "Я могу взять ответственность, если обновлённым планом ещё не поделились."
+              "text": "**Wir könnten die Verantwortung für die Betreuung der Gastschüler übernehmen, wenn uns die Schule einen Raum zur Verfügung stellt.**",
+              "translation_ru": "Мы могли бы взять на себя заботу о приехавших по обмену школьниках, если школа предоставит нам помещение."
             },
             {
-              "text": "**Ich kann die Verantwortung übernehmen, wenn wir die beiden Optionen vergleichen sollten.**",
-              "translation_ru": "Я могу взять ответственность, если нам следует сравнить два варианта."
+              "text": "**Ich werde die Verantwortung für die Datensicherung übernehmen, wenn mir der Administrator die nötigen Rechte einräumt.**",
+              "translation_ru": "Я возьму на себя резервное копирование данных, если администратор предоставит мне необходимые права."
             },
             {
-              "text": "**Ich kann die Verantwortung übernehmen, wenn der Kunde um mehr Details gebeten hat.**",
-              "translation_ru": "Я могу взять ответственность, если клиент попросил больше деталей."
+              "text": "**Kannst du die Verantwortung für die Versorgung der Pflanzen übernehmen, wenn wir länger verreisen?**",
+              "translation_ru": "Можешь взять на себя уход за растениями, если мы уедем надолго?"
             },
             {
-              "text": "**Ich kann die Verantwortung übernehmen, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann.**",
-              "translation_ru": "Я могу взять ответственность, если пилотный проект может продолжиться в следующем месяце."
+              "text": "**Meine Kollegin könnte die Verantwortung für die Auswertung der Interviews übernehmen, wenn jemand anderes die Aufnahmen transkribiert.**",
+              "translation_ru": "Моя коллега могла бы взять на себя анализ интервью, если кто-нибудь другой расшифрует записи."
             },
             {
-              "text": "**Ich kann die Verantwortung übernehmen, wenn die Daten noch einmal geprüft werden müssen.**",
-              "translation_ru": "Я могу взять ответственность, если данные нужно проверить ещё раз."
+              "text": "**Ich übernehme gern die Verantwortung für die Rückgabe der geliehenen Geräte, wenn du mir eine vollständige Liste gibst.**",
+              "translation_ru": "Я охотно возьму на себя возврат одолженного оборудования, если ты дашь мне полный список."
             },
             {
-              "text": "**Ich kann die Verantwortung übernehmen, wenn die Sitzung verschoben wurde.**",
-              "translation_ru": "Я могу взять ответственность, если встречу перенесли."
+              "text": "**Wir können die Verantwortung für den Aufbau der Bühne nicht übernehmen, wenn uns geeignetes Werkzeug fehlt.**",
+              "translation_ru": "Мы не можем взять на себя ответственность за монтаж сцены, если у нас нет подходящих инструментов."
             }
           ]
         }
       ],
       "formulas": [
-        "I can take responsibility if [the team needs another day to decide].",
-        "Ich kann die Verantwortung übernehmen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]."
+        "[Subject] can / could / will take responsibility for [noun / verb-ing] if [condition].",
+        "[Subjekt] kann / könnte / wird die Verantwortung für [Akkusativ] übernehmen, wenn [Bedingung]."
       ],
       "gen": {
         "status": "curated",

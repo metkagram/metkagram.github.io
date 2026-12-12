@@ -101,85 +101,85 @@
       "id": "QSTQNEG011",
       "group_id": "QNEG",
       "set_id": "QNEG",
-      "title_ru": "Разве не вероятно, что команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Разве не вероятно, что команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Предложить вероятное объяснение отрицательным вопросом",
+      "metaphor_ru": "Отрицательный вопрос Isn't it likely that или Ist es nicht wahrscheinlich, dass предлагает собеседнику согласиться с вероятностным выводом. Это не нейтральный запрос: формулировка подталкивает к согласию, но не доказывает гипотезу.",
       "langs": [
         {
           "lang": "en",
-          "formula": "Isn't it likely that [the team needs another day to decide]?",
-          "example": "Isn't it likely that the team needs another day to decide?",
-          "translation": "Разве не вероятно, что команде нужен ещё день для решения?",
+          "formula": "Isn't it likely that [clause]? / Isn't [subject] likely to [verb]?",
+          "example": "Isn't it likely that the queue will get shorter once the second counter opens?",
+          "translation": "Разве очередь, скорее всего, не станет меньше, когда откроется второе окно?",
           "examples": [
             {
-              "text": "**Isn't it likely that the team needs another day to decide?**",
-              "translation_ru": "Разве не вероятно, что команде нужен ещё день для решения?"
+              "text": "**Isn't it likely that the queue will get shorter once the second counter opens?**",
+              "translation_ru": "Разве очередь, скорее всего, не станет меньше, когда откроется второе окно?"
             },
             {
-              "text": "**Isn't it likely that the revised plan has not been shared yet?**",
-              "translation_ru": "Разве не вероятно, что обновлённым планом ещё не поделились?"
+              "text": "**Isn't the fabric likely to shrink if you wash it at sixty degrees?**",
+              "translation_ru": "Разве ткань не может с большой вероятностью сесть при стирке при шестидесяти градусах?"
             },
             {
-              "text": "**Isn't it likely that we should compare the two options?**",
-              "translation_ru": "Разве не вероятно, что нам следует сравнить два варианта?"
+              "text": "**Isn't it likely that some respondents misunderstood the wording of the survey?**",
+              "translation_ru": "Разве не вероятно, что некоторые участники опроса неправильно поняли формулировку?"
             },
             {
-              "text": "**Isn't it likely that the client asked for more detail?**",
-              "translation_ru": "Разве не вероятно, что клиент попросил больше деталей?"
+              "text": "**Isn't it likely that she turned down the invitation because she needed some time alone?**",
+              "translation_ru": "Разве не вероятно, что она отказалась от приглашения, потому что хотела побыть одна?"
             },
             {
-              "text": "**Isn't it likely that the pilot may continue next month?**",
-              "translation_ru": "Разве не вероятно, что пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Isn't the old cable likely to be the source of the intermittent connection?**",
+              "translation_ru": "Разве не вероятно, что перебои связи вызваны старым кабелем?"
             },
             {
-              "text": "**Isn't it likely that the data need another check?**",
-              "translation_ru": "Разве не вероятно, что данные нужно проверить ещё раз?"
+              "text": "**Isn't it likely that demand for evening classes will increase after the summer holidays?**",
+              "translation_ru": "Разве не вероятно, что после летних каникул спрос на вечерние занятия вырастет?"
             },
             {
-              "text": "**Isn't it likely that the meeting was moved?**",
-              "translation_ru": "Разве не вероятно, что встречу перенесли?"
+              "text": "**Isn't it likely that the discrepancy arose when the measurements were rounded?**",
+              "translation_ru": "Разве не вероятно, что расхождение возникло при округлении результатов измерений?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Ist es nicht wahrscheinlich, dass [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Ist es nicht wahrscheinlich, dass das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Разве не вероятно, что команде нужен ещё день для решения?",
+          "formula": "Ist es nicht wahrscheinlich, dass [Nebensatz]? / Wird [Subjekt] nicht wahrscheinlich [Infinitiv]?",
+          "example": "Ist es nicht wahrscheinlich, dass die Blumen bei dieser Hitze schneller welken?",
+          "translation": "Разве не вероятно, что в такую жару цветы завянут быстрее?",
           "examples": [
             {
-              "text": "**Ist es nicht wahrscheinlich, dass das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Разве не вероятно, что команде нужен ещё день для решения?"
+              "text": "**Ist es nicht wahrscheinlich, dass die Blumen bei dieser Hitze schneller welken?**",
+              "translation_ru": "Разве не вероятно, что в такую жару цветы завянут быстрее?"
             },
             {
-              "text": "**Ist es nicht wahrscheinlich, dass der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Разве не вероятно, что обновлённым планом ещё не поделились?"
+              "text": "**Ist es nicht wahrscheinlich, dass er die Bemerkung als Vorwurf aufgefasst hat?**",
+              "translation_ru": "Разве не вероятно, что он воспринял замечание как упрёк?"
             },
             {
-              "text": "**Ist es nicht wahrscheinlich, dass wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Разве не вероятно, что нам следует сравнить два варианта?"
+              "text": "**Ist es nicht wahrscheinlich, dass sich der Verkehr nach der Sperrung auf die Nebenstraßen verlagert?**",
+              "translation_ru": "Разве не вероятно, что после перекрытия движение переместится на соседние улицы?"
             },
             {
-              "text": "**Ist es nicht wahrscheinlich, dass der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Разве не вероятно, что клиент попросил больше деталей?"
+              "text": "**Ist es nicht wahrscheinlich, dass die Teilnehmer bei einer anonymen Befragung offener antworten?**",
+              "translation_ru": "Разве не вероятно, что при анонимном опросе участники будут отвечать откровеннее?"
             },
             {
-              "text": "**Ist es nicht wahrscheinlich, dass das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Разве не вероятно, что пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Ist es nicht wahrscheinlich, dass der Fehler erst unter hoher Last auftritt?**",
+              "translation_ru": "Разве не вероятно, что ошибка возникает только при высокой нагрузке?"
             },
             {
-              "text": "**Ist es nicht wahrscheinlich, dass die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Разве не вероятно, что данные нужно проверить ещё раз?"
+              "text": "**Ist es nicht wahrscheinlich, dass die Katze wegen des Baulärms nicht nach Hause kommt?**",
+              "translation_ru": "Разве не вероятно, что кошка не возвращается домой из-за строительного шума?"
             },
             {
-              "text": "**Ist es nicht wahrscheinlich, dass die Sitzung verschoben wurde?**",
-              "translation_ru": "Разве не вероятно, что встречу перенесли?"
+              "text": "**Ist es nicht wahrscheinlich, dass sich die Aussprache durch regelmäßiges Nachsprechen verbessert?**",
+              "translation_ru": "Разве не вероятно, что произношение улучшится, если регулярно повторять услышанное?"
             }
           ]
         }
       ],
       "formulas": [
-        "Isn't it likely that [the team needs another day to decide]?",
-        "Ist es nicht wahrscheinlich, dass [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "Isn't it likely that [clause]? / Isn't [subject] likely to [verb]?",
+        "Ist es nicht wahrscheinlich, dass [Nebensatz]? / Wird [Subjekt] nicht wahrscheinlich [Infinitiv]?"
       ],
       "gen": {
         "status": "curated",

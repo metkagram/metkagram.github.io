@@ -291,85 +291,85 @@
       "id": "QSTQREP031",
       "group_id": "QREP",
       "set_id": "QREP",
-      "title_ru": "Что, согласно отчёту, должно произойти, если команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Что, согласно отчёту, должно произойти, если команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Уточнить, что предписывает источник при определённом условии",
+      "metaphor_ru": "According to и laut указывают на источник, а if и wenn задают условие. Вопрос с should или sollen выясняет предусмотренное действие, а не обязательно выражает личное мнение говорящего.",
       "langs": [
         {
           "lang": "en",
-          "formula": "What should happen according to the report if [the team needs another day to decide]?",
-          "example": "What should happen according to the report if the team needs another day to decide?",
-          "translation": "Что, согласно отчёту, должно произойти, если команде нужен ещё день для решения?",
+          "formula": "What should [subject] do / what should happen, according to [source], if [condition]?",
+          "example": "According to the handbook, what should volunteers do if a visitor loses a child?",
+          "translation": "Что, согласно инструкции, должны делать волонтёры, если посетитель потеряет ребёнка?",
           "examples": [
             {
-              "text": "**What should happen according to the report if the team needs another day to decide?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если команде нужен ещё день для решения?"
+              "text": "**According to the handbook, what should volunteers do if a visitor loses a child?**",
+              "translation_ru": "Что, согласно инструкции, должны делать волонтёры, если посетитель потеряет ребёнка?"
             },
             {
-              "text": "**What should happen according to the report if the revised plan has not been shared yet?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если обновлённым планом ещё не поделились?"
+              "text": "**What should happen to the samples, according to the protocol, if the refrigerator breaks down?**",
+              "translation_ru": "Что, согласно протоколу, нужно сделать с образцами, если сломается холодильник?"
             },
             {
-              "text": "**What should happen according to the report if we should compare the two options?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если нам следует сравнить два варианта?"
+              "text": "**According to your lease, what should you do if you discover mould behind a cupboard?**",
+              "translation_ru": "Что ты должен сделать по условиям договора аренды, если обнаружишь плесень за шкафом?"
             },
             {
-              "text": "**What should happen according to the report if the client asked for more detail?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если клиент попросил больше деталей?"
+              "text": "**What should teachers do, according to the guidelines, if a pupil refuses to be photographed?**",
+              "translation_ru": "Что учителя должны делать по правилам, если ученик отказывается фотографироваться?"
             },
             {
-              "text": "**What should happen according to the report if the pilot may continue next month?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**According to the recovery plan, what should happen if the backup cannot be restored?**",
+              "translation_ru": "Что должно произойти согласно плану восстановления, если резервную копию не удастся восстановить?"
             },
             {
-              "text": "**What should happen according to the report if the data need another check?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если данные нужно проверить ещё раз?"
+              "text": "**What should I do, according to the instructions, if a parcel arrives with a broken seal?**",
+              "translation_ru": "Что мне делать по инструкции, если посылка придёт с повреждённой пломбой?"
             },
             {
-              "text": "**What should happen according to the report if the meeting was moved?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если встречу перенесли?"
+              "text": "**According to the agreement, what should the two parties do if mediation fails?**",
+              "translation_ru": "Что должны делать обе стороны по соглашению, если посредничество не приведёт к результату?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Was sollte laut Bericht geschehen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Was sollte laut Bericht geschehen, wenn das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Что, согласно отчёту, должно произойти, если команде нужен ещё день для решения?",
+          "formula": "Was soll(en) [Subjekt] laut [Quelle] tun / Was soll laut [Quelle] geschehen, wenn [Bedingung]?",
+          "example": "Was sollen die Fahrgäste laut Durchsage tun, wenn sie ihren Anschlusszug verpassen?",
+          "translation": "Что, согласно объявлению, должны делать пассажиры, если опоздают на поезд с пересадкой?",
           "examples": [
             {
-              "text": "**Was sollte laut Bericht geschehen, wenn das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если команде нужен ещё день для решения?"
+              "text": "**Was sollen die Fahrgäste laut Durchsage tun, wenn sie ihren Anschlusszug verpassen?**",
+              "translation_ru": "Что, согласно объявлению, должны делать пассажиры, если опоздают на поезд с пересадкой?"
             },
             {
-              "text": "**Was sollte laut Bericht geschehen, wenn der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если обновлённым планом ещё не поделились?"
+              "text": "**Was soll laut Hausordnung geschehen, wenn jemand den Fluchtweg verstellt?**",
+              "translation_ru": "Что, согласно правилам дома, следует предпринять, если кто-то загородит эвакуационный выход?"
             },
             {
-              "text": "**Was sollte laut Bericht geschehen, wenn wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если нам следует сравнить два варианта?"
+              "text": "**Was soll ich laut Bedienungsanleitung tun, wenn die Kontrollleuchte dauerhaft blinkt?**",
+              "translation_ru": "Что мне делать по инструкции, если индикатор постоянно мигает?"
             },
             {
-              "text": "**Was sollte laut Bericht geschehen, wenn der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если клиент попросил больше деталей?"
+              "text": "**Was sollen die Prüfenden laut Richtlinie tun, wenn eine Kandidatin plötzlich erkrankt?**",
+              "translation_ru": "Что должны делать экзаменаторы согласно правилам, если участница экзамена внезапно заболеет?"
             },
             {
-              "text": "**Was sollte laut Bericht geschehen, wenn das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Was soll laut Ablaufplan geschehen, wenn die Internetverbindung während der Abstimmung abbricht?**",
+              "translation_ru": "Что, согласно плану, следует предпринять, если во время голосования оборвётся интернет-соединение?"
             },
             {
-              "text": "**Was sollte laut Bericht geschehen, wenn die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если данные нужно проверить ещё раз?"
+              "text": "**Was sollen Eltern laut Merkblatt tun, wenn sich ihre Kontaktdaten ändern?**",
+              "translation_ru": "Что должны делать родители согласно памятке, если изменятся их контактные данные?"
             },
             {
-              "text": "**Was sollte laut Bericht geschehen, wenn die Sitzung verschoben wurde?**",
-              "translation_ru": "Что, согласно отчёту, должно произойти, если встречу перенесли?"
+              "text": "**Was soll die Werkstatt laut Vertrag tun, wenn sich der Fehler trotz Reparatur erneut zeigt?**",
+              "translation_ru": "Что должна сделать мастерская по договору, если неисправность возникнет снова, несмотря на ремонт?"
             }
           ]
         }
       ],
       "formulas": [
-        "What should happen according to the report if [the team needs another day to decide]?",
-        "Was sollte laut Bericht geschehen, wenn [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "What should [subject] do / what should happen, according to [source], if [condition]?",
+        "Was soll(en) [Subjekt] laut [Quelle] tun / Was soll laut [Quelle] geschehen, wenn [Bedingung]?"
       ],
       "gen": {
         "status": "curated",

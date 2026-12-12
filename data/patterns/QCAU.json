@@ -6,85 +6,85 @@
       "id": "QSTQCAU001",
       "group_id": "QCAU",
       "set_id": "QCAU",
-      "title_ru": "Что объясняет, почему команде нужен ещё день для решения?",
-      "metaphor_ru": "Речевая задача: задать вопрос «Что объясняет, почему команде нужен ещё день для решения» в подходящей ситуации.",
+      "title_ru": "Выяснить, чем объясняется наблюдаемый факт",
+      "metaphor_ru": "Вопрос What explains why вводит поиск причины уже известного явления. В английском после why сохраняется порядок слов утверждения; в немецком после warum сказуемое уходит в конец. Не путайте поиск объяснения с вопросом о последствиях.",
       "langs": [
         {
           "lang": "en",
-          "formula": "What explains why [the team needs another day to decide]?",
-          "example": "What explains why the team needs another day to decide?",
-          "translation": "Что объясняет, почему команде нужен ещё день для решения?",
+          "formula": "What explains why [subject + verb + ...]?",
+          "example": "What explains why some learners can understand a podcast but struggle to retell it?",
+          "translation": "Чем объясняется то, что некоторые учащиеся понимают подкаст, но с трудом его пересказывают?",
           "examples": [
             {
-              "text": "**What explains why the team needs another day to decide?**",
-              "translation_ru": "Что объясняет, почему команде нужен ещё день для решения?"
+              "text": "**What explains why some learners can understand a podcast but struggle to retell it?**",
+              "translation_ru": "Чем объясняется то, что некоторые учащиеся понимают подкаст, но с трудом его пересказывают?"
             },
             {
-              "text": "**What explains why the revised plan has not been shared yet?**",
-              "translation_ru": "Что объясняет, почему обновлённым планом ещё не поделились?"
+              "text": "**What might explain why the bread rises unevenly in this oven?**",
+              "translation_ru": "Чем можно объяснить то, что хлеб в этой духовке поднимается неравномерно?"
             },
             {
-              "text": "**What explains why we should compare the two options?**",
-              "translation_ru": "Что объясняет, почему нам следует сравнить два варианта?"
+              "text": "**What best explains why turnout fell despite the extended opening hours?**",
+              "translation_ru": "Чем лучше всего объяснить снижение явки, несмотря на продлённые часы работы?"
             },
             {
-              "text": "**What explains why the client asked for more detail?**",
-              "translation_ru": "Что объясняет, почему клиент попросил больше деталей?"
+              "text": "**Could humidity explain why the wooden door no longer shuts properly?**",
+              "translation_ru": "Может ли влажность объяснить, почему деревянная дверь перестала нормально закрываться?"
             },
             {
-              "text": "**What explains why the pilot may continue next month?**",
-              "translation_ru": "Что объясняет, почему пилотный проект может продолжиться в следующем месяце?"
+              "text": "**What explains why her account was locked although she entered the correct password?**",
+              "translation_ru": "Чем объясняется блокировка её учётной записи, хотя она ввела правильный пароль?"
             },
             {
-              "text": "**What explains why the data need another check?**",
-              "translation_ru": "Что объясняет, почему данные нужно проверить ещё раз?"
+              "text": "**What else could explain why he stopped responding to invitations?**",
+              "translation_ru": "Чем ещё можно объяснить то, что он перестал отвечать на приглашения?"
             },
             {
-              "text": "**What explains why the meeting was moved?**",
-              "translation_ru": "Что объясняет, почему встречу перенесли?"
+              "text": "**Does the lack of shade explain why this playground is deserted at noon?**",
+              "translation_ru": "Объясняет ли отсутствие тени, почему в полдень эта площадка пустует?"
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Was erklärt, warum [das Team einen weiteren Tag für die Entscheidung braucht]?",
-          "example": "Was erklärt, warum das Team einen weiteren Tag für die Entscheidung braucht?",
-          "translation": "Что объясняет, почему команде нужен ещё день для решения?",
+          "formula": "Was erklärt, warum [Nebensatz mit Verb am Ende]?",
+          "example": "Was erklärt, warum manche Kinder beim Vorlesen stocken, obwohl sie den Text verstehen?",
+          "translation": "Чем объясняется то, что некоторые дети запинаются при чтении вслух, хотя понимают текст?",
           "examples": [
             {
-              "text": "**Was erklärt, warum das Team einen weiteren Tag für die Entscheidung braucht?**",
-              "translation_ru": "Что объясняет, почему команде нужен ещё день для решения?"
+              "text": "**Was erklärt, warum manche Kinder beim Vorlesen stocken, obwohl sie den Text verstehen?**",
+              "translation_ru": "Чем объясняется то, что некоторые дети запинаются при чтении вслух, хотя понимают текст?"
             },
             {
-              "text": "**Was erklärt, warum der überarbeitete Plan noch nicht geteilt wurde?**",
-              "translation_ru": "Что объясняет, почему обновлённым планом ещё не поделились?"
+              "text": "**Was könnte erklären, warum der Akku im Flugmodus so schnell leer wird?**",
+              "translation_ru": "Чем можно объяснить, почему аккумулятор так быстро разряжается в авиарежиме?"
             },
             {
-              "text": "**Was erklärt, warum wir die beiden Optionen vergleichen sollten?**",
-              "translation_ru": "Что объясняет, почему нам следует сравнить два варианта?"
+              "text": "**Erklärt der starke Wind, warum die Fähre heute nicht ablegt?**",
+              "translation_ru": "Объясняет ли сильный ветер, почему сегодня не отправляется паром?"
             },
             {
-              "text": "**Was erklärt, warum der Kunde um mehr Details gebeten hat?**",
-              "translation_ru": "Что объясняет, почему клиент попросил больше деталей?"
+              "text": "**Was erklärt, warum sich in diesem Viertel immer weniger Menschen ehrenamtlich engagieren?**",
+              "translation_ru": "Чем объясняется то, что в этом районе всё меньше людей занимаются волонтёрством?"
             },
             {
-              "text": "**Was erklärt, warum das Pilotprojekt im nächsten Monat weiterlaufen kann?**",
-              "translation_ru": "Что объясняет, почему пилотный проект может продолжиться в следующем месяце?"
+              "text": "**Könnte die schlechte Akustik erklären, warum die Zuhörer ständig nachfragen mussten?**",
+              "translation_ru": "Может ли плохая акустика объяснить, почему слушателям постоянно приходилось переспрашивать?"
             },
             {
-              "text": "**Was erklärt, warum die Daten noch einmal geprüft werden müssen?**",
-              "translation_ru": "Что объясняет, почему данные нужно проверить ещё раз?"
+              "text": "**Was könnte sonst noch erklären, warum sie das Angebot ausgeschlagen hat?**",
+              "translation_ru": "Чем ещё можно объяснить, почему она отклонила предложение?"
             },
             {
-              "text": "**Was erklärt, warum die Sitzung verschoben wurde?**",
-              "translation_ru": "Что объясняет, почему встречу перенесли?"
+              "text": "**Erklärt die ungewohnte Umgebung, warum der Hund nachts kaum zur Ruhe kommt?**",
+              "translation_ru": "Объясняет ли непривычная обстановка, почему собака ночью почти не может успокоиться?"
             }
           ]
         }
       ],
       "formulas": [
-        "What explains why [the team needs another day to decide]?",
-        "Was erklärt, warum [das Team einen weiteren Tag für die Entscheidung braucht]?"
+        "What explains why [subject + verb + ...]?",
+        "Was erklärt, warum [Nebensatz mit Verb am Ende]?"
       ],
       "gen": {
         "status": "curated",
