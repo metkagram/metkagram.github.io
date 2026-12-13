@@ -135,6 +135,7 @@ export function studyPage(locale, lessons, content) {
       </div>
     </header>
     ${studyTools(ru, locale)}
+    <p class="study-loading" role="status">${ru ? "Загружаем план…" : "Loading your plan…"}</p>
     <script type="application/json" id="study-index">${JSON.stringify(readingIndex(content, locale)).replaceAll("<", "\\u003c")}</script>
     <noscript><p>${ru ? "Для записи прогресса включите JavaScript. Можно заниматься по списку ниже." : "Enable JavaScript to track progress or work through the lessons below."}</p></noscript>
     <div class="study-body">
@@ -171,7 +172,7 @@ export function studyPage(locale, lessons, content) {
         </details>
       </aside>
     </div>
-  </section><script type="module" src="/assets/study.js"></script>`;
+  </section>`;
   return layout({ locale, pathname: `/${locale}/study/`, title: title + (ru ? " — английский и немецкий" : " — English and German") + " | Metkagram", description, body, bodyClass: "study-page" });
 }
 

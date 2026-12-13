@@ -9,6 +9,8 @@ test("read, produce, compare, and retrieve a different situation when due", asyn
   await page.goto("/ru/");
   await page.locator("main .study-entry").click();
   const active = page.locator("[data-lesson]:visible");
+  await expect(page.locator(".study-tools")).toBeVisible();
+  await expect(active).toHaveCount(1);
   await expect(active).toHaveId("try-a-change");
   const tag = active.locator("[data-tag-trigger]").first();
   await tag.click();
@@ -44,6 +46,8 @@ test("the reader and lesson share a source, study language stays independent of 
   await page.goto("/en/explore/");
   await page.locator('a[href="/en/study/#de"]').click();
   const active = page.locator("[data-lesson]:visible");
+  await expect(page.locator(".study-tools")).toBeVisible();
+  await expect(active).toHaveCount(1);
   await expect(active).toHaveId("take-care");
   await active.locator(".study-source").click();
   await expect(page.locator(".reader-sentence:target")).toContainText("Catering");
@@ -127,4 +131,34 @@ test("goal, saved lesson and recall step survive leaving the study area", async 
   await page.locator("[data-language-choice=en]").click();
   await expect(page.locator("[data-goal]")).toHaveValue("3");
   await expect(page.locator("[data-open-saved]")).toContainText("0");
+});
+
+test("a slow connection hides the full answer list until one task is ready", async ({ page }) => {
+  let release;
+  const ready = new Promise(resolve => { release = resolve; });
+  await page.route("**/assets/study.js", async route => {
+    await ready;
+    await route.continue();
+  });
+  await page.goto("/en/study/", { waitUntil: "commit" });
+  try {
+    await expect(page.locator(".study-loading")).toBeVisible();
+    await expect(page.locator("[data-lesson]:visible")).toHaveCount(0);
+  } finally {
+    release();
+  }
+  await expect(page.locator(".study-tools")).toBeVisible();
+  await expect(page.locator("[data-lesson]:visible")).toHaveCount(1);
+  const tag = page.locator("[data-lesson]:visible [data-tag-trigger]").first();
+  await tag.click();
+  await expect(tag.getByRole("tooltip")).toBeInViewport();
+});
+
+test("the library of lessons is still readable without JavaScript", async ({ browser, baseURL }) => {
+  const page = await browser.newPage({ baseURL, javaScriptEnabled: false });
+  await page.goto("/en/study/");
+  await expect(page.locator(".study-loading")).toBeHidden();
+  await expect(page.locator("#take-care")).toBeVisible();
+  await expect(page.locator("#take-care .study-source")).toHaveAttribute("href", /german\/dialogues\/.+\/#sentence-5/);
+  await page.close();
 });

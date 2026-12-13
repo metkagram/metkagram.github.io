@@ -132,3 +132,15 @@
   .study [data-reading] .study-source { order: 2; }
   .study [data-reading] .save-lesson { order: 3; }
 }
+
+/* Avoid showing all answers while modules load. If they fail, restore
+   the static reading experience. No delay when JavaScript is disabled. */
+.study-loading { display: none; }
+@media (scripting: enabled) {
+  .study-tools[hidden] + .study-loading {
+    display: block; margin-top: 2rem; color: var(--muted);
+    animation: study-wait 6s step-start reverse forwards;
+  }
+  .study-tools[hidden] ~ .study-body { animation: study-wait 6s step-end; }
+  @keyframes study-wait { from { visibility: hidden; } to { visibility: visible; } }
+}

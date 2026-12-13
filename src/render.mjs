@@ -281,7 +281,7 @@ export function layout({ locale = "en", pathname, title, description, body, type
   <script src="/assets/pwa-register.js" defer></script>
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="stylesheet" href="/assets/styles.css">
-  ${bodyClass === "study-page" ? '<link rel="stylesheet" href="/assets/study.css">' : ""}
+  ${bodyClass === "study-page" ? '<link rel="stylesheet" href="/assets/study.css"><link rel="modulepreload" href="/assets/study.js">' : ""}
   <meta name="metkagram-sync-endpoint" content="https://metalhatscats.com/api/metkax/srs">
   ${[metkagramEntityGraph(), pageEntity, ...connectedStructuredData].map(jsonLd).join("\n")}
 </head>
@@ -291,6 +291,7 @@ export function layout({ locale = "en", pathname, title, description, body, type
   ${pageActions}
   ${root ? "" : footer(locale)}
   <script type="module" src="/assets/app.js"></script>
+  ${bodyClass === "study-page" ? '<script type="module" src="/assets/study.js"></script>' : ""}
 </body>
 </html>`;
 }
