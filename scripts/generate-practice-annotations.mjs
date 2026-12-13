@@ -1,9 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
+import { isDeepStrictEqual } from "node:util";
 import zlib from "node:zlib";
-import { ANNOTATION_SCHEMA_VERSION, validateAnnotation } from "../src/annotation-schema.mjs";
+import { ANNOTATION_SCHEMA_VERSION } from "../src/annotation-schema.mjs";
 import { loadContent } from "../src/content.mjs";
-import { practiceAnnotationWork, showcaseAnnotationWork } from "../src/annotation-corpus.mjs";
+import { practiceAnnotationWork, showcaseAnnotationWork, validateGeneratedAnnotation } from "../src/annotation-corpus.mjs";
 import { applyReadingEdits } from "./reading-edits.mjs";
 import { targetMeta } from "../src/i18n.mjs";
 
@@ -29,14 +30,20 @@ for (let start = 0; start < work.length; start += 128) {
     const source = batch[index];
     if (record.text !== source.text || record.inline_text !== source.text || record.language !== source.language) throw new Error(`${source.key}: source mismatch`);
     if (source.annotation_id) applyReadingEdits(record);
-    const errors = validateAnnotation(record);
-    if (errors.length) throw new Error(`${source.key}: ${errors.join(', ')}`);
     record.source = { dataset: source.pattern_id ? "advanced-patterns" : "public-showcase", set_id: source.set_id || null, pattern_example_id: source.pattern_id ? source.key : null, source_hash: source.source_hash };
+    const errors = validateGeneratedAnnotation(record, source, health);
+    if (errors.length) throw new Error(`${source.key}: ${errors.join(', ')}`);
     if (items[source.key]) throw new Error(`Duplicate ${source.key}`);
     items[source.key] = record;
     for (const reason of record.emphasis.review) review.push({ key: source.key, language: source.language, text: source.text, formula: source.formula, reason });
   }
   console.log(`Annotated ${Math.min(start + 128, work.length)}/${work.length}`);
+}
+// A full transformer run takes minutes. Never attach the old analysis to an
+// example or formula that changed while the batches were being parsed.
+const current = loadContent();
+if (!isDeepStrictEqual(work, [...practiceAnnotationWork(current), ...showcaseAnnotationWork(current)])) {
+  throw new Error("Source sentences or formulas changed during parsing. Run the refresh again.");
 }
 const payload = { schema_version: ANNOTATION_SCHEMA_VERSION, generated_at: new Date().toISOString(), generator: "local-spacy-dependency", spacy_version: health.spacy_version, heuristics_version: health.heuristics_version, models: health.models, count: practice.length, items: Object.fromEntries(practice.map(s => [s.key, items[s.key]])) };
 // Prepare every output before replacing any source artifact.

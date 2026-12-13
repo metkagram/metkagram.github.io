@@ -5,7 +5,7 @@ import { ATTRIBUTION, getDatasetVersion, getReleaseDate } from "./provenance.mjs
 import { citationFormats, corpusLanguages } from "./release.mjs";
 import { SITE_RELEASE_DATE, SITE_URL } from "./site.mjs";
 import { patternPath, studySetPath } from "./seo-slugs.mjs";
-import { legacyAnnotationToCanonical, patternToCanonicalCards, renderCanonicalText } from "./annotation-schema.mjs";
+import { isLinkedPredicate, legacyAnnotationToCanonical, patternToCanonicalCards, renderCanonicalText } from "./annotation-schema.mjs";
 
 export { SITE_URL };
 
@@ -561,38 +561,117 @@ function renderTaggedSpan(span, text, locale, targetKey, tooltipId, renderedText
     ? `<span class="gender-mark gender-${gender}" data-gender="${gender}">${renderedText || escapeHtml(text)}</span>`
     : renderedText || escapeHtml(text);
   if (gender && (span.role === "gender" || tag === "Gender")) {
-    return `<span class="annotated-token gender-only" aria-label="${escapeHtml(`${text.trim()}, ${gender} gender`)}">${markedText}</span>`;
+    const description = locale === "ru"
+      ? { feminine: "женский род", masculine: "мужской род", neuter: "средний род" }[gender]
+      : `${gender} gender`;
+    return `<span class="annotated-token gender-only" aria-label="${escapeHtml(`${text.trim()}, ${description}`)}">${markedText}</span>`;
   }
   const prefix = span.prefix ? tagButton(span.prefix, locale, targetKey, `${tooltipId}-prefix`) : "";
-  return `<span class="annotated-token ${tokenClass(tag)}">${prefix}${tagButton(span, locale, targetKey, tooltipId)}<span class="annotated-word">${markedText}</span></span>`;
+  const mark = { ...span, focus: span.focus || text };
+  return `<span class="annotated-token ${tokenClass(tag)}">${prefix}${tagButton(mark, locale, targetKey, tooltipId)}<span class="annotated-word">${markedText}</span></span>`;
 }
+
+// Only show an infinitive for an attested pair. A split predicate can also be
+// a modal, a reflexive or a perfect construction without a separable prefix.
+const separableInfinitives = new Map([
+  ["gehst … an", "angehen"], ["gehst … um", "umgehen"], ["stellen … zusammen", "zusammenstellen"],
+  ["stehen … an", "anstehen"], ["hört sich … an", "sich anhören"], ["sieht … aus", "aussehen"],
+  ["nimmt … an", "annehmen"], ["nahm … an", "annehmen"], ["gehe … raus", "rausgehen"],
+  ["lädt … ein", "einladen"], ["kam … an", "ankommen"], ["setzte sich … durch", "sich durchsetzen"],
+  ["stimme … zu", "zustimmen"], ["fügt … hinzu", "hinzufügen"]
+]);
 
 function tagButton(span, locale, targetKey, tooltipId) {
   const t = ui[locale];
   const tag = span.label;
   const isPast = targetKey === "german" && String(span.tense || span.role || "").toLowerCase() === "past";
   const rule = tagRule(locale, targetKey, tag, span.role);
-  if (targetKey === "german" && span.role === "conditional helper") {
+  const infinitive = targetKey === "german" && tag === "V" && separableInfinitives.get(span.focus?.toLowerCase());
+  if (infinitive) {
+    rule.title = locale === "ru" ? "Глагол с отделяемой приставкой" : "Separable verb";
+    rule.description = locale === "ru" ? `Начальная форма — ${infinitive}.` : `The infinitive is ${infinitive}.`;
+    rule.use = locale === "ru" ? "прочитать глагол и его приставку вместе." : "read the verb and its prefix together.";
+  }
+  const conditional = targetKey === "german" && span.role === "conditional helper";
+  if (conditional) {
     rule.title = locale === "ru" ? "Условное наклонение" : "Conditional helper";
-    rule.description = locale === "ru" ? "Форма würde с инфинитивом выражает условие или предположение." : "Würde with an infinitive describes what someone would do.";
+    rule.description = locale === "ru" ? "Форма würde с инфинитивом передаёт возможное действие или вежливую просьбу." : "Würde with an infinitive can describe what someone would do or make a request more polite.";
+    rule.use = locale === "ru" ? "найти инфинитив и понять, о каком действии идёт речь." : "find the infinitive that names the action.";
+  }
+  if (targetKey === "english" && tag === "V" && /^let['’]s$/i.test(span.focus)) {
+    rule.title = locale === "ru" ? "Предложение сделать что-то вместе" : "Making a suggestion";
+    rule.description = locale === "ru" ? "Let’s — сокращение от let us. Говорящий предлагает совместное действие." : "Let’s is short for let us. The speaker suggests doing something together.";
+    rule.use = locale === "ru" ? "найти глагол после let’s." : "find the action after let’s.";
+  }
+  if (targetKey === "english" && tag === "Hr" && /^['’]s$/i.test(span.focus)) {
+    rule.description = locale === "ru" ? "Здесь ’s означает has. После него идёт причастие прошедшего времени." : "Here ’s stands for has. Look for the past participle that follows it.";
+  }
+  if (targetKey === "english" && tag === "Hr" && /^['’]d$/i.test(span.focus)) {
+    rule.description = locale === "ru" ? "Здесь ’d означает had. Найдите причастие в форме Past Perfect." : "Here ’d stands for had. It combines with a past participle to form the past perfect.";
+  }
+  if (span.role === "had better") {
+    rule.title = locale === "ru" ? "Настоятельный совет" : "Strong advice";
+    rule.description = locale === "ru" ? "Had better означает «лучше бы». В отрицательной форме после better ставят not." : "Had better gives strong advice. Add not after better to advise against something.";
+    rule.use = locale === "ru" ? "найти глагол без to после had better или had better not." : "find the base verb after had better or had better not.";
+  }
+  if (span.role === "have got") {
+    rule.title = locale === "ru" ? "Оборот have got" : "Have got";
+    rule.description = locale === "ru" ? "Здесь I’ve got означает «у меня есть». Говорящий сейчас перегружен делами." : "Here I’ve got means I have. The speaker has too much to do right now.";
+    rule.use = locale === "ru" ? "прочитать I’ve got как единое целое." : "read I’ve got as a unit.";
+  }
+  if (span.role === "perfect question tag") {
+    rule.title = locale === "ru" ? "Разделительный вопрос" : "Question tag";
+    rule.description = locale === "ru" ? "В конце вопроса повторяется вспомогательный глагол из первой части." : "The short question repeats the perfect auxiliary from the first part of the sentence.";
+    rule.use = locale === "ru" ? "сопоставить вспомогательные глаголы до и после запятой." : "compare the auxiliaries before and after the comma.";
+  }
+  if (span.role === "concessive dative") {
+    rule.title = locale === "ru" ? "Дательный падеж с zum Trotz" : "Dative with zum Trotz";
+    rule.description = locale === "ru" ? "Allen Widrigkeiten zum Trotz означает «вопреки всем трудностям»." : "Allen Widrigkeiten zum Trotz means “despite all the difficulties”.";
+    rule.use = locale === "ru" ? "заметить окончание -en в allen перед существительным во множественном числе." : "notice the dative plural ending -en in allen.";
   }
   const focus = span.focus ? `<span class="tag-focus" lang="${targetMeta[targetKey].dataKey}">${escapeHtml(span.focus)}</span>` : "";
-  const pastLabel = isPast ? `${tag}, ${locale === "ru" ? "прошедшее время" : "past tense"}` : tag;
-  return `<button class="grammar-tag tag-trigger ${tokenClass(tag)}${isPast ? " tense-past" : ""}" type="button" aria-label="${escapeHtml(pastLabel)}" aria-expanded="false" aria-describedby="${tooltipId}" data-tag-trigger>${escapeHtml(tag)}<span class="tag-tooltip" id="${tooltipId}" role="tooltip" lang="${locale}">${focus}<strong>${escapeHtml(rule.title)}</strong><span>${escapeHtml(rule.description)}</span><small><b>${t.tagRuleUse}</b> ${escapeHtml(rule.use)}</small></span></button>&nbsp;`;
+  const accessibleLabel = conditional ? `${tag}, ${rule.title}` : isPast ? `${tag}, ${locale === "ru" ? "прошедшее время" : "past tense"}` : tag;
+  return `<button class="grammar-tag tag-trigger ${tokenClass(tag)}${isPast ? " tense-past" : ""}" type="button" aria-label="${escapeHtml(accessibleLabel)}" aria-expanded="false" aria-describedby="${tooltipId}" data-tag-trigger>${escapeHtml(tag)}<span class="tag-tooltip" id="${tooltipId}" role="tooltip" lang="${locale}">${focus}<strong>${escapeHtml(rule.title)}</strong><span>${escapeHtml(rule.description)}</span><small><b>${t.tagRuleUse}</b> ${escapeHtml(rule.use)}</small></span></button>&nbsp;`;
 }
 
 function annotationLine(annotation, locale, targetKey, lineKey) {
   const canonical = legacyAnnotationToCanonical(annotation, { language: targetMeta[targetKey].dataKey, dataset: "site" });
-  return renderCanonicalText(readingSpans(canonical), (span, text, inner) => {
+  return renderCanonicalText(displaySpans(canonical), (span, text, inner) => {
     const tooltipId = `tag-rule-${lineKey}-${span.id}`;
-    const mark = { ...span, focus: span.focus || text };
-    return renderTaggedSpan(mark, text, locale, targetKey, tooltipId, inner);
+    return renderTaggedSpan(span, text, locale, targetKey, tooltipId, inner);
   }) || escapeHtml(annotation.original_text);
 }
 
-// Keep the marks together before a contraction. The source spans and emphasis
-// still distinguish the pronoun from the auxiliary in e.g. "I’ll".
-function readingSpans(record) {
+function displaySpans(record) {
+  const split = record.emphasis?.groups?.filter(isLinkedPredicate) || [];
+  const spans = record.spans.map((mark, index) => {
+    if (!["verb", "helper"].includes(mark.type)) return mark;
+    // spaCy separates n't even in can't and won't. Keep canonical offsets
+    // intact and expand the visible word only into unmarked text.
+    if (record.language === "en") {
+      const negation = record.text.slice(mark.end, record.spans[index + 1]?.start).match(/^n['’]t\b/i);
+      if (negation) mark = { ...mark, end: mark.end + negation[0].length };
+      if (mark.role === "had better") return { ...mark, focus: "had better" };
+      if (mark.role === "have got") return { ...mark, focus: "have got" };
+    }
+    const word = record.text.slice(mark.start, mark.end);
+    if (/^let['’]s$/i.test(word)) return { ...mark, focus: word };
+    const group = split.find(g => g.segments.some(s => s.start <= mark.start && s.end >= mark.end));
+    if (!group) return mark;
+    // Keep the separate helper button for ’ll, but show “pick … up” as the
+    // action in its own tooltip instead of starting it with a stranded suffix.
+    const parts = group.segments.map(s => s.text);
+    if (record.language === "en" && mark.type === "verb") {
+      parts[0] = parts[0].replace(/^['’](?:ll|re|m|s|ve|d)(?:\s+|$)/i, "");
+    }
+    const focus = parts.filter(Boolean).join(" … ");
+    return { ...mark, focus };
+  });
+  return contractedSpans({ ...record, spans });
+}
+
+// Both buttons precede the contraction. Their canonical offsets stay separate.
+function contractedSpans(record) {
   if (record.language !== "en") return record;
   const spans = [];
   for (const mark of record.spans) {
@@ -606,7 +685,7 @@ function readingSpans(record) {
     let prefix = previous?.start === word.index && previous.end === mark.start ? spans.pop() : null;
     const start = !prefix && previous?.end > word.index ? mark.start : word.index;
     if (prefix) prefix = { ...prefix, focus: word[0] };
-    spans.push({ ...mark, start, prefix, focus: suffix });
+    spans.push({ ...mark, start, prefix, focus: mark.role === "have got" ? mark.focus : suffix });
   }
   return { ...record, spans };
 }
@@ -680,20 +759,20 @@ export function documentPage(locale, targetKey, collectionKey, document, next) {
 
 const rules = {
   english: [
-    ["S", "Subject", "The main actor or receiver in the sentence."], ["S*", "Subject, emphasized", "A subject highlighted in a trainer prompt."], ["st", "State", "A condition or state."], ["st*", "Passive state", "A state used in passive constructions."], ["v2", "Second verb", "A secondary verb paired with a helper."], ["p2", "Complement", "A word or phrase that describes or identifies the subject."], ["vI", "Infinitive", "A verb in infinitive form."], ["vP", "Participle", "A verb form that can pair with a helper or describe another action."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "A helper showing a completed result."], ["Hst", "State helper", "A helper emphasizing an ongoing state."], ["pA", "Placeholder A", "A structural placeholder in a rule."], ["pS", "Placeholder S", "A secondary structural placeholder."], ["Hf", "Future helper", "A helper projecting action into the future."], ["V", "Main verb", "The primary action or state."], ["M", "Modal verb", "A modal verb for ability, possibility, permission or obligation."]
+    ["S", "Subject", "The main actor or receiver in the sentence."], ["S*", "Subject, emphasized", "A subject highlighted in a trainer prompt."], ["st", "State", "A condition or state."], ["st*", "Passive state", "A state used in passive constructions."], ["v2", "Second verb", "A secondary verb paired with a helper."], ["p2", "Complement", "A word or phrase that describes or identifies the subject."], ["vI", "Infinitive", "A verb in infinitive form."], ["vP", "Participle", "A verb form that can pair with a helper or describe another action."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "Have with a past participle forms a perfect tense, as in has arrived."], ["Hst", "State helper", "Be helps form the progressive (is reading) or the passive (was invited)."], ["pA", "Placeholder A", "A structural placeholder in a rule."], ["pS", "Placeholder S", "A secondary structural placeholder."], ["Hf", "Future helper", "A helper projecting action into the future."], ["V", "Main verb", "The primary action or state."], ["M", "Modal verb", "A modal verb for ability, possibility, permission or obligation."]
   ],
   german: [
-    ["S", "Subject (Subjekt)", "The person or thing taking part in the sentence."], ["S*", "Emphasised subject", "A subject brought forward for emphasis."], ["st", "State (Zustand)", "A condition or state."], ["st*", "Passive state", "A state marker used in passive constructions."], ["v2", "Second verb", "A verb element in second position."], ["vI", "Infinitive", "A verb in infinitive form."], ["/→", "Accusative", "The direct object: whom or what?"], ["\\→", "Dative", "The indirect object: to or for whom?"], ["\\?", "Genitive", "Possession or belonging: whose?"], ["←…", "Inversion", "A change from the usual word order."], ["vP", "Participle", "A verb form that can pair with a helper or describe another action."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "A helper verb marking a completed result."], ["Hst", "State helper", "A helper verb marking a change of state."], ["Hf", "Future helper", "A helper verb pointing forward in time."], ["V", "Main verb", "The central verb of the statement."], ["M", "Modal verb", "A modal verb for ability, permission or obligation."]
+    ["S", "Subject (Subjekt)", "The person or thing taking part in the sentence."], ["S*", "Emphasised subject", "A subject brought forward for emphasis."], ["st", "State (Zustand)", "A condition or state."], ["st*", "Passive state", "A state marker used in passive constructions."], ["v2", "Second verb", "A verb element in second position."], ["vI", "Infinitive", "A verb in infinitive form."], ["/→", "Accusative", "The direct object: whom or what?"], ["\\→", "Dative", "The indirect object: to or for whom?"], ["\\?", "Genitive", "Possession or belonging: whose?"], ["←…", "Inversion", "A change from the usual word order."], ["vP", "Participle", "A verb form that can pair with a helper or describe another action."], ["Vp", "Participle, alternate", "Alternate participle notation."], ["Hr", "Result helper", "Haben or sein helps form a perfect tense, as in hat gelesen or ist gekommen."], ["Hst", "State helper", "Werden with a participle forms the passive, as in wird geöffnet."], ["Hf", "Future helper", "Werden with an infinitive can point to the future, as in wird kommen."], ["V", "Main verb", "The central verb of the statement."], ["M", "Modal verb", "A modal verb for ability, permission or obligation."]
   ]
 };
 
 const ruleCopyRu = {
   english: {
     M: ["Модальный глагол", "Передаёт возможность, разрешение или необходимость."],
-    S: ["Подлежащее", "Тот, кто действует, или то, о чём говорится в предложении."], "S*": ["Выделенное подлежащее", "Подлежащее, на которое в задании нужно обратить особое внимание."], st: ["Состояние", "Состояние или условие."], "st*": ["Пассивное состояние", "Состояние в пассивной конструкции."], v2: ["Второй глагол", "Дополнительный глагол рядом со служебным."], p2: ["Сказуемое", "Часть сказуемого, связанная с подлежащим."], vI: ["Инфинитив", "Глагол в начальной форме."], vP: ["Причастие", "Причастная форма в составном времени."], Vp: ["Причастие, вариант", "Альтернативная запись причастной формы."], Hr: ["Служебный глагол результата", "Помогает показать завершённый результат."], Hst: ["Служебный глагол состояния", "Подчёркивает продолжающееся состояние."], pA: ["Переменная A", "Место для элемента конструкции в правиле."], pS: ["Переменная S", "Дополнительное место для элемента конструкции."], Hf: ["Служебный глагол будущего", "Переносит действие в будущее."], V: ["Главный глагол", "Основное действие или состояние в предложении."]
+    S: ["Подлежащее", "Тот, кто действует, или то, о чём говорится в предложении."], "S*": ["Выделенное подлежащее", "Подлежащее, на которое в задании нужно обратить особое внимание."], st: ["Состояние", "Состояние или условие."], "st*": ["Пассивное состояние", "Состояние в пассивной конструкции."], v2: ["Второй глагол", "Дополнительный глагол рядом со служебным."], p2: ["Сказуемое", "Часть сказуемого, связанная с подлежащим."], vI: ["Инфинитив", "Глагол в начальной форме."], vP: ["Причастие", "Причастная форма в составном времени."], Vp: ["Причастие, вариант", "Альтернативная запись причастной формы."], Hr: ["Служебный глагол результата", "Have с причастием прошедшего времени образует времена группы Perfect, например has arrived."], Hst: ["Служебный глагол состояния", "Be помогает образовать длительную форму (is reading) или пассивный залог (was invited)."], pA: ["Переменная A", "Место для элемента конструкции в правиле."], pS: ["Переменная S", "Дополнительное место для элемента конструкции."], Hf: ["Служебный глагол будущего", "Переносит действие в будущее."], V: ["Главный глагол", "Основное действие или состояние в предложении."]
   },
   german: {
-    S: ["Подлежащее (Subjekt)", "Тот, кто действует, или то, о чём говорится в предложении."], "S*": ["Выделенное подлежащее", "Подлежащее, на которое нужно обратить особое внимание."], st: ["Состояние (Zustand)", "Состояние или условие."], "st*": ["Пассивное состояние", "Маркер состояния в пассивной конструкции."], v2: ["Второй глагол", "Часть глагольной конструкции на второй позиции."], vI: ["Инфинитив", "Глагол в начальной форме."], "/→": ["Винительный падеж", "Прямое дополнение: кого или что?"], "\\→": ["Дательный падеж", "Косвенное дополнение: кому или чему?"], "\\?": ["Родительный падеж", "Принадлежность: чей?"], "←…": ["Инверсия", "Изменение привычного порядка слов."], vP: ["Причастие", "Причастная форма в составном времени."], Vp: ["Причастие, вариант", "Альтернативная запись причастной формы."], Hr: ["Служебный глагол результата", "Показывает завершённый результат."], Hst: ["Служебный глагол состояния", "Показывает изменение состояния."], Hf: ["Служебный глагол будущего", "Указывает на будущее время."], V: ["Главный глагол", "Главный глагол высказывания."], M: ["Модальный глагол", "Передаёт возможность, разрешение или необходимость."]
+    S: ["Подлежащее (Subjekt)", "Тот, кто действует, или то, о чём говорится в предложении."], "S*": ["Выделенное подлежащее", "Подлежащее, на которое нужно обратить особое внимание."], st: ["Состояние (Zustand)", "Состояние или условие."], "st*": ["Пассивное состояние", "Маркер состояния в пассивной конструкции."], v2: ["Второй глагол", "Часть глагольной конструкции на второй позиции."], vI: ["Инфинитив", "Глагол в начальной форме."], "/→": ["Винительный падеж", "Прямое дополнение: кого или что?"], "\\→": ["Дательный падеж", "Косвенное дополнение: кому или чему?"], "\\?": ["Родительный падеж", "Принадлежность: чей?"], "←…": ["Инверсия", "Изменение привычного порядка слов."], vP: ["Причастие", "Причастная форма в составном времени."], Vp: ["Причастие, вариант", "Альтернативная запись причастной формы."], Hr: ["Служебный глагол результата", "Haben или sein помогает образовать сложное прошедшее время, например hat gelesen или ist gekommen."], Hst: ["Служебный глагол состояния", "Werden с причастием образует пассивный залог, например wird geöffnet."], Hf: ["Служебный глагол будущего", "Werden с инфинитивом может указывать на будущее время, например wird kommen."], V: ["Главный глагол", "Главный глагол высказывания."], M: ["Модальный глагол", "Передаёт возможность, разрешение или необходимость."]
   }
 };
 
@@ -726,17 +805,26 @@ export function rulesPage(locale, targetKey) {
   const pathname = `/${locale}/explore/${targetKey}/annotation-rules/`;
   const guide = locale === "ru"
     ? targetKey === "english"
-      ? { title: "Как читать разметку английских фраз", intro: "Сначала прочитайте фразу как обычно. Теги не заменяют грамматику — они лишь подсказывают, куда посмотреть.", research: "Это не декоративные ярлыки, а компактная исследовательская схема аннотации: функциональные роли размечаются на уровне токена, сохраняются в машиночитаемом корпусе и могут использоваться в NLP-задачах, анализе данных и учебных экспериментах.", label: "Сначала фраза, потом разметка", sample: [["S", "Мы"], ["V", "учим"], ["p2", "языковые модели"], ["Hf", "и будем применять их"]] }
-      : { title: "Как читать разметку немецких фраз", intro: "Сначала прочитайте фразу целиком. Теги помогают заметить порядок слов, падеж и форму глагола без длинных правил.", research: "Это не декоративные ярлыки, а компактная исследовательская схема аннотации: функциональные роли размечаются на уровне токена, сохраняются в машиночитаемом корпусе и могут использоваться в NLP-задачах, анализе данных и учебных экспериментах.", label: "Сначала фраза, потом разметка", sample: [["S", "Wir"], ["V", "lernen"], ["/→", "die Muster"], ["Hf", "und werden sie benutzen"]] }
+      ? { title: "Как читать разметку английских фраз", intro: "Сначала прочитайте фразу как обычно. Теги не заменяют грамматику — они лишь подсказывают, куда посмотреть.", research: "Это не декоративные ярлыки, а компактная исследовательская схема аннотации: функциональные роли размечаются на уровне токена, сохраняются в машиночитаемом корпусе и могут использоваться в NLP-задачах, анализе данных и учебных экспериментах.", label: "Сначала фраза, потом разметка" }
+      : { title: "Как читать разметку немецких фраз", intro: "Сначала прочитайте фразу целиком. Теги помогают заметить порядок слов, падеж и форму глагола без длинных правил.", research: "Это не декоративные ярлыки, а компактная исследовательская схема аннотации: функциональные роли размечаются на уровне токена, сохраняются в машиночитаемом корпусе и могут использоваться в NLP-задачах, анализе данных и учебных экспериментах.", label: "Сначала фраза, потом разметка" }
     : targetKey === "english"
-      ? { title: "How to read English tags", intro: "Read the sentence normally first. Tags do not replace grammar; they simply point your attention to a useful part of the structure.", research: "These are not decorative labels. They form a compact research-oriented annotation scheme: functional roles are marked at token level, preserved in a machine-readable corpus, and ready for NLP work, data analysis and learning experiments.", label: "Sentence first, tags second", sample: [["S", "We"], ["V", "learn"], ["p2", "language patterns"], ["Hf", "and will use them"]] }
-      : { title: "How to read German tags", intro: "Read the whole sentence first. Tags make word order, case and verb form easier to notice without turning the page into a rulebook.", research: "These are not decorative labels. They form a compact research-oriented annotation scheme: functional roles are marked at token level, preserved in a machine-readable corpus, and ready for NLP work, data analysis and learning experiments.", label: "Sentence first, tags second", sample: [["S", "Wir"], ["V", "lernen"], ["/→", "die Muster"], ["Hf", "und werden sie benutzen"]] };
+      ? { title: "How to read English tags", intro: "Read the sentence normally first. Tags do not replace grammar; they simply point your attention to a useful part of the structure.", research: "These are not decorative labels. They form a compact research-oriented annotation scheme: functional roles are marked at token level, preserved in a machine-readable corpus, and ready for NLP work, data analysis and learning experiments.", label: "Sentence first, tags second" }
+      : { title: "How to read German tags", intro: "Read the whole sentence first. Tags make word order, case and verb form easier to notice without turning the page into a rulebook.", research: "These are not decorative labels. They form a compact research-oriented annotation scheme: functional roles are marked at token level, preserved in a machine-readable corpus, and ready for NLP work, data analysis and learning experiments.", label: "Sentence first, tags second" };
   const groups = ["subject", "verb", "object", "helper"].map((kind) => ({ kind, entries: rules[targetKey].filter(([tag]) => tokenClass(tag) === kind) })).filter((group) => group.entries.length);
   const groupCopy = locale === "ru"
     ? { subject: ["Кто или что", "Кому принадлежит действие или состояние."], verb: ["Действие и форма", "Что происходит и в какой форме стоит глагол."], object: ["Детали конструкции", "Падеж, состояние, дополнение и другие опоры фразы."], helper: ["Служебные глаголы", "Как меняются время, результат или состояние действия."] }
     : { subject: ["Who or what", "The person or thing the sentence is about."], verb: ["Action and form", "What happens and which verb form carries it."], object: ["Sentence details", "Case, state, predicate detail and other structural cues."], helper: ["Helper verbs", "How tense, result or state changes the main verb."] };
-  const sample = guide.sample.map(([tag, text]) => `<span><b class="grammar-tag ${tokenClass(tag)}">${escapeHtml(tag)}</b>&nbsp;${escapeHtml(text)}</span>`).join(" ");
-  const body = `${breadcrumbs(locale, [{ href: `/${locale}/`, label: t.home }, { href: `/${locale}/explore/`, label: t.navExplore }, { href: `/${locale}/explore/${targetKey}/`, label: t[targetKey] }, { href: pathname, label: t.rules }])}<section class="rules-hero section-pad"><div><p class="eyebrow">${target.flag} · ${target.native}</p><h1>${guide.title}</h1><p class="lede">${guide.intro}</p><p>${guide.research}</p>${languageTabs(locale, targetKey, "annotation-rules/")}</div><figure class="rules-sample"><figcaption>${guide.label}</figcaption><p>${sample}</p></figure></section><section class="rules-catalogue section-pad ruled">${groups.map(({ kind, entries }, index) => `<section class="rule-group rule-group-${kind}"><header><span>0${index + 1}</span><h2>${groupCopy[kind][0]}</h2><p>${groupCopy[kind][1]}</p></header><div>${entries.map((rule) => { const item = ruleCopy(locale, targetKey, rule); return `<article><span class="grammar-tag ${kind}">${escapeHtml(item.tag)}</span><div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.description)}</p><small><b>${t.tagRuleUse}</b> ${escapeHtml({ subject: t.tagRuleSubjectUse, verb: t.tagRuleVerbUse, object: t.tagRuleObjectUse, helper: t.tagRuleHelperUse }[kind])}</small></div></article>`; }).join("")}</div></section>`).join("")}</section>`;
+  // Interface translations share the same annotated learning-language sentence.
+  const example = targetKey === "english"
+    ? [["S", "We"], ["V", "learn"], [null, "language patterns and"], ["Hf", "will"], ["vI", "use"], [null, "them."]]
+    : [["S", "Wir"], ["V", "lernen"], ["/→", "die Muster"], [null, "und"], ["Hf", "werden"], ["/→", "sie"], ["vI", "benutzen."]];
+  const sample = example.map(([tag, text]) => tag
+    ? `<span><b class="grammar-tag ${tokenClass(tag)}">${escapeHtml(tag)}</b>&nbsp;${escapeHtml(text)}</span>`
+    : escapeHtml(text)).join(" ");
+  const conditionalNote = locale === "ru"
+    ? "В сочетании würde kommen эта же метка обозначает условное наклонение. Звёздочка у глагола указывает на прошедшее время."
+    : "In würde kommen, the same mark signals the conditional. A star on a verb marks past tense.";
+  const body = `${breadcrumbs(locale, [{ href: `/${locale}/`, label: t.home }, { href: `/${locale}/explore/`, label: t.navExplore }, { href: `/${locale}/explore/${targetKey}/`, label: t[targetKey] }, { href: pathname, label: t.rules }])}<section class="rules-hero section-pad"><div><p class="eyebrow">${target.flag} · ${target.native}</p><h1>${guide.title}</h1><p class="lede">${guide.intro}</p><p>${guide.research}</p>${languageTabs(locale, targetKey, "annotation-rules/")}</div><figure class="rules-sample"><figcaption>${guide.label}</figcaption><p lang="${target.dataKey}">${sample}</p></figure></section><section class="rules-catalogue section-pad ruled">${groups.map(({ kind, entries }, index) => `<section class="rule-group rule-group-${kind}"><header><span>0${index + 1}</span><h2>${groupCopy[kind][0]}</h2><p>${groupCopy[kind][1]}</p></header><div>${entries.map((rule) => { const item = ruleCopy(locale, targetKey, rule); return `<article><span class="grammar-tag ${kind}">${escapeHtml(item.tag)}</span><div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.description)}${targetKey === "german" && item.tag === "Hf" ? ` ${conditionalNote}` : ""}</p><small><b>${t.tagRuleUse}</b> ${escapeHtml({ subject: t.tagRuleSubjectUse, verb: t.tagRuleVerbUse, object: t.tagRuleObjectUse, helper: t.tagRuleHelperUse }[kind])}</small></div></article>`; }).join("")}</div></section>`).join("")}</section>`;
   return layout({ locale, pathname, title: `${t.rules}: ${t[targetKey]} — Metkagram`, description: locale === "en" ? `A plain-language guide to the ${t[targetKey]} grammar marks used in Metkagram sentences.` : `Понятный справочник по обозначениям грамматики ${t[targetKey].toLowerCase()} в предложениях Metkagram.`, body, structuredData: [breadcrumbJson(pathname, t.rules, locale)] });
 }
 
@@ -769,7 +857,7 @@ export function patternPage(locale, pattern, serviceAnnotations = {}) {
     if (!language || !item) return "";
     const targetKey = language.lang === "en" ? "english" : "german";
     const sentenceId = ++sentenceIndex;
-    return `<div class="pattern-comparison-language" lang="${language.lang}" data-target-language="${language.lang}"><span class="language-code">${label}</span><p>${renderCanonicalText(item, (span, text, inner) => renderTaggedSpan(span, text, locale, targetKey, `pattern-${pattern.id}-${language.lang}-${sentenceId}-${span.id}`, inner))}</p></div>`;
+    return `<div class="pattern-comparison-language" lang="${language.lang}" data-target-language="${language.lang}"><span class="language-code">${label}</span><p>${renderCanonicalText(displaySpans({ ...item, language: language.lang }), (span, text, inner) => renderTaggedSpan(span, text, locale, targetKey, `pattern-${pattern.id}-${language.lang}-${sentenceId}-${span.id}`, inner))}</p></div>`;
   };
   const renderTranslation = (translation) => translation ? `<div class="pattern-comparison-translation" data-native-translation hidden><span class="language-code">RU · ${t.translation}</span><p lang="ru">${escapeHtml(translation)}</p></div>` : "";
   const primaryCard = `<section class="pattern-reference-card"><header class="learning-section-label"><span aria-hidden="true">01</span><p class="eyebrow">${t.patternStepFormula}</p></header><div class="pattern-formulas"><div><span class="language-code">EN · ${t.english}</span><code>${escapeHtml(english?.formula || "")}</code></div><div><span class="language-code">DE · ${t.german}</span><code>${escapeHtml(german?.formula || "")}</code></div></div></section>`;

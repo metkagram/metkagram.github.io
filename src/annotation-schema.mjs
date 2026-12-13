@@ -182,20 +182,31 @@ export function patternToCanonicalCards(pattern, serviceAnnotations = {}) {
   });
 }
 
+export function isLinkedPredicate(group) {
+  // A negative contraction now forms one continuous segment with an
+  // adjacent verb, but the two buttons still refer to the same action.
+  return group.kind === "predicate" && (group.segments.length > 1 ||
+    /[a-z]n['’]t\s/i.test(group.segments[0]?.text));
+}
+
 export function renderCanonicalText(record, renderSpan) {
   const escape = text => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-  const ranges = (record.emphasis?.groups || []).flatMap(g => g.segments.map(s => ({ ...s, kind: g.kind })));
-  function emphasisKind(start, end) {
-    const active = ranges.filter(r => r.start <= start && r.end >= end);
-    return active.some(r => r.kind === "target") ? "target" : active.length ? "predicate" : null;
-  }
+  // Group indices are local to a sentence. Keep the link even where a target
+  // highlight takes visual priority over one part of a split predicate.
+  const ranges = (record.emphasis?.groups || []).flatMap((g, index) => g.segments.map(s => ({
+    ...s, kind: g.kind, link: isLinkedPredicate(g) ? index : null
+  })));
   function fragment(start, end) {
     const boundaries = [...new Set([start, end, ...ranges.flatMap(r => [r.start, r.end]).filter(n => n > start && n < end)])].sort((a,b) => a-b);
     return boundaries.slice(0,-1).map((a,i) => {
       const b = boundaries[i+1];
-      const kind = emphasisKind(a, b);
       const text = escape(record.text.slice(a,b));
-      return kind ? `<span class="learning-emphasis emphasis-${kind}">${text}</span>` : text;
+      const active = ranges.filter(r => r.start <= a && r.end >= b);
+      if (!active.length) return text;
+      const kind = active.some(r => r.kind === "target") ? "target" : "predicate";
+      const link = active.find(r => r.link != null)?.link;
+      const attribute = link != null ? ` data-predicate-group="${link}"` : "";
+      return `<span class="learning-emphasis emphasis-${kind}"${attribute}>${text}</span>`;
     }).join("");
   }
   function renderMarkedSpan(span) {

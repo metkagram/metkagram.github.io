@@ -2328,7 +2328,7 @@ body .grammar-tag {
   vertical-align: .09em;
   user-select: none;
 }
-body .tag-trigger { cursor: pointer; }
+body .tag-trigger { cursor: pointer; transition: none; }
 body .grammar-tag::before { content: "["; }
 body .grammar-tag::after { content: "]"; }
 body .grammar-tag.tense-past::before { content: "["; position: static; color: inherit; font: inherit; transform: none; }
@@ -2896,14 +2896,23 @@ body .annotated-line .learning-emphasis.emphasis-predicate {
   text-decoration-thickness: 1px;
   text-decoration-color: #8aa9d0;
 }
-.reader-text .gender-mark {
+/* Keep the existing target tint and underline each related verb part. */
+body :is(.annotated-line, .pattern-comparison-language) .learning-emphasis.is-linked-predicate[data-predicate-group] {
+  background-color: #bdebe3;
+  color: #103d3a;
+  text-decoration: underline solid #12665b 3px;
+  text-underline-offset: .16em;
+}
+/* Let a German phrase wrap with its punctuation. Repeat the gender line
+   on each fragment of a multi-line noun phrase. */
+:is(.reader-text, .pattern-comparison-language) .gender-mark {
   display: inline;
   padding-top: .08em;
   background: linear-gradient(var(--gender-color), var(--gender-color)) top / 100% 1.5px no-repeat;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-.reader-text .gender-mark::before { display: none; }
+:is(.reader-text, .pattern-comparison-language) .gender-mark::before { display: none; }
 
 .reader-navigation:not([hidden]), .reader-layout, .reader-steps {
   display: flex;

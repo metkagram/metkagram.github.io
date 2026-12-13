@@ -5,6 +5,70 @@ The refresh covers all public EN/DE Practice examples and the 72-document public
 showcase. It does not export the private document corpus. The existing grammatical
 labels and renderer remain authoritative; emphasis is supplementary span metadata.
 
+## After an edit
+
+Run `npm run annotations:refresh` in the site checkout after adding or editing
+English or German source sentences, changing a Practice formula, or updating
+the parser or reading corrections. The command starts the private service on
+a temporary loopback port, runs the full generator, stops the service, audits
+the records and rebuilds the canonical export. It needs the private Python
+environment described below. Normal website builds still work without Python.
+
+Run `node scripts/annotation-refresh-audit.mjs` to check the stored records
+without starting spaCy. The coverage counts in
+`reports/annotation-refresh-validation.json` separate sentences with grammar
+tags, gender cues alone, and no Marks. Short replies such as “Thanks!” may
+have no predicate. Their review reason is recorded in
+`reports/annotation-refresh-review.json`. An uncertain Practice target can
+still have complete grammar tags.
+
+The `practice_targets` counts in the validation report separate primary
+examples, numbered examples and their review queues for each learning
+language. The correction count includes primary and numbered examples.
+The generator rejects contradictory target and review states. In a paired
+❌ → ✓ exercise, only the corrected side can carry a teaching target. The
+grammar Marks on both sides still let the learner compare the two readings.
+Keep the negative ending in contractions such as *won’t* inside the highlight.
+
+When a formula lists several verbs with one shared noun, check the noun
+as well as the verb. A match on *have* alone does not establish a construction
+about a *shortcoming*. When an example substitutes a different expression,
+retain the review item until the wording or accepted alternatives are reviewed.
+For German modal perfect constructions, check both infinitives in examples
+such as *hätte anrufen sollen* and *hätte helfen können*.
+See [IDS on the Ersatzinfinitiv](https://grammis.ids-mannheim.de/systematische-grammatik/1615).
+
+Every refresh and stored-record audit also writes
+`reports/annotation-opening-review.json`. It compares complete words in
+shared openings of at least three words across three or more numbered
+examples of the same Pattern and language. It checks the Mark, role,
+tense and gender, skipping phrases that cross into the variable ending.
+Differences are editorial prompts. Check each sentence in context before
+changing the parser or a reviewed reading. Agreement alone cannot establish
+that the shared analysis is correct.
+
+### Repeat the quality checks
+
+1. Reproduce a suspected error with a short contrast in the private parser tests.
+   Include a nearby case that should keep its current analysis. Run
+   `.venv/bin/python -m pytest -q tests` in the service directory.
+2. Regenerate with `npm run annotations:refresh`. Compare the target and
+   predicate counts with the previous audit and inspect new review items.
+   Word boundaries in the example and its formula must agree. A missing
+   highlight can indicate a tokenization change even when the text is intact.
+3. Run `npm run verify` and `npm run test:e2e`. The build tests check the
+   rendered reader and Practice lines in both interface languages against
+   their source text and tag order. Browser tests cover activating and
+   clearing linked verbs with the keyboard and pointer.
+
+The German past star refers to past time. A conditional *würde* with an
+infinitive keeps `Hf` with the role `conditional helper` and a localized
+explanation. Check ambiguous forms such as *sollte* in context. In English,
+two buttons can precede a contraction while the stored subject and helper
+retain separate offsets. Selecting a verb or helper can highlight the
+other parts of its predicate within the same line, including parts that
+also belong to the target.
+
 ## Research-informed design
 
 - Lee and Huang's [2008 meta-analysis](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/visual-input-enhancement-and-grammar-learning-a-metaanalytic-review/B9D0C50B09928C20C94548B37B29A042)
@@ -62,8 +126,13 @@ target emphasis. Missing old hashes are recorded separately from stale text.
 
 ## Reproduction and boundaries
 
-In the private service directory, install `requirements-refresh.txt` into `.venv`
-and run `.venv/bin/python -m uvicorn main:app --host 127.0.0.1 --port 8080`.
+In the private service directory, install `requirements-refresh.txt` into a
+Python 3.11 `.venv`. The refresh command looks in
+`../metkagram/research_core/source/annotation_service` by default. Set
+`METKAGRAM_ANNOTATION_DIR` for a different location. To reuse a running
+service, set `METKAGRAM_ANNOTATION_URL` to its base URL. The lower-level
+`npm run annotations:practice` expects a running service on port 8080 by
+default and only runs the generator.
 Model overrides are `METKAGRAM_SPACY_EN_MODEL` and `METKAGRAM_SPACY_DE_MODEL`.
 The private `tests/test_learning_emphasis.py` exercises complex predicates,
 discontinuous German frames, inflection, ambiguous matches and UTF-16 offsets.
@@ -71,8 +140,7 @@ discontinuous German frames, inflection, ambiguous matches and UTF-16 offsets.
 In the public site checkout:
 
 ```sh
-npm run annotations:practice
-node scripts/annotation-refresh-audit.mjs
+npm run annotations:refresh
 npm run verify
 npm run test:e2e
 ```
@@ -95,8 +163,8 @@ It abstains when multiple targets compete or the editorial target cannot be
 located. This is bounded automated annotation, not independent linguistic review.
 Unresolved cases remain inspectable in `reports/annotation-refresh-review.json`.
 
-Three reviewed German imperative repairs are bound to exact source sentences
-(`LEX346:de:6`, `LEX383:de:6`, `GFI005:de:primary`). They correct the parser's
+The German imperative repairs are bound to exact source sentences
+(`LEX346:de:6`, `LEX383:de:6`, `GFI005:de:primary` and “Schau nach oben!”). They correct the parser's
 noun analysis of the initial imperative and its separable particle where present.
 They do not rewrite valid German or generalize to unrelated noun uses.
 

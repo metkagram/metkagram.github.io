@@ -12,7 +12,7 @@
     }
   },
   "spacy_version": "3.8.7",
-  "heuristics_version": "2026-09-19.8",
+  "heuristics_version": "2026-12-13.6",
   "patterns": 948,
   "study_sets": 109,
   "practice": {
@@ -23,16 +23,54 @@
     "en": 573,
     "de": 396
   },
-  "target_records": 8046,
-  "predicate_records": 12285,
-  "predicate_groups": 26209,
-  "german_discontinuous_predicates": 3448,
-  "review_records": 3390,
-  "review_reasons": {
-    "target-pattern-not-located": 3255,
-    "competing-pattern-matches": 59,
-    "insufficient-fixed-pattern-anchors": 16,
-    "predicate-not-located": 60
+  "coverage": {
+    "practice": {
+      "grammar_tags": 11376,
+      "gender_only": 0,
+      "no_marks": 0
+    },
+    "showcase": {
+      "grammar_tags": 910,
+      "gender_only": 8,
+      "no_marks": 51
+    }
   },
-  "errors": []
+  "practice_targets": {
+    "en": {
+      "primary": 805,
+      "examples": 3944,
+      "primary_review": 143,
+      "examples_review": 796,
+      "corrections": 60
+    },
+    "de": {
+      "primary": 743,
+      "examples": 3864,
+      "primary_review": 205,
+      "examples_review": 876,
+      "corrections": 55
+    }
+  },
+  "target_records": 9356,
+  "predicate_records": 12286,
+  "predicate_groups": 26088,
+  "german_discontinuous_predicates": 2877,
+  "review_records": 2079,
+  "review_reasons": {
+    "target-pattern-not-located": 1923,
+    "competing-pattern-matches": 81,
+    "insufficient-fixed-pattern-anchors": 16,
+    "predicate-not-located": 59
+  },
+  "errors": [],
+  "shared_openings": {
+    "checked": {
+      "en": 325,
+      "de": 317
+    },
+    "flagged": {
+      "en": 0,
+      "de": 0
+    }
+  }
 }

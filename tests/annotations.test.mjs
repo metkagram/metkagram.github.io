@@ -121,8 +121,45 @@ test("editorial decisions survive reprocessing the reading collection", () => {
   assert.deepEqual(marks("Do you have an elevator pitch ready?"), [["S", "you"], ["vI", "have"]]);
   assert.deepEqual(marks("Von Anfang an war klar, dass er erfolgreich sein wird.").at(-1), ["Hf", "wird"]);
   assert.deepEqual(marks("Schau nach oben!"), [["V", "Schau"]]);
+  const imperative = records.find(r => r.text === "Schau nach oben!");
+  assert.deepEqual(imperative.emphasis.review, []);
+  assert.deepEqual(imperative.emphasis.groups.filter(g => g.kind === "predicate").flatMap(g => g.segments.map(s => s.text)), ["Schau"]);
+  assert.deepEqual(marks("Good luck improving your conflict resolution skills!"), [["vP", "improving"]]);
+  assert.deepEqual(marks("Good luck developing your leadership skills!"), [["vP", "developing"]]);
+  assert.deepEqual(marks("Good luck with your networking!"), []);
   for (const r of records.filter(r => r.text.startsWith("According to "))) {
     assert.ok(!r.spans.some(s => s.start === 0));
     assert.ok(!r.emphasis.groups.some(g => g.segments.some(s => s.text === "According")));
+  }
+});
+
+test("reader labels distinguish the perfect, a direct object and a fixed connector", () => {
+  const records = Object.values(loadContent().collections).flatMap(collections =>
+    Object.values(collections).flatMap(({ documents }) =>
+      documents.flatMap(doc => doc.annotations.map(a => a.canonical_annotation))));
+  const yoga = records.find(r => r.text.includes("it's been wonderful"));
+  assert.deepEqual(yoga.spans.filter(s => ["'s", "been"].includes(yoga.text.slice(s.start, s.end))).map(s => s.label), ["Hr", "vP"]);
+  const consider = records.find(r => r.text === "She considers the project challenging.");
+  assert.deepEqual(consider.spans.filter(s => s.label === "S").map(s => consider.text.slice(s.start, s.end)), ["She"]);
+  const exceptions = records.filter(r => r.text.includes("es sei denn"));
+  assert.ok(exceptions.length);
+  for (const r of exceptions) {
+    const start = r.text.indexOf("es sei denn");
+    assert.ok(!r.spans.some(s => start <= s.start && s.start < start + "es sei denn".length), r.text);
+    assert.ok(!r.emphasis.groups.some(g => g.kind === "predicate" && g.segments.some(s => s.text === "sei")), r.text);
+  }
+});
+
+test("both interfaces teach the same sentence with each tag on its own word", () => {
+  for (const locale of ["en", "ru"]) {
+    for (const [language, code, expected] of [
+      ["english", "en", "[S]We [V]learn language patterns and [Hf]will [vI]use them."],
+      ["german", "de", "[S]Wir [V]lernen [/→]die Muster und [Hf]werden [/→]sie [vI]benutzen."]
+    ]) {
+      const html = fs.readFileSync(path.join("dist", locale, "explore", language, "annotation-rules/index.html"), "utf8");
+      const [, lang, sample] = html.match(/class="rules-sample">.*?<p lang="(en|de)">(.*?)<\/p>/s);
+      assert.equal(lang, code);
+      assert.equal(sample.replace(/<b [^>]+>(.*?)<\/b>&nbsp;/g, "[$1]").replace(/<[^>]+>/g, ""), expected);
+    }
   }
 });

@@ -22,6 +22,7 @@
     "annotations:migrate": "node scripts/annotations.mjs",
     "annotations:validate": "node scripts/annotations.mjs",
     "annotations:practice": "node scripts/generate-practice-annotations.mjs",
+    "annotations:refresh": "node scripts/refresh-annotations.mjs && node scripts/annotation-refresh-audit.mjs && npm run annotations:validate",
     "annotations:research": "node scripts/annotation-research.mjs",
     "research:h1:analyse": "node scripts/analyse-h1-pilot.mjs",
     "test": "node --test tests/*.test.mjs",

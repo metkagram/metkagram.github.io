@@ -4,7 +4,7 @@ const roles = {
   S: ["subject", "subject"], V: ["verb", "main verb"], vI: ["verb", "infinitive"],
   M: ["helper", "modal verb"], Hf: ["helper", "future helper"],
   Hr: ["helper", "result helper"], Hst: ["helper", "state helper"],
-  p2: ["function", "predicate complement"]
+  p2: ["function", "predicate complement"], vP: ["verb", "participle"]
 };
 
 function relabel(span, label) {
@@ -42,7 +42,10 @@ function german(record) {
       if (word === "war") relabel(mark, "V");
       if (word === "wird") relabel(mark, "Hf");
     }
-    if (text === "Bei ihm zu sein, macht mich glücklich." && word === "sein") mark.start = 0;
+    if (text === "Bei ihm zu sein, macht mich glücklich." && word === "sein") {
+      mark.start = 0;
+      relabel(mark, "S");
+    }
     if (text === "Wie wäre es, wenn ihr eine andere Route nehmen würdet?" && word === "ihr") relabel(mark, "S");
     if (text === "Wenn er das wollen würde, würde er es sagen." && word === "wollen") relabel(mark, "vI");
     if (["würde", "würden", "würdet"].includes(word)) {
@@ -74,6 +77,9 @@ function english(record) {
   }
   if (text.startsWith("I’m ")) addMark(record, "I", "S");
   if (text === "I enjoy writing and drawing.") addMark(record, "enjoy", "V");
+  // These -ing clauses express the activity the speaker wishes someone luck in.
+  if (text === "Good luck improving your conflict resolution skills!") addMark(record, "improving", "vP");
+  if (text === "Good luck developing your leadership skills!") addMark(record, "developing", "vP");
   if (text === "Once, when I was a kid, I got lost in a mall.") addMark(record, "got", "V");
   for (const mark of record.spans) {
     const word = text.slice(mark.start, mark.end);

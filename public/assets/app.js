@@ -75,9 +75,24 @@ function setupNativeLanguage() {
 function setupTagRules() {
   const triggers = [...document.querySelectorAll("[data-tag-trigger]")];
   if (!triggers.length) return;
-  const closeAll = (except) => triggers.forEach((trigger) => {
-    if (trigger !== except) trigger.setAttribute("aria-expanded", "false");
-  });
+  let expanded = null;
+  let linked = [];
+  const closeAll = () => {
+    expanded?.setAttribute("aria-expanded", "false");
+    expanded = null;
+    linked.forEach(part => part.classList.remove("is-linked-predicate"));
+    linked = [];
+  };
+  const highlightPredicate = (trigger) => {
+    if (!trigger.matches(".verb, .helper")) return;
+    const line = trigger.closest(".annotated-line, .pattern-comparison-language p");
+    const part = trigger.closest(".annotated-token")?.querySelector("[data-predicate-group]");
+    if (!line || !part) return;
+    linked = [...line.querySelectorAll("[data-predicate-group]")].filter(
+      node => node.dataset.predicateGroup === part.dataset.predicateGroup
+    );
+    linked.forEach(node => node.classList.add("is-linked-predicate"));
+  };
   triggers.forEach((trigger) => {
     const positionTooltip = () => {
       const tooltip = trigger.querySelector(".tag-tooltip");
@@ -101,13 +116,17 @@ function setupTagRules() {
     trigger.addEventListener("focus", positionTooltip);
     trigger.addEventListener("click", () => {
       const next = trigger.getAttribute("aria-expanded") !== "true";
-      closeAll(trigger);
-      trigger.setAttribute("aria-expanded", String(next));
-      if (next) positionTooltip();
+      closeAll();
+      if (next) {
+        expanded = trigger;
+        trigger.setAttribute("aria-expanded", "true");
+        highlightPredicate(trigger);
+        positionTooltip();
+      }
     });
     trigger.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
-        trigger.setAttribute("aria-expanded", "false");
+        closeAll();
         trigger.blur();
       }
     });
