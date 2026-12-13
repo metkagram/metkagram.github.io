@@ -51,10 +51,12 @@ function canonicalDataFiles(directory = DATA_ROOT) {
     });
 }
 
-function datasetFingerprint() {
+export function datasetFingerprint(dataRoot = DATA_ROOT) {
   const hash = crypto.createHash("sha256");
-  for (const file of canonicalDataFiles()) {
-    const relative = path.relative(DATA_ROOT, file).replaceAll(path.sep, "/");
+  for (const file of canonicalDataFiles(dataRoot)) {
+    const relative = path.relative(dataRoot, file).replaceAll(path.sep, "/");
+    // annotations:validate writes this local export from the source records already hashed here.
+    if (relative === "canonical-annotations.json") continue;
     const bytes = fs.readFileSync(file);
     hash.update(relative);
     hash.update("\0");

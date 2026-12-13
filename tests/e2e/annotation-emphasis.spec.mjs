@@ -2,6 +2,9 @@ import { test, expect } from '@playwright/test';
 
 test('refreshed EN/DE emphasis remains readable and grammar help works at viewport edges', async({page})=>{
  await page.goto('/en/practice/c1arg001/');
+ // The legacy route redirects before the destination's stylesheets finish loading.
+ await page.waitForURL('**/en/practice/patterns/*-c1arg001/', { waitUntil: 'load' });
+ await page.evaluate(() => document.fonts.ready);
  for(const language of ['en','de']){
   const sentence=page.locator(`.pattern-comparison-list > li:first-child [lang="${language}"] p`);
   await expect(sentence.locator('.emphasis-target').first()).toBeVisible();

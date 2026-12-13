@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import test from "node:test";
-import { ATTRIBUTION, getDatasetVersion } from "../src/provenance.mjs";
+import { gzipSync } from "node:zlib";
+import { ATTRIBUTION, datasetFingerprint, getDatasetVersion } from "../src/provenance.mjs";
 import { releaseLabel } from "../src/i18n.mjs";
 import { getLanguage } from "../src/language-registry.mjs";
 import {
@@ -27,6 +29,18 @@ function walk(directory, predicate, output = []) {
   }
   return output;
 }
+
+test("refreshing the local annotation export preserves the release fingerprint while edits to source annotations change it", t => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "metkagram-fingerprint-"));
+  t.after(() => fs.rmSync(root, { recursive: true, force: true }));
+  const practice = path.join(root, "pattern-annotations.json.gz");
+  fs.writeFileSync(practice, gzipSync('{"items":{}}'));
+  const clean = datasetFingerprint(root);
+  fs.writeFileSync(path.join(root, "canonical-annotations.json"), '{"items":[]}');
+  assert.equal(datasetFingerprint(root), clean);
+  fs.writeFileSync(practice, gzipSync('{"items":{"example":{"text":"Seit Montag warte ich."}}}'));
+  assert.notEqual(datasetFingerprint(root), clean);
+});
 
 test("committed CITATION.cff matches the canonical release state", () => {
   const committed = fs.readFileSync(path.join(ROOT, "CITATION.cff"), "utf8");
