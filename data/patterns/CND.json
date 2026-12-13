@@ -200,7 +200,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "If it weren’t for + noun/phrase, I wouldn’t + V",
+          "formula": "If it weren’t for + noun/phrase, I wouldn’t + V · Without + noun phrase, subject + wouldn’t + verb",
           "example": "If it weren’t for my team’s support, I wouldn’t have finished the project on time.",
           "translation": "Если бы не поддержка моей команды, я бы не закончил проект вовремя.",
           "examples": [
@@ -236,7 +236,7 @@
         },
         {
           "lang": "de",
-          "formula": "Ohne + Akkusativ, würde ich nicht + Infinitiv",
+          "formula": "Ohne + Akkusativ, würde ich nicht + Infinitiv · Ohne + Akkusativ, wäre ... nicht ...",
           "example": "Ohne die Unterstützung meines Teams würde ich das Projekt nicht rechtzeitig abgeschlossen haben.",
           "translation": "Если бы не поддержка моей команды, я бы не закончил проект вовремя.",
           "examples": [
@@ -272,8 +272,8 @@
         }
       ],
       "formulas": [
-        "If it weren’t for + noun/phrase, I wouldn’t + V",
-        "Ohne + Akkusativ, würde ich nicht + Infinitiv"
+        "If it weren’t for + noun/phrase, I wouldn’t + V · Without + noun phrase, subject + wouldn’t + verb",
+        "Ohne + Akkusativ, würde ich nicht + Infinitiv · Ohne + Akkusativ, wäre ... nicht ..."
       ],
       "gen": {
         "status": "generated",
@@ -295,7 +295,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Unless + present simple, will + V",
+          "formula": "Unless + present simple, will + V · If + negative present simple, will or might + verb",
           "example": "Unless you submit the report today, no one will review it tomorrow.",
           "translation": "Если не отправишь отчёт сегодня, завтра никто не посмотрит.",
           "examples": [
@@ -331,7 +331,7 @@
         },
         {
           "lang": "de",
-          "formula": "Wenn ... nicht + present, wird + Infinitiv",
+          "formula": "Wenn ... nicht + present, wird + Infinitiv · Wenn/Falls + Präsens, Präsens oder Modalverb",
           "example": "Wenn du den Bericht nicht heute einreichst, wird ihn morgen niemand prüfen.",
           "translation": "Не сдашь отчёт сегодня — завтра никто не посмотрит.",
           "examples": [
@@ -367,8 +367,8 @@
         }
       ],
       "formulas": [
-        "Unless + present simple, will + V",
-        "Wenn ... nicht + present, wird + Infinitiv"
+        "Unless + present simple, will + V · If + negative present simple, will or might + verb",
+        "Wenn ... nicht + present, wird + Infinitiv · Wenn/Falls + Präsens, Präsens oder Modalverb"
       ],
       "gen": {
         "status": "generated",
@@ -390,7 +390,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Provided (that) + present simple, will + V",
+          "formula": "Provided (that) + present simple, will + V · Provided + present simple, can + V",
           "example": "Provided (that) all data is ready, we will launch the report on Friday.",
           "translation": "При условии, что все данные готовы, мы запустим отчёт в пятницу.",
           "examples": [
@@ -426,7 +426,7 @@
         },
         {
           "lang": "de",
-          "formula": "Vorausgesetzt, dass + present, wird + Infinitiv",
+          "formula": "Vorausgesetzt, dass + present, wird + Infinitiv · Vorausgesetzt, dass + Präsens, Präsens oder Modalverb",
           "example": "Vorausgesetzt, dass alle Daten fertig sind, werden wir den Bericht am Freitag veröffentlichen.",
           "translation": "Данные готовы — отчёт запустим в пятницу.",
           "examples": [
@@ -462,8 +462,8 @@
         }
       ],
       "formulas": [
-        "Provided (that) + present simple, will + V",
-        "Vorausgesetzt, dass + present, wird + Infinitiv"
+        "Provided (that) + present simple, will + V · Provided + present simple, can + V",
+        "Vorausgesetzt, dass + present, wird + Infinitiv · Vorausgesetzt, dass + Präsens, Präsens oder Modalverb"
       ],
       "gen": {
         "status": "generated",
@@ -580,7 +580,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Even if + present simple, will + V",
+          "formula": "Even if + present simple, will + V · Even if + present simple, modal or imperative",
           "example": "Even if it rains tomorrow, we will hold the event outside.",
           "translation": "Даже если завтра пойдёт дождь, мы всё равно проведём мероприятие на улице.",
           "examples": [
@@ -616,7 +616,7 @@
         },
         {
           "lang": "de",
-          "formula": "Selbst wenn + present, wird + Infinitiv",
+          "formula": "Selbst wenn + present, wird + Infinitiv · Selbst wenn + Präsens, Modalverb oder Imperativ",
           "example": "Selbst wenn es morgen regnet, werden wir die Veranstaltung draußen abhalten.",
           "translation": "Даже если завтра дождь, мы всё равно проведём мероприятие на улице.",
           "examples": [
@@ -652,8 +652,8 @@
         }
       ],
       "formulas": [
-        "Even if + present simple, will + V",
-        "Selbst wenn + present, wird + Infinitiv"
+        "Even if + present simple, will + V · Even if + present simple, modal or imperative",
+        "Selbst wenn + present, wird + Infinitiv · Selbst wenn + Präsens, Modalverb oder Imperativ"
       ],
       "gen": {
         "status": "generated",
@@ -770,7 +770,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "If + present simple, will + V",
+          "formula": "If + present simple, will + V · If + present simple, imperative",
           "example": "If you run into any issues, I will help you fix them.",
           "translation": "Если вдруг будут проблемы, я помогу их решить.",
           "examples": [
@@ -806,7 +806,7 @@
         },
         {
           "lang": "de",
-          "formula": "Wenn + present, wird + Infinitiv",
+          "formula": "Wenn + present, wird + Infinitiv · Wenn + Präsens, Präsens oder Imperativ",
           "example": "Wenn du auf Probleme stößt, werde ich dir helfen, sie zu lösen.",
           "translation": "Если вдруг возникнут проблемы, я помогу их решить.",
           "examples": [
@@ -842,8 +842,8 @@
         }
       ],
       "formulas": [
-        "If + present simple, will + V",
-        "Wenn + present, wird + Infinitiv"
+        "If + present simple, will + V · If + present simple, imperative",
+        "Wenn + present, wird + Infinitiv · Wenn + Präsens, Präsens oder Imperativ"
       ],
       "gen": {
         "status": "generated",
@@ -901,7 +901,7 @@
         },
         {
           "lang": "de",
-          "formula": "Für den Fall, dass + present, wird + Infinitiv",
+          "formula": "Für den Fall, dass + present, wird + Infinitiv · Für den Fall, dass + Präsens, Präsens oder Imperativ",
           "example": "Für den Fall, dass du mehr Zeit brauchst, werden wir die Frist verlängern.",
           "translation": "Если вдруг понадобится больше времени, мы продлим срок.",
           "examples": [
@@ -938,7 +938,7 @@
       ],
       "formulas": [
         "In case + present simple, will + V",
-        "Für den Fall, dass + present, wird + Infinitiv"
+        "Für den Fall, dass + present, wird + Infinitiv · Für den Fall, dass + Präsens, Präsens oder Imperativ"
       ],
       "gen": {
         "status": "generated",
@@ -960,7 +960,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "If it hadn’t been for + noun, I would have + V3",
+          "formula": "If it hadn’t been for + noun, I would have + V3 · If not for + noun, subject + would (have) ...",
           "example": "If it hadn’t been for the budget cut, I would have finished the project earlier.",
           "translation": "Если бы не сокращение бюджета, я бы закончил проект раньше.",
           "examples": [
@@ -996,7 +996,7 @@
         },
         {
           "lang": "de",
-          "formula": "Wenn es nicht ... gegeben hätte, hätte ich + Partizip II",
+          "formula": "Wenn es nicht ... gegeben hätte, hätte ich + Partizip II · Wenn es ... nicht gegeben hätte, würde/wäre ... heute/jetzt ...",
           "example": "Wenn es die Budgetkürzung nicht gegeben hätte, hätte ich das Projekt früher abgeschlossen.",
           "translation": "Если бы не сокращение бюджета, я бы закончил проект раньше.",
           "examples": [
@@ -1032,8 +1032,8 @@
         }
       ],
       "formulas": [
-        "If it hadn’t been for + noun, I would have + V3",
-        "Wenn es nicht ... gegeben hätte, hätte ich + Partizip II"
+        "If it hadn’t been for + noun, I would have + V3 · If not for + noun, subject + would (have) ...",
+        "Wenn es nicht ... gegeben hätte, hätte ich + Partizip II · Wenn es ... nicht gegeben hätte, würde/wäre ... heute/jetzt ..."
       ],
       "gen": {
         "status": "generated",
@@ -1150,7 +1150,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Whether + subject + V or not, subject + will + V",
+          "formula": "Whether + subject + V or not, subject + will + V · Whether ... or not, present simple",
           "example": "Whether you support me or not, I will continue with this plan.",
           "translation": "Независимо от того, поддержишь ты меня или нет, я продолжу этот план.",
           "examples": [
@@ -1186,7 +1186,7 @@
         },
         {
           "lang": "de",
-          "formula": "Egal ob + subject + Verb, wird + subject + Infinitiv",
+          "formula": "Egal ob + subject + Verb, wird + subject + Infinitiv · Egal ob ... oder nicht, Präsens",
           "example": "Egal ob du mich unterstützt oder nicht, ich werde diesen Plan weiterverfolgen.",
           "translation": "Поддержишь ты меня или нет — я всё равно продолжу этот план.",
           "examples": [
@@ -1222,8 +1222,8 @@
         }
       ],
       "formulas": [
-        "Whether + subject + V or not, subject + will + V",
-        "Egal ob + subject + Verb, wird + subject + Infinitiv"
+        "Whether + subject + V or not, subject + will + V · Whether ... or not, present simple",
+        "Egal ob + subject + Verb, wird + subject + Infinitiv · Egal ob ... oder nicht, Präsens"
       ],
       "gen": {
         "status": "generated",
@@ -1245,7 +1245,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "As soon as + present simple, will + V",
+          "formula": "As soon as + present simple, will + V · As soon as + present simple, imperative or can + V",
           "example": "As soon as we sign the contract, we will start the project.",
           "translation": "Как только подпишем контракт, начнём проект.",
           "examples": [
@@ -1281,7 +1281,7 @@
         },
         {
           "lang": "de",
-          "formula": "Sobald + present, wird + subject + Infinitiv",
+          "formula": "Sobald + present, wird + subject + Infinitiv · Sobald + Präsens, Imperativ oder Modalverb",
           "example": "Sobald wir den Vertrag unterschreiben, werden wir mit dem Projekt beginnen.",
           "translation": "Как только подпишем контракт, начнём проект.",
           "examples": [
@@ -1317,8 +1317,8 @@
         }
       ],
       "formulas": [
-        "As soon as + present simple, will + V",
-        "Sobald + present, wird + subject + Infinitiv"
+        "As soon as + present simple, will + V · As soon as + present simple, imperative or can + V",
+        "Sobald + present, wird + subject + Infinitiv · Sobald + Präsens, Imperativ oder Modalverb"
       ],
       "gen": {
         "status": "generated",

@@ -10,7 +10,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "It’s not worth + V-ing",
+          "formula": "It’s not worth + V-ing · Is it worth + V-ing?",
           "example": "It’s not worth mentioning old mistakes now.",
           "translation": "Засохшее дерево не поливай: не стоит упоминать старые ошибки сейчас.",
           "examples": [
@@ -46,7 +46,7 @@
         },
         {
           "lang": "de",
-          "formula": "Es lohnt sich nicht, + zu + Infinitiv",
+          "formula": "Es lohnt sich nicht, + zu + Infinitiv · Lohnt es sich, ... zu + Infinitiv?",
           "example": "Es lohnt sich nicht, alte Fehler jetzt zu erwähnen.",
           "translation": "Не стоит упоминать старые ошибки сейчас.",
           "examples": [
@@ -82,8 +82,8 @@
         }
       ],
       "formulas": [
-        "It’s not worth + V-ing",
-        "Es lohnt sich nicht, + zu + Infinitiv"
+        "It’s not worth + V-ing · Is it worth + V-ing?",
+        "Es lohnt sich nicht, + zu + Infinitiv · Lohnt es sich, ... zu + Infinitiv?"
       ],
       "gen": {
         "status": "generated",
@@ -105,7 +105,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "It’s no use + V-ing",
+          "formula": "It’s no use + V-ing · There’s no point in + V-ing",
           "example": "It’s no use discussing the new deadline if we lack resources.",
           "translation": "Кричишь в колодец: бесполезно обсуждать новый дедлайн, если не хватает ресурсов.",
           "examples": [
@@ -177,7 +177,7 @@
         }
       ],
       "formulas": [
-        "It’s no use + V-ing",
+        "It’s no use + V-ing · There’s no point in + V-ing",
         "Es hat keinen Sinn, + zu + Infinitiv"
       ],
       "gen": {
@@ -336,8 +336,8 @@
           "translation": "Я с нетерпением жду обсуждения деталей на встрече.",
           "examples": [
             {
-              "text": "Wir freuen uns darauf, das neue Produkt **zu launchen**.",
-              "translation_ru": "Мы с нетерпением ждем запуска нового продукта."
+              "text": "Wir freuen uns darauf, das neue Produkt **auf den Markt zu bringen**.",
+              "translation_ru": "Мы с нетерпением ждём выхода нового продукта на рынок."
             },
             {
               "text": "Sie freut sich darauf, dich morgen **zu treffen**.",
@@ -485,7 +485,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "get used to + V-ing",
+          "formula": "get used to + V-ing · get used to + noun",
           "example": "I’m getting used to managing a larger team.",
           "translation": "Я привыкаю управлять большей командой.",
           "examples": [
@@ -521,7 +521,7 @@
         },
         {
           "lang": "de",
-          "formula": "sich daran gewöhnen, + zu + Infinitiv",
+          "formula": "sich daran gewöhnen, + zu + Infinitiv · sich an + Akk gewöhnen",
           "example": "Ich gewöhne mich daran, ein größeres Team zu leiten.",
           "translation": "Я привыкаю управлять большей командой.",
           "examples": [
@@ -557,8 +557,8 @@
         }
       ],
       "formulas": [
-        "get used to + V-ing",
-        "sich daran gewöhnen, + zu + Infinitiv"
+        "get used to + V-ing · get used to + noun",
+        "sich daran gewöhnen, + zu + Infinitiv · sich an + Akk gewöhnen"
       ],
       "gen": {
         "status": "generated",
@@ -675,7 +675,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to be worth + V-ing",
+          "formula": "to be worth + V-ing · be worth + noun",
           "example": "This idea is worth exploring further.",
           "translation": "Эту идею стоит изучить глубже.",
           "examples": [
@@ -711,7 +711,7 @@
         },
         {
           "lang": "de",
-          "formula": "es lohnt sich, + zu + Infinitiv",
+          "formula": "es lohnt sich, + zu + Infinitiv · sich lohnen",
           "example": "Es lohnt sich, diese Idee weiter zu erforschen.",
           "translation": "Эту идею стоит изучить глубже.",
           "examples": [
@@ -747,8 +747,8 @@
         }
       ],
       "formulas": [
-        "to be worth + V-ing",
-        "es lohnt sich, + zu + Infinitiv"
+        "to be worth + V-ing · be worth + noun",
+        "es lohnt sich, + zu + Infinitiv · sich lohnen"
       ],
       "gen": {
         "status": "generated",
@@ -770,7 +770,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "prefer + V-ing + to + V-ing",
+          "formula": "prefer + V-ing + to + V-ing · prefer + V-ing + to + noun",
           "example": "I prefer working from home to commuting every day.",
           "translation": "Я предпочитаю работать из дома, а не ездить каждый день.",
           "examples": [
@@ -842,7 +842,7 @@
         }
       ],
       "formulas": [
-        "prefer + V-ing + to + V-ing",
+        "prefer + V-ing + to + V-ing · prefer + V-ing + to + noun",
         "etwas + lieber + als + etwas + machen"
       ],
       "gen": {

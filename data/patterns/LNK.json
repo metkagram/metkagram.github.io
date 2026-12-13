@@ -105,7 +105,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "in order to + V",
+          "formula": "in order to + V · to + verb of purpose",
           "example": "We chose this tool in order to save time.",
           "translation": "Нажали «быстрый старт»: мы выбрали этот инструмент, чтобы сэкономить время.",
           "examples": [
@@ -177,7 +177,7 @@
         }
       ],
       "formulas": [
-        "in order to + V",
+        "in order to + V · to + verb of purpose",
         "um + zu + Infinitiv"
       ],
       "gen": {
@@ -200,7 +200,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "so that + subject + could/would + V",
+          "formula": "so that + subject + could/would + V · so (that) + present simple / can or will + verb",
           "example": "I did it so that we could avoid mistakes.",
           "translation": "Проложил мост: я сделал это, чтобы мы могли избежать ошибок.",
           "examples": [
@@ -272,7 +272,7 @@
         }
       ],
       "formulas": [
-        "so that + subject + could/would + V",
+        "so that + subject + could/would + V · so (that) + present simple / can or will + verb",
         "damit + subject + Verb"
       ],
       "gen": {
@@ -390,7 +390,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "with the aim of + V-ing",
+          "formula": "with the aim of + V-ing · in order to + verb",
           "example": "We introduced this policy with the aim of reducing errors.",
           "translation": "Мы внедрили эту политику с целью уменьшить количество ошибок.",
           "examples": [
@@ -426,7 +426,7 @@
         },
         {
           "lang": "de",
-          "formula": "mit dem Ziel, + zu + Infinitiv",
+          "formula": "mit dem Ziel, + zu + Infinitiv · um ... zu + Infinitiv",
           "example": "Wir haben diese Richtlinie mit dem Ziel eingeführt, Fehler zu reduzieren.",
           "translation": "Мы внедрили эту политику с целью уменьшить количество ошибок.",
           "examples": [
@@ -462,8 +462,8 @@
         }
       ],
       "formulas": [
-        "with the aim of + V-ing",
-        "mit dem Ziel, + zu + Infinitiv"
+        "with the aim of + V-ing · in order to + verb",
+        "mit dem Ziel, + zu + Infinitiv · um ... zu + Infinitiv"
       ],
       "gen": {
         "status": "generated",
@@ -580,7 +580,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "As soon as + subject + verb, subject + will + verb",
+          "formula": "As soon as + subject + verb, subject + will + verb · As soon as + present simple, imperative",
           "example": "As soon as we finish, we’ll send it to you.",
           "translation": "Как только мы закончим, сразу отправим тебе.",
           "examples": [
@@ -616,7 +616,7 @@
         },
         {
           "lang": "de",
-          "formula": "Sobald + subject + verb, wird + subject + Infinitiv",
+          "formula": "Sobald + subject + verb, wird + subject + Infinitiv · Sobald + Präsens, Imperativ",
           "example": "Sobald wir fertig sind, werden wir es dir schicken.",
           "translation": "Как только мы закончим, сразу отправим тебе.",
           "examples": [
@@ -652,8 +652,8 @@
         }
       ],
       "formulas": [
-        "As soon as + subject + verb, subject + will + verb",
-        "Sobald + subject + verb, wird + subject + Infinitiv"
+        "As soon as + subject + verb, subject + will + verb · As soon as + present simple, imperative",
+        "Sobald + subject + verb, wird + subject + Infinitiv · Sobald + Präsens, Imperativ"
       ],
       "gen": {
         "status": "generated",
@@ -675,7 +675,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Hardly + had + subject + Past Participle when + subject + verb",
+          "formula": "Hardly + had + subject + Past Participle when + subject + verb · No sooner had + subject + past participle + than ...",
           "example": "Hardly had we started when the client called.",
           "translation": "Едва мы начали, как тут же позвонил клиент.",
           "examples": [
@@ -747,7 +747,7 @@
         }
       ],
       "formulas": [
-        "Hardly + had + subject + Past Participle when + subject + verb",
+        "Hardly + had + subject + Past Participle when + subject + verb · No sooner had + subject + past participle + than ...",
         "Kaum + hatte + subject + Partizip II, als + subject + verb"
       ],
       "gen": {
@@ -865,7 +865,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Once + subject + present simple, subject + will + verb",
+          "formula": "Once + subject + present simple, subject + will + verb · As soon as + present simple, subject + will + verb",
           "example": "Once we finish this phase, we will move to the next one.",
           "translation": "Как только мы завершим этот этап, сразу перейдём к следующему.",
           "examples": [
@@ -937,7 +937,7 @@
         }
       ],
       "formulas": [
-        "Once + subject + present simple, subject + will + verb",
+        "Once + subject + present simple, subject + will + verb · As soon as + present simple, subject + will + verb",
         "Sobald + subject + present, wird + subject + verb + Infinitiv"
       ],
       "gen": {

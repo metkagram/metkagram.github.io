@@ -200,7 +200,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "struggle",
+          "formula": "struggle · face difficulties",
           "example": "She had **to struggle** for years before she was taken seriously.",
           "translation": "Ей пришлось бороться годами, прежде чем её начали воспринимать всерьёз.",
           "examples": [
@@ -236,7 +236,7 @@
         },
         {
           "lang": "de",
-          "formula": "der Kampf / sich abmühen",
+          "formula": "der Kampf / sich abmühen · kämpfen / auf Schwierigkeiten stoßen / Schwierigkeiten haben",
           "example": "Sie musste jahrelang kämpfen, bevor man sie ernst nahm.",
           "translation": "Ей пришлось бороться годами, прежде чем её начали воспринимать всерьёз.",
           "examples": [
@@ -272,8 +272,8 @@
         }
       ],
       "formulas": [
-        "struggle",
-        "der Kampf / sich abmühen"
+        "struggle · face difficulties",
+        "der Kampf / sich abmühen · kämpfen / auf Schwierigkeiten stoßen / Schwierigkeiten haben"
       ],
       "gen": {
         "status": "generated",
@@ -485,7 +485,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "flaw",
+          "formula": "flaw · error / defect",
           "example": "The design has **a critical flaw** that could cause it to fail.",
           "translation": "В конструкции есть критический изъян, который может привести к сбою.",
           "examples": [
@@ -521,7 +521,7 @@
         },
         {
           "lang": "de",
-          "formula": "der Fehler / der Makel",
+          "formula": "der Fehler / der Makel · der Defekt",
           "example": "Das Design hat einen entscheidenden Fehler, der zum Scheitern führen kann.",
           "translation": "В конструкции есть критический изъян, который может привести к сбою.",
           "examples": [
@@ -557,8 +557,8 @@
         }
       ],
       "formulas": [
-        "flaw",
-        "der Fehler / der Makel"
+        "flaw · error / defect",
+        "der Fehler / der Makel · der Defekt"
       ],
       "gen": {
         "status": "generated",
@@ -580,7 +580,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to address + issue",
+          "formula": "to address + issue · address a problem / tackle an issue or problem / resolve an issue",
           "example": "We need **to address this issue** before it escalates.",
           "translation": "Нам нужно решить эту проблему, пока она не усугубилась.",
           "examples": [
@@ -652,7 +652,7 @@
         }
       ],
       "formulas": [
-        "to address + issue",
+        "to address + issue · address a problem / tackle an issue or problem / resolve an issue",
         "das Problem / das Thema"
       ],
       "gen": {
@@ -675,7 +675,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to have a drawback / to face a drawback",
+          "formula": "to have a drawback / to face a drawback · face a disadvantage",
           "example": "This solution has **one major drawback** — it's too expensive.",
           "translation": "У этого решения есть один серьёзный недостаток — оно слишком дорогое.",
           "examples": [
@@ -747,7 +747,7 @@
         }
       ],
       "formulas": [
-        "to have a drawback / to face a drawback",
+        "to have a drawback / to face a drawback · face a disadvantage",
         "einen Nachteil haben / auf einen Nachteil stoßen"
       ],
       "gen": {
@@ -806,7 +806,7 @@
         },
         {
           "lang": "de",
-          "formula": "einen Engpass verursachen / erkennen / beseitigen",
+          "formula": "einen Engpass verursachen / erkennen / beseitigen · Engpässe schaffen",
           "example": "Wir müssen den Engpass in unserem Ablauf erkennen.",
           "translation": "Нам нужно найти узкое место в нашем процессе.",
           "examples": [
@@ -843,7 +843,7 @@
       ],
       "formulas": [
         "to create / face / identify a bottleneck",
-        "einen Engpass verursachen / erkennen / beseitigen"
+        "einen Engpass verursachen / erkennen / beseitigen · Engpässe schaffen"
       ],
       "gen": {
         "status": "generated",
@@ -996,8 +996,8 @@
         },
         {
           "lang": "de",
-          "formula": "mit einer Einschränkung konfrontiert sein / eine Einschränkung auferlegen / überwinden",
-          "example": "Wir stehen unter erheblichem Zeitdruck bei diesem Projekt.",
+          "formula": "mit einer Einschränkung konfrontiert sein / eine Einschränkung auferlegen / überwinden · Beschränkungen",
+          "example": "Bei diesem Projekt sind wir mit erheblichen zeitlichen **Einschränkungen** konfrontiert.",
           "translation": "Мы столкнулись с серьёзными ограничениями по времени в этом проекте.",
           "examples": [
             {
@@ -1033,7 +1033,7 @@
       ],
       "formulas": [
         "to face / impose / overcome a constraint",
-        "mit einer Einschränkung konfrontiert sein / eine Einschränkung auferlegen / überwinden"
+        "mit einer Einschränkung konfrontiert sein / eine Einschränkung auferlegen / überwinden · Beschränkungen"
       ],
       "gen": {
         "status": "generated",
@@ -1060,32 +1060,32 @@
           "translation": "Отчёт показал несколько серьёзных слабых мест в системе.",
           "examples": [
             {
-              "text": "I need to **address** my **weakness** in public speaking.",
-              "translation_ru": "Мне нужно поработать над своей слабостью в публичных выступлениях."
+              "text": "I need to **address** a **shortcoming** in my presentations. I rarely leave time for questions.",
+              "translation_ru": "Мне нужно исправить один недостаток моих выступлений. Я редко оставляю время на вопросы."
             },
             {
               "text": "She finally **overcame** her **weakness** for sweets.",
               "translation_ru": "Она наконец-то преодолела свою слабость к сладкому."
             },
             {
-              "text": "The team **revealed** a critical **weakness** in the software.",
-              "translation_ru": "Команда выявила критическую слабость в программном обеспечении."
+              "text": "A failed payment **exposed** a serious **shortcoming** in the software.",
+              "translation_ru": "Неудачный платёж выявил серьёзный недостаток программы."
             },
             {
               "text": "Have you **addressed** your **weakness** in time management?",
               "translation_ru": "Ты разобрался со своей слабостью в управлении временем?"
             },
             {
-              "text": "They must **overcome** their **weakness** in negotiation skills.",
-              "translation_ru": "Им нужно преодолеть свою слабость в навыках переговоров."
+              "text": "Our negotiating strategy **has** one major **shortcoming**. We never agree on a fallback position.",
+              "translation_ru": "У нашей стратегии переговоров есть серьёзный недостаток. Мы никогда не договариваемся о запасном варианте."
             },
             {
-              "text": "The report **revealed** a hidden **weakness** in the network.",
-              "translation_ru": "Отчет выявил скрытую слабость в сети."
+              "text": "The report **exposed** several **shortcomings** in the way we monitor the network.",
+              "translation_ru": "В отчёте выявили несколько недостатков в нашей системе мониторинга сети."
             },
             {
-              "text": "We need to **address** this **weakness** before the launch.",
-              "translation_ru": "Нам нужно устранить эту слабость перед запуском."
+              "text": "Can we **address** this **shortcoming** before the launch without delaying the release?",
+              "translation_ru": "Сможем ли мы устранить этот недостаток до запуска, не сдвигая срок выпуска?"
             }
           ]
         },
@@ -1186,12 +1186,12 @@
         },
         {
           "lang": "de",
-          "formula": "unter Überlastung leiden / eine Überlastung verursachen",
+          "formula": "unter Überlastung leiden / eine Überlastung verursachen · die Überlastung",
           "example": "Sie **leidet unter mentaler Überlastung** durch ständigen Stress.",
           "translation": "Она страдает от ментальной перегрузки из-за постоянного стресса.",
           "examples": [
             {
-              "text": "Wir müssen **eine Systemüberlastung vermeiden** während des Updates.",
+              "text": "Wir müssen während des Updates **eine Systemüberlastung vermeiden**.",
               "translation_ru": "Нам нужно избежать перегрузки системы во время обновления."
             },
             {
@@ -1223,7 +1223,7 @@
       ],
       "formulas": [
         "to experience / cause / suffer from overload",
-        "unter Überlastung leiden / eine Überlastung verursachen"
+        "unter Überlastung leiden / eine Überlastung verursachen · die Überlastung"
       ],
       "gen": {
         "status": "generated",
@@ -1376,7 +1376,7 @@
         },
         {
           "lang": "de",
-          "formula": "mit Unsicherheit konfrontiert sein / in Unsicherheit leben",
+          "formula": "mit Unsicherheit konfrontiert sein / in Unsicherheit leben · mit Unsicherheit umgehen / vor Unsicherheit stehen",
           "example": "Viele Menschen leben wegen der Wirtschaftskrise in Unsicherheit.",
           "translation": "Многие живут в условиях неопределённости из-за экономического кризиса.",
           "examples": [
@@ -1413,7 +1413,7 @@
       ],
       "formulas": [
         "to face / deal with / live in uncertainty",
-        "mit Unsicherheit konfrontiert sein / in Unsicherheit leben"
+        "mit Unsicherheit konfrontiert sein / in Unsicherheit leben · mit Unsicherheit umgehen / vor Unsicherheit stehen"
       ],
       "gen": {
         "status": "generated",
@@ -1625,7 +1625,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to have / face / accept limitations",
+          "formula": "to have / face / accept limitations · limits",
           "example": "Every system has its **limitations**, and we need to work within them.",
           "translation": "У любой системы есть свои ограничения, и нам нужно с ними считаться.",
           "examples": [
@@ -1697,7 +1697,7 @@
         }
       ],
       "formulas": [
-        "to have / face / accept limitations",
+        "to have / face / accept limitations · limits",
         "Grenzen haben / mit Begrenzungen umgehen / Einschränkungen akzeptieren"
       ],
       "gen": {
@@ -1910,7 +1910,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to make matters worse",
+          "formula": "to make matters worse · to add insult to injury / to top it all off",
           "example": "We were already late, and to **make matters worse**, the car broke down.",
           "translation": "Мы уже опаздывали, и, что ещё хуже, машина сломалась.",
           "examples": [
@@ -1982,7 +1982,7 @@
         }
       ],
       "formulas": [
-        "to make matters worse",
+        "to make matters worse · to add insult to injury / to top it all off",
         "um die Sache noch schlimmer zu machen"
       ],
       "gen": {
@@ -2290,7 +2290,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to be / get out of control",
+          "formula": "to be / get out of control · go out of control",
           "example": "The situation got completely **out of control** during the meeting.",
           "translation": "Ситуация на встрече полностью вышла из-под контроля.",
           "examples": [
@@ -2362,7 +2362,7 @@
         }
       ],
       "formulas": [
-        "to be / get out of control",
+        "to be / get out of control · go out of control",
         "außer Kontrolle geraten / sein"
       ],
       "gen": {
@@ -2385,7 +2385,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to do something to no avail",
+          "formula": "to do something to no avail · in vain",
           "example": "They tried to fix the bug all night, **but to no avail**.",
           "translation": "Они пытались исправить баг всю ночь, но безрезультатно.",
           "examples": [
@@ -2457,7 +2457,7 @@
         }
       ],
       "formulas": [
-        "to do something to no avail",
+        "to do something to no avail · in vain",
         "etwas vergeblich tun / ohne Erfolg versuchen"
       ],
       "gen": {
@@ -2896,7 +2896,7 @@
         },
         {
           "lang": "de",
-          "formula": "sich deutlich / erheblich verbessern / verändern",
+          "formula": "sich deutlich / erheblich verbessern / verändern · erheblich + Verb",
           "example": "Unsere Ergebnisse haben sich nach der neuen Strategie deutlich verbessert.",
           "translation": "Наши результаты значительно улучшились после внедрения новой стратегии.",
           "examples": [
@@ -2933,7 +2933,7 @@
       ],
       "formulas": [
         "to increase / change / improve significantly",
-        "sich deutlich / erheblich verbessern / verändern"
+        "sich deutlich / erheblich verbessern / verändern · erheblich + Verb"
       ],
       "gen": {
         "status": "generated",
@@ -3050,7 +3050,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "obviously + clause",
+          "formula": "obviously + clause · it is clear that + clause",
           "example": "**Obviously**, we need to rethink our strategy.",
           "translation": "Очевидно, что нам нужно пересмотреть стратегию.",
           "examples": [
@@ -3122,7 +3122,7 @@
         }
       ],
       "formulas": [
-        "obviously + clause",
+        "obviously + clause · it is clear that + clause",
         "offensichtlich + Verb / Klar ist, dass ..."
       ],
       "gen": {
@@ -3430,7 +3430,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "extremely + adjective / adverb",
+          "formula": "extremely + adjective / adverb · incredibly + adjective",
           "example": "She was **extremely disappointed by** the outcome.",
           "translation": "Она была крайне разочарована результатом.",
           "examples": [
@@ -3502,7 +3502,7 @@
         }
       ],
       "formulas": [
-        "extremely + adjective / adverb",
+        "extremely + adjective / adverb · incredibly + adjective",
         "äußerst / extrem + Adjektiv / Adverb"
       ],
       "gen": {
@@ -3525,7 +3525,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "somewhat + adjective / modified verb",
+          "formula": "somewhat + adjective / modified verb · a bit + adjective",
           "example": "The task was **somewhat easier** than I had feared.",
           "translation": "Задание оказалось отчасти проще, чем я ожидал.",
           "examples": [
@@ -3597,7 +3597,7 @@
         }
       ],
       "formulas": [
-        "somewhat + adjective / modified verb",
+        "somewhat + adjective / modified verb · a bit + adjective",
         "etwas / einigermaßen + Adjektiv / Adverb"
       ],
       "gen": {
@@ -3620,7 +3620,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "overall + clause / as an adverb",
+          "formula": "overall + clause / as an adverb · as a whole",
           "example": "**Overall**, the feedback was positive despite some minor issues.",
           "translation": "В целом, отзывы были положительными, несмотря на мелкие проблемы.",
           "examples": [
@@ -3692,7 +3692,7 @@
         }
       ],
       "formulas": [
-        "overall + clause / as an adverb",
+        "overall + clause / as an adverb · as a whole",
         "insgesamt / im Großen und Ganzen + Verb"
       ],
       "gen": {
@@ -3905,7 +3905,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to some extent + clause / verb",
+          "formula": "to some extent + clause / verb · to a certain degree",
           "example": "**To some extent**, I agree with your point of view.",
           "translation": "В какой-то степени я согласен с твоей точкой зрения.",
           "examples": [
@@ -3977,7 +3977,7 @@
         }
       ],
       "formulas": [
-        "to some extent + clause / verb",
+        "to some extent + clause / verb · to a certain degree",
         "zum Teil / in gewissem Maße + Verb"
       ],
       "gen": {
@@ -4095,7 +4095,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "in fact + clause / as clarification",
+          "formula": "in fact + clause / as clarification · as a matter of fact",
           "example": "In fact, he never agreed to the proposal.",
           "translation": "На самом деле он никогда не соглашался на это предложение.",
           "examples": [
@@ -4167,7 +4167,7 @@
         }
       ],
       "formulas": [
-        "in fact + clause / as clarification",
+        "in fact + clause / as clarification · as a matter of fact",
         "tatsächlich / in Wirklichkeit + Verb"
       ],
       "gen": {
@@ -4285,7 +4285,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "as far as I’m concerned + clause",
+          "formula": "as far as I’m concerned + clause · from my perspective",
           "example": "**As far as I’m concerned**, the case is closed.",
           "translation": "Насколько я понимаю, дело закрыто.",
           "examples": [
@@ -4295,7 +4295,7 @@
             },
             {
               "text": "**From my perspective**, the solution seems effective.",
-              "translation_ru": "Лично для меня, решение кажется эффективным."
+              "translation_ru": "На мой взгляд, решение кажется эффективным."
             },
             {
               "text": "**As far as I'm concerned**, you're doing a great job.",
@@ -4303,7 +4303,7 @@
             },
             {
               "text": "**From my perspective**, the deadline is too tight.",
-              "translation_ru": "Лично для меня, срок слишком сжатый."
+              "translation_ru": "На мой взгляд, срок слишком сжатый."
             },
             {
               "text": "**As far as I'm concerned**, this is the right decision.",
@@ -4311,7 +4311,7 @@
             },
             {
               "text": "**From my perspective**, AI will transform industries.",
-              "translation_ru": "Лично для меня, ИИ изменит индустрии."
+              "translation_ru": "На мой взгляд, ИИ изменит индустрии."
             },
             {
               "text": "**As far as I'm concerned**, the report is accurate.",
@@ -4321,7 +4321,7 @@
         },
         {
           "lang": "de",
-          "formula": "soweit es mich betrifft / meiner Meinung nach + Verb",
+          "formula": "soweit es mich betrifft / meiner Meinung nach + Verb · aus meiner Sicht",
           "example": "Soweit es mich betrifft, ist die Sache erledigt.",
           "translation": "Насколько я понимаю, дело закрыто.",
           "examples": [
@@ -4330,24 +4330,24 @@
               "translation_ru": "Насколько я понимаю, это лучшее решение."
             },
             {
-              "text": "**Aus meiner Sicht**, sollten wir vorsichtig sein.",
-              "translation_ru": "Лично для меня, нам следует быть осторожными."
+              "text": "**Aus meiner Sicht** sollten wir vorsichtig sein.",
+              "translation_ru": "На мой взгляд, нам стоит быть осторожнее."
             },
             {
               "text": "**Soweit es mich betrifft**, ist das Problem gelöst.",
               "translation_ru": "Насколько я понимаю, проблема решена."
             },
             {
-              "text": "**Aus meiner Sicht**, ist das Angebot fair.",
-              "translation_ru": "Лично для меня, предложение справедливо."
+              "text": "**Aus meiner Sicht** ist das Angebot fair.",
+              "translation_ru": "На мой взгляд, это справедливое предложение."
             },
             {
               "text": "**Soweit es mich betrifft**, können wir starten.",
               "translation_ru": "Насколько я понимаю, мы можем начинать."
             },
             {
-              "text": "**Aus meiner Sicht**, ist die Technologie zukunftssicher.",
-              "translation_ru": "Лично для меня, технология устойчива."
+              "text": "**Aus meiner Sicht** ist die Technologie zukunftssicher.",
+              "translation_ru": "На мой взгляд, у этой технологии есть будущее."
             },
             {
               "text": "**Soweit es mich betrifft**, ist der Vertrag in Ordnung.",
@@ -4357,8 +4357,8 @@
         }
       ],
       "formulas": [
-        "as far as I’m concerned + clause",
-        "soweit es mich betrifft / meiner Meinung nach + Verb"
+        "as far as I’m concerned + clause · from my perspective",
+        "soweit es mich betrifft / meiner Meinung nach + Verb · aus meiner Sicht"
       ],
       "gen": {
         "status": "generated",
@@ -4380,7 +4380,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "frankly speaking + clause",
+          "formula": "frankly speaking + clause · to be honest",
           "example": "Frankly speaking, I don't think this approach will work.",
           "translation": "Если честно, я не думаю, что этот подход сработает.",
           "examples": [
@@ -4452,7 +4452,7 @@
         }
       ],
       "formulas": [
-        "frankly speaking + clause",
+        "frankly speaking + clause · to be honest",
         "ehrlich gesagt + Verb / offen gesagt"
       ],
       "gen": {
@@ -4475,7 +4475,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Let me just say this...",
+          "formula": "Let me just say this... · I want to make it clear that...",
           "example": "**Let me just say this** — we did everything we could.",
           "translation": "Позволь мне сказать одно — мы сделали всё, что могли.",
           "examples": [
@@ -4511,7 +4511,7 @@
         },
         {
           "lang": "de",
-          "formula": "Lass mich nur eines sagen...",
+          "formula": "Lass mich nur eines sagen... · Ich möchte klarstellen, dass...",
           "example": "Lass mich nur eines sagen: Wir haben wirklich alles gegeben.",
           "translation": "Позволь мне сказать одно: мы действительно сделали всё возможное.",
           "examples": [
@@ -4547,8 +4547,8 @@
         }
       ],
       "formulas": [
-        "Let me just say this...",
-        "Lass mich nur eines sagen..."
+        "Let me just say this... · I want to make it clear that...",
+        "Lass mich nur eines sagen... · Ich möchte klarstellen, dass..."
       ],
       "gen": {
         "status": "generated",
@@ -4570,7 +4570,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "The point is...",
+          "formula": "The point is... · What matters is... / The essence is...",
           "example": "**The point is** — we need to act now, not later.",
           "translation": "Суть в том, что действовать нужно сейчас, а не потом.",
           "examples": [
@@ -4606,7 +4606,7 @@
         },
         {
           "lang": "de",
-          "formula": "Der Punkt ist... / Worum es wirklich geht, ist...",
+          "formula": "Der Punkt ist... / Worum es wirklich geht, ist... · Die Essenz ist...",
           "example": "Der Punkt ist: Wir müssen jetzt handeln, nicht später.",
           "translation": "Суть в том, что нам нужно действовать сейчас, а не потом.",
           "examples": [
@@ -4642,8 +4642,8 @@
         }
       ],
       "formulas": [
-        "The point is...",
-        "Der Punkt ist... / Worum es wirklich geht, ist..."
+        "The point is... · What matters is... / The essence is...",
+        "Der Punkt ist... / Worum es wirklich geht, ist... · Die Essenz ist..."
       ],
       "gen": {
         "status": "generated",
@@ -4670,38 +4670,38 @@
           "translation": "Я пытаюсь сказать, что мы не можем продолжать в том же духе.",
           "examples": [
             {
-              "text": "**What I mean is** we should reconsider our options.",
-              "translation_ru": "Я имею в виду, что нам стоит пересмотреть наши варианты."
+              "text": "**What I’m trying to say is** that we should reconsider our options before signing the lease.",
+              "translation_ru": "Я пытаюсь сказать, что перед подписанием договора аренды нам стоит ещё раз обдумать все варианты."
             },
             {
               "text": "**What I’m trying to say is** you should trust your instincts.",
               "translation_ru": "Я пытаюсь сказать, что тебе стоит доверять своим инстинктам."
             },
             {
-              "text": "**What I mean is** the project needs more resources.",
-              "translation_ru": "Я имею в виду, что проекту нужно больше ресурсов."
+              "text": "Look, **what I’m trying to say is** that the project needs more resources.",
+              "translation_ru": "Послушай, я пытаюсь сказать, что для проекта нужно больше ресурсов."
             },
             {
               "text": "**What I’m trying to say is** he deserves another chance.",
               "translation_ru": "Я пытаюсь сказать, что он заслуживает ещё одного шанса."
             },
             {
-              "text": "**What I mean is** technology is evolving rapidly.",
-              "translation_ru": "Я имею в виду, что технологии быстро развиваются."
+              "text": "**What I’m trying to say is** that technology evolves faster than our training materials do.",
+              "translation_ru": "Я пытаюсь сказать, что технологии развиваются быстрее, чем мы успеваем обновлять учебные материалы."
             },
             {
               "text": "**What I’m trying to say is** we should act now.",
               "translation_ru": "Я пытаюсь сказать, что нам нужно действовать сейчас."
             },
             {
-              "text": "**What I mean is** your input is valuable.",
-              "translation_ru": "Я имею в виду, что твой вклад ценен."
+              "text": "**What I’m trying to say is**, your input matters even when we disagree.",
+              "translation_ru": "Я пытаюсь сказать, что твоё мнение важно, даже когда наши взгляды расходятся."
             }
           ]
         },
         {
           "lang": "de",
-          "formula": "Was ich sagen will, ist... / Worauf ich hinauswill, ist...",
+          "formula": "Was ich sagen will, ist... / Worauf ich hinauswill, ist... · Ich meine, ...",
           "example": "Was ich sagen will, ist: So können wir nicht weitermachen.",
           "translation": "Я пытаюсь сказать, что мы не можем так продолжать.",
           "examples": [
@@ -4738,7 +4738,7 @@
       ],
       "formulas": [
         "What I’m trying to say is...",
-        "Was ich sagen will, ist... / Worauf ich hinauswill, ist..."
+        "Was ich sagen will, ist... / Worauf ich hinauswill, ist... · Ich meine, ..."
       ],
       "gen": {
         "status": "generated",
@@ -4760,7 +4760,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "If you think about it...",
+          "formula": "If you think about it... · When you consider...",
           "example": "**If you think about it**, the delay might actually help us in the long run.",
           "translation": "Если подумать, задержка может даже помочь нам в долгосрочной перспективе.",
           "examples": [
@@ -4796,7 +4796,7 @@
         },
         {
           "lang": "de",
-          "formula": "Wenn man darüber nachdenkt...",
+          "formula": "Wenn man darüber nachdenkt... · Wenn Sie bedenken, ...",
           "example": "Wenn man darüber nachdenkt, könnte uns die Verzögerung langfristig sogar helfen.",
           "translation": "Если подумать, задержка может даже пойти нам на пользу в будущем.",
           "examples": [
@@ -4832,8 +4832,8 @@
         }
       ],
       "formulas": [
-        "If you think about it...",
-        "Wenn man darüber nachdenkt..."
+        "If you think about it... · When you consider...",
+        "Wenn man darüber nachdenkt... · Wenn Sie bedenken, ..."
       ],
       "gen": {
         "status": "generated",
@@ -4855,7 +4855,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "The way I see it...",
+          "formula": "The way I see it... · In my opinion...",
           "example": "**The way I see it**, we have two real options here.",
           "translation": "Как я это вижу, у нас здесь два реальных варианта.",
           "examples": [
@@ -4927,7 +4927,7 @@
         }
       ],
       "formulas": [
-        "The way I see it...",
+        "The way I see it... · In my opinion...",
         "So wie ich das sehe... / Meiner Ansicht nach..."
       ],
       "gen": {
@@ -4950,7 +4950,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "I’d put it this way...",
+          "formula": "I’d put it this way... · Here’s how I see it...",
           "example": "**I’d put it this way** — we’re not behind, but we’re not ahead either.",
           "translation": "Я бы сказал так: мы не отстаём, но и не опережаем.",
           "examples": [
@@ -4986,7 +4986,7 @@
         },
         {
           "lang": "de",
-          "formula": "Ich würde es so ausdrücken... / Ich würde es folgendermaßen formulieren...",
+          "formula": "Ich würde es so ausdrücken... / Ich würde es folgendermaßen formulieren... · So sehe ich das...",
           "example": "Ich würde es so ausdrücken: Wir hinken nicht hinterher, aber wir liegen auch nicht vorne.",
           "translation": "Я бы сказал так: мы не отстаём, но и не на шаг впереди.",
           "examples": [
@@ -5022,8 +5022,8 @@
         }
       ],
       "formulas": [
-        "I’d put it this way...",
-        "Ich würde es so ausdrücken... / Ich würde es folgendermaßen formulieren..."
+        "I’d put it this way... · Here’s how I see it...",
+        "Ich würde es so ausdrücken... / Ich würde es folgendermaßen formulieren... · So sehe ich das..."
       ],
       "gen": {
         "status": "generated",
@@ -5045,7 +5045,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "From my perspective...",
+          "formula": "From my perspective... · In my view... / To my mind...",
           "example": "From my perspective, we should wait before making a decision.",
           "translation": "С моей точки зрения, нам стоит подождать с принятием решения.",
           "examples": [
@@ -5117,7 +5117,7 @@
         }
       ],
       "formulas": [
-        "From my perspective...",
+        "From my perspective... · In my view... / To my mind...",
         "Aus meiner Sicht... / Meiner Meinung nach..."
       ],
       "gen": {
@@ -5140,7 +5140,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "The bottom line is...",
+          "formula": "The bottom line is... · Ultimately, it’s about... / The key point is...",
           "example": "The bottom line is — we either fix it today or we lose the client.",
           "translation": "Суть в том, что либо мы это решаем сегодня, либо теряем клиента.",
           "examples": [
@@ -5212,7 +5212,7 @@
         }
       ],
       "formulas": [
-        "The bottom line is...",
+        "The bottom line is... · Ultimately, it’s about... / The key point is...",
         "Letztendlich geht es darum... / Entscheidend ist..."
       ],
       "gen": {
@@ -5244,24 +5244,24 @@
               "translation_ru": "Я имею в виду, что тебе стоит связаться с ними напрямую."
             },
             {
-              "text": "What I'm trying to say is, **this project** requires **more time**.",
-              "translation_ru": "Я пытаюсь сказать, что этому проекту нужно больше времени."
+              "text": "**What I mean is** that we need more time to test the payment system.",
+              "translation_ru": "Я имею в виду, что нам нужно больше времени на проверку платёжной системы."
             },
             {
               "text": "What I mean is, **he didn't** understand **the instructions**.",
               "translation_ru": "Я имею в виду, он не понял инструкции."
             },
             {
-              "text": "What I'm trying to say is, **AI** could **revolutionize** our industry.",
-              "translation_ru": "Я пытаюсь сказать, что ИИ может революционизировать нашу индустрию."
+              "text": "**What I mean is**, AI could change the way our industry forecasts demand.",
+              "translation_ru": "Я имею в виду, что ИИ может изменить подход к прогнозированию спроса в нашей отрасли."
             },
             {
               "text": "What I mean is, **we should** reassess **our goals**.",
               "translation_ru": "Я имею в виду, что нам стоит пересмотреть наши цели."
             },
             {
-              "text": "What I'm trying to say is, **they need** better **tools**.",
-              "translation_ru": "Я пытаюсь сказать, что им нужны более лучшие инструменты."
+              "text": "**What I mean is** that better tools would save them hours of manual work.",
+              "translation_ru": "Я имею в виду, что с более удобными инструментами они сэкономили бы часы ручной работы."
             },
             {
               "text": "What I mean is, **you could** improve **your workflow**.",
@@ -5339,24 +5339,24 @@
               "translation_ru": "Позвольте переформулировать — он хотел сказать спасибо."
             },
             {
-              "text": "What I mean is **we need more data** to decide.",
-              "translation_ru": "Я имею в виду, что нам нужно больше данных, чтобы принять решение."
+              "text": "**Let me rephrase that**. We need more data before we can decide.",
+              "translation_ru": "Скажу иначе. Чтобы принять решение, нам нужно больше данных."
             },
             {
               "text": "Let me rephrase that — **this software** is outdated.",
               "translation_ru": "Позвольте переформулировать — это программное обеспечение устарело."
             },
             {
-              "text": "What I mean is **you're doing great** work here.",
-              "translation_ru": "Я имею в виду, что вы отлично справляетесь."
+              "text": "You met the deadline. **Let me rephrase that**. You did outstanding work under pressure.",
+              "translation_ru": "Вы уложились в срок. Скажу точнее. Вы отлично справились в очень напряжённой ситуации."
             },
             {
               "text": "Let me rephrase that — **the meeting** is postponed.",
               "translation_ru": "Позвольте переформулировать — встреча перенесена."
             },
             {
-              "text": "What I mean is **we should reconsider** our options.",
-              "translation_ru": "Я имею в виду, что нам стоит пересмотреть наши варианты."
+              "text": "**Let me rephrase that** — could we reconsider our options before ruling out a compromise?",
+              "translation_ru": "Позвольте переформулировать вопрос. Может, ещё раз обсудим варианты, прежде чем отказываться от компромисса?"
             },
             {
               "text": "Let me rephrase that — **our team** is expanding.",
@@ -5366,7 +5366,7 @@
         },
         {
           "lang": "de",
-          "formula": "Lass es mich anders formulieren... / Ich formuliere es mal anders...",
+          "formula": "Lass es mich anders formulieren... / Ich formuliere es mal anders... · Was ich meine, ist, dass...",
           "example": "Ich formuliere es mal anders: Wir sagen nicht ab, wir verschieben.",
           "translation": "Скажу по-другому: мы не отменяем, а переносим.",
           "examples": [
@@ -5403,7 +5403,7 @@
       ],
       "formulas": [
         "Let me rephrase that...",
-        "Lass es mich anders formulieren... / Ich formuliere es mal anders..."
+        "Lass es mich anders formulieren... / Ich formuliere es mal anders... · Was ich meine, ist, dass..."
       ],
       "gen": {
         "status": "generated",
@@ -5520,7 +5520,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "In other words + clause",
+          "formula": "In other words + clause · To put it simply...",
           "example": "In other words, we need to act fast or lose the opportunity.",
           "translation": "Иными словами, нам нужно действовать быстро, иначе упустим возможность.",
           "examples": [
@@ -5592,7 +5592,7 @@
         }
       ],
       "formulas": [
-        "In other words + clause",
+        "In other words + clause · To put it simply...",
         "Mit anderen Worten... / Anders gesagt..."
       ],
       "gen": {
@@ -5615,7 +5615,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "To put it differently + clause",
+          "formula": "To put it differently + clause · In other words...",
           "example": "To put it differently, we’re taking a calculated risk.",
           "translation": "Сказать по-другому: мы идём на осознанный риск.",
           "examples": [
@@ -5687,7 +5687,7 @@
         }
       ],
       "formulas": [
-        "To put it differently + clause",
+        "To put it differently + clause · In other words...",
         "Anders ausgedrückt... / Um es anders zu sagen..."
       ],
       "gen": {
@@ -5805,7 +5805,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "To be more specific + clause",
+          "formula": "To be more specific + clause · More precisely...",
           "example": "To be more specific, we’re targeting users aged 25 to 35.",
           "translation": "Если конкретнее, мы ориентируемся на пользователей от 25 до 35 лет.",
           "examples": [
@@ -5877,7 +5877,7 @@
         }
       ],
       "formulas": [
-        "To be more specific + clause",
+        "To be more specific + clause · More precisely...",
         "Um genauer zu sein... / Genauer gesagt..."
       ],
       "gen": {
@@ -6185,7 +6185,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "As an additional point + clause",
+          "formula": "As an additional point + clause · Additionally, ...",
           "example": "As an additional point, the new policy will reduce overhead costs.",
           "translation": "Дополнительно стоит отметить, что новая политика снизит накладные расходы.",
           "examples": [
@@ -6221,7 +6221,7 @@
         },
         {
           "lang": "de",
-          "formula": "Als zusätzlicher Punkt... / Zusätzlich ist zu erwähnen, dass...",
+          "formula": "Als zusätzlicher Punkt... / Zusätzlich ist zu erwähnen, dass... · Zusätzlich + Verb",
           "example": "Zusätzlich ist zu erwähnen, dass die neue Regelung die Gemeinkosten senken wird.",
           "translation": "Дополнительно стоит отметить, что новое правило снизит накладные расходы.",
           "examples": [
@@ -6257,8 +6257,8 @@
         }
       ],
       "formulas": [
-        "As an additional point + clause",
-        "Als zusätzlicher Punkt... / Zusätzlich ist zu erwähnen, dass..."
+        "As an additional point + clause · Additionally, ...",
+        "Als zusätzlicher Punkt... / Zusätzlich ist zu erwähnen, dass... · Zusätzlich + Verb"
       ],
       "gen": {
         "status": "generated",
@@ -6280,7 +6280,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "That being said + clause",
+          "formula": "That being said + clause · Nonetheless, ...",
           "example": "**That being said**, we can’t ignore the risks involved.",
           "translation": "Тем не менее, мы не можем игнорировать связанные с этим риски.",
           "examples": [
@@ -6352,7 +6352,7 @@
         }
       ],
       "formulas": [
-        "That being said + clause",
+        "That being said + clause · Nonetheless, ...",
         "Trotzdem... / Dennoch... / Das gesagt..."
       ],
       "gen": {
@@ -6470,7 +6470,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Having said that + clause",
+          "formula": "Having said that + clause · That said, ...",
           "example": "**Having said that**, we can’t ignore the urgency of the situation.",
           "translation": "При этом стоит отметить, что мы не можем игнорировать срочность ситуации.",
           "examples": [
@@ -6542,7 +6542,7 @@
         }
       ],
       "formulas": [
-        "Having said that + clause",
+        "Having said that + clause · That said, ...",
         "Das gesagt... / Trotzdem muss man sagen, dass..."
       ],
       "gen": {
@@ -6660,7 +6660,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Personally, I believe + clause",
+          "formula": "Personally, I believe + clause · Personally, I think... / In my opinion... / To me, ...",
           "example": "Personally, I believe we should test this before launch.",
           "translation": "Лично я считаю, что нам стоит протестировать это до запуска.",
           "examples": [
@@ -6696,7 +6696,7 @@
         },
         {
           "lang": "de",
-          "formula": "Ich persönlich glaube / finde, dass...",
+          "formula": "Ich persönlich glaube / finde, dass... · Ich persönlich denke, dass... / Meiner Meinung nach... / Für mich...",
           "example": "Ich persönlich finde, dass wir das vor dem Start testen sollten.",
           "translation": "Лично я считаю, что нам нужно протестировать это перед запуском.",
           "examples": [
@@ -6732,8 +6732,8 @@
         }
       ],
       "formulas": [
-        "Personally, I believe + clause",
-        "Ich persönlich glaube / finde, dass..."
+        "Personally, I believe + clause · Personally, I think... / In my opinion... / To me, ...",
+        "Ich persönlich glaube / finde, dass... · Ich persönlich denke, dass... / Meiner Meinung nach... / Für mich..."
       ],
       "gen": {
         "status": "generated",
@@ -6755,7 +6755,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "If you ask me + clause",
+          "formula": "If you ask me + clause · In my opinion...",
           "example": "If you ask me, we’re focusing too much on the wrong metrics.",
           "translation": "Если хочешь знать моё мнение, мы слишком зациклились на неправильных метриках.",
           "examples": [
@@ -6827,7 +6827,7 @@
         }
       ],
       "formulas": [
-        "If you ask me + clause",
+        "If you ask me + clause · In my opinion...",
         "Wenn du mich fragst... / Meiner Meinung nach..."
       ],
       "gen": {
@@ -6850,7 +6850,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "I tend to think that + clause",
+          "formula": "I tend to think that + clause · be inclined to believe that...",
           "example": "I tend to think that quality matters more than speed.",
           "translation": "Я склонен думать, что качество важнее скорости.",
           "examples": [
@@ -6922,7 +6922,7 @@
         }
       ],
       "formulas": [
-        "I tend to think that + clause",
+        "I tend to think that + clause · be inclined to believe that...",
         "Ich neige dazu zu denken, dass... / Ich bin eher der Meinung, dass..."
       ],
       "gen": {
@@ -6945,7 +6945,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "I have a feeling that + clause",
+          "formula": "I have a feeling that + clause · My intuition tells me that...",
           "example": "I have a feeling that this won’t be as easy as it looks.",
           "translation": "У меня такое ощущение, что это будет не так просто, как кажется.",
           "examples": [
@@ -7017,7 +7017,7 @@
         }
       ],
       "formulas": [
-        "I have a feeling that + clause",
+        "I have a feeling that + clause · My intuition tells me that...",
         "Ich habe das Gefühl, dass... / Mein Gefühl sagt mir, dass..."
       ],
       "gen": {
@@ -7040,7 +7040,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "My take on this is + clause",
+          "formula": "My take on this is + clause · The way I see it... / In my opinion...",
           "example": "My take on this is that we’re moving too fast without enough validation.",
           "translation": "Мой взгляд на это: мы двигаемся слишком быстро без достаточной проверки.",
           "examples": [
@@ -7076,7 +7076,7 @@
         },
         {
           "lang": "de",
-          "formula": "Meine Sicht darauf ist... / Mein Eindruck ist...",
+          "formula": "Meine Sicht darauf ist... / Mein Eindruck ist... · So wie ich das sehe... / Meiner Meinung nach...",
           "example": "Meine Sicht darauf ist, dass wir zu schnell vorgehen und nicht genug validieren.",
           "translation": "На мой взгляд, мы действуем слишком поспешно и без достаточной проверки.",
           "examples": [
@@ -7112,8 +7112,8 @@
         }
       ],
       "formulas": [
-        "My take on this is + clause",
-        "Meine Sicht darauf ist... / Mein Eindruck ist..."
+        "My take on this is + clause · The way I see it... / In my opinion...",
+        "Meine Sicht darauf ist... / Mein Eindruck ist... · So wie ich das sehe... / Meiner Meinung nach..."
       ],
       "gen": {
         "status": "generated",
@@ -7230,7 +7230,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "First of all + clause",
+          "formula": "First of all + clause · To start with...",
           "example": "First of all, we need to clarify our goals.",
           "translation": "Прежде всего, нам нужно прояснить наши цели.",
           "examples": [
@@ -7302,7 +7302,7 @@
         }
       ],
       "formulas": [
-        "First of all + clause",
+        "First of all + clause · To start with...",
         "Zunächst einmal... / Als Erstes..."
       ],
       "gen": {
@@ -7515,7 +7515,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "To begin with + clause",
+          "formula": "To begin with + clause · First of all...",
           "example": "**To begin with**, we need to understand what the client actually wants.",
           "translation": "Для начала нам нужно понять, чего на самом деле хочет клиент.",
           "examples": [
@@ -7587,7 +7587,7 @@
         }
       ],
       "formulas": [
-        "To begin with + clause",
+        "To begin with + clause · First of all...",
         "Zuallererst... / Zunächst... / Für den Anfang..."
       ],
       "gen": {
@@ -7610,7 +7610,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Here’s how I’d structure it + colon/list",
+          "formula": "Here’s how I’d structure it + colon/list · This is the plan...",
           "example": "Here’s how I’d structure it: first, clarify goals; second, assign roles; third, set deadlines.",
           "translation": "Вот как бы я это структурировал: сначала — прояснить цели, затем — распределить роли, потом — задать дедлайны.",
           "examples": [
@@ -7646,7 +7646,7 @@
         },
         {
           "lang": "de",
-          "formula": "So würde ich es strukturieren...",
+          "formula": "So würde ich es strukturieren... · Der Plan ist folgender...",
           "example": "So würde ich es strukturieren: Erstens Ziele klären, zweitens Rollen verteilen, drittens Fristen setzen.",
           "translation": "Вот как бы я это структурировал: прояснить цели, распределить роли и установить сроки.",
           "examples": [
@@ -7682,8 +7682,8 @@
         }
       ],
       "formulas": [
-        "Here’s how I’d structure it + colon/list",
-        "So würde ich es strukturieren..."
+        "Here’s how I’d structure it + colon/list · This is the plan...",
+        "So würde ich es strukturieren... · Der Plan ist folgender..."
       ],
       "gen": {
         "status": "generated",
@@ -7705,7 +7705,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "So basically + clause",
+          "formula": "So basically + clause · In simple terms...",
           "example": "So basically, we need to fix the root cause instead of patching symptoms.",
           "translation": "Проще говоря, нам нужно устранить корень проблемы, а не латать симптомы.",
           "examples": [
@@ -7777,7 +7777,7 @@
         }
       ],
       "formulas": [
-        "So basically + clause",
+        "So basically + clause · In simple terms...",
         "Also im Grunde genommen... / Vereinfacht gesagt..."
       ],
       "gen": {
@@ -7800,7 +7800,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "It comes down to this + clause / noun",
+          "formula": "It comes down to this + clause / noun · It boils down to... / The essence is that...",
           "example": "It comes down to this — either we adapt, or we fall behind.",
           "translation": "Всё сводится к одному: либо мы адаптируемся, либо отстанем.",
           "examples": [
@@ -7836,7 +7836,7 @@
         },
         {
           "lang": "de",
-          "formula": "Im Kern geht es darum, dass... / Letztlich läuft alles darauf hinaus, dass...",
+          "formula": "Im Kern geht es darum, dass... / Letztlich läuft alles darauf hinaus, dass... · Am Ende zählt nur...",
           "example": "Letztlich läuft alles darauf hinaus: Entweder wir passen uns an, oder wir verlieren den Anschluss.",
           "translation": "Всё сводится к следующему: либо мы адаптируемся, либо теряем позиции.",
           "examples": [
@@ -7872,8 +7872,8 @@
         }
       ],
       "formulas": [
-        "It comes down to this + clause / noun",
-        "Im Kern geht es darum, dass... / Letztlich läuft alles darauf hinaus, dass..."
+        "It comes down to this + clause / noun · It boils down to... / The essence is that...",
+        "Im Kern geht es darum, dass... / Letztlich läuft alles darauf hinaus, dass... · Am Ende zählt nur..."
       ],
       "gen": {
         "status": "generated",
@@ -7895,7 +7895,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Hope that makes sense.",
+          "formula": "Hope that makes sense. · I hope this is clear.",
           "example": "We’ll go with the simpler version for now. Hope that makes sense.",
           "translation": "Пока выберем более простой вариант. Надеюсь, это понятно.",
           "examples": [
@@ -7931,7 +7931,7 @@
         },
         {
           "lang": "de",
-          "formula": "Ich hoffe, das ist verständlich. / Hoffentlich ist das nachvollziehbar.",
+          "formula": "Ich hoffe, das ist verständlich. / Hoffentlich ist das nachvollziehbar. · Hoffentlich ist das klar.",
           "example": "Wir nehmen erstmal die einfachere Variante. Ich hoffe, das ist verständlich.",
           "translation": "Пока берём более простой вариант. Надеюсь, это понятно.",
           "examples": [
@@ -7967,8 +7967,8 @@
         }
       ],
       "formulas": [
-        "Hope that makes sense.",
-        "Ich hoffe, das ist verständlich. / Hoffentlich ist das nachvollziehbar."
+        "Hope that makes sense. · I hope this is clear.",
+        "Ich hoffe, das ist verständlich. / Hoffentlich ist das nachvollziehbar. · Hoffentlich ist das klar."
       ],
       "gen": {
         "status": "generated",
@@ -7990,7 +7990,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to get/be getting accustomed to + noun/gerund",
+          "formula": "to get/be getting accustomed to + noun/gerund · get used to + noun/gerund / adapt to + noun/gerund",
           "example": "I’m still getting accustomed to the new workflow.",
           "translation": "Я всё ещё привыкаю к новому рабочему процессу.",
           "examples": [
@@ -8026,7 +8026,7 @@
         },
         {
           "lang": "de",
-          "formula": "sich an + Akk gewöhnen / sich daran gewöhnen, dass...",
+          "formula": "sich an + Akk gewöhnen / sich daran gewöhnen, dass... · sich an + Akk anpassen",
           "example": "Ich gewöhne mich noch an den neuen Arbeitsablauf.",
           "translation": "Я всё ещё привыкаю к новому процессу работы.",
           "examples": [
@@ -8062,8 +8062,8 @@
         }
       ],
       "formulas": [
-        "to get/be getting accustomed to + noun/gerund",
-        "sich an + Akk gewöhnen / sich daran gewöhnen, dass..."
+        "to get/be getting accustomed to + noun/gerund · get used to + noun/gerund / adapt to + noun/gerund",
+        "sich an + Akk gewöhnen / sich daran gewöhnen, dass... · sich an + Akk anpassen"
       ],
       "gen": {
         "status": "generated",
@@ -8180,7 +8180,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to foster + noun/idea/process",
+          "formula": "to foster + noun/idea/process · support / promote",
           "example": "The goal is to foster collaboration across departments.",
           "translation": "Цель — способствовать сотрудничеству между отделами.",
           "examples": [
@@ -8216,7 +8216,7 @@
         },
         {
           "lang": "de",
-          "formula": "fördern / begünstigen / unterstützen",
+          "formula": "fördern / begünstigen / unterstützen · die Förderung",
           "example": "Ziel ist es, die Zusammenarbeit zwischen den Abteilungen zu fördern.",
           "translation": "Цель — развивать сотрудничество между отделами.",
           "examples": [
@@ -8252,8 +8252,8 @@
         }
       ],
       "formulas": [
-        "to foster + noun/idea/process",
-        "fördern / begünstigen / unterstützen"
+        "to foster + noun/idea/process · support / promote",
+        "fördern / begünstigen / unterstützen · die Förderung"
       ],
       "gen": {
         "status": "generated",
@@ -9225,7 +9225,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "without compromising on + quality/value/speed etc.",
+          "formula": "without compromising on + quality/value/speed etc. · without sacrificing + noun",
           "example": "We improved delivery times without compromising on quality.",
           "translation": "Мы ускорили доставку без ущерба для качества.",
           "examples": [
@@ -9297,7 +9297,7 @@
         }
       ],
       "formulas": [
-        "without compromising on + quality/value/speed etc.",
+        "without compromising on + quality/value/speed etc. · without sacrificing + noun",
         "ohne Abstriche bei + Dativ / ohne Kompromisse in Bezug auf..."
       ],
       "gen": {
@@ -9510,7 +9510,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "the pros and cons of + noun/gerund",
+          "formula": "the pros and cons of + noun/gerund · the advantages and disadvantages of + noun/gerund",
           "example": "We discussed the pros and cons of switching to a new system.",
           "translation": "Мы обсудили плюсы и минусы перехода на новую систему.",
           "examples": [
@@ -9582,7 +9582,7 @@
         }
       ],
       "formulas": [
-        "the pros and cons of + noun/gerund",
+        "the pros and cons of + noun/gerund · the advantages and disadvantages of + noun/gerund",
         "die Vor- und Nachteile von + Dativ"
       ],
       "gen": {
@@ -9700,7 +9700,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to do sth along with + noun/pronoun",
+          "formula": "to do sth along with + noun/pronoun · together with",
           "example": "He developed the concept along with his colleagues.",
           "translation": "Он разрабатывал концепт вместе с коллегами.",
           "examples": [
@@ -9772,7 +9772,7 @@
         }
       ],
       "formulas": [
-        "to do sth along with + noun/pronoun",
+        "to do sth along with + noun/pronoun · together with",
         "zusammen mit / gemeinsam mit + Dativ"
       ],
       "gen": {
@@ -9926,7 +9926,7 @@
         },
         {
           "lang": "de",
-          "formula": "eine breite Palette von / ein breites Spektrum an + Dativ",
+          "formula": "eine breite Palette von / ein breites Spektrum an + Dativ · eine breite Palette an + Dativ",
           "example": "Die Plattform unterstützt eine breite Palette an Integrationsmöglichkeiten.",
           "translation": "Платформа поддерживает широкий спектр интеграционных возможностей.",
           "examples": [
@@ -9963,7 +9963,7 @@
       ],
       "formulas": [
         "a wide range of + plural noun",
-        "eine breite Palette von / ein breites Spektrum an + Dativ"
+        "eine breite Palette von / ein breites Spektrum an + Dativ · eine breite Palette an + Dativ"
       ],
       "gen": {
         "status": "generated",
@@ -9985,7 +9985,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "explicit/implicit + rule/assumption/message",
+          "formula": "explicit/implicit + rule/assumption/message · explicitly/implicitly + verb",
           "example": "The contract contains both explicit and implicit obligations.",
           "translation": "Контракт содержит как явные, так и неявные обязательства.",
           "examples": [
@@ -10057,7 +10057,7 @@
         }
       ],
       "formulas": [
-        "explicit/implicit + rule/assumption/message",
+        "explicit/implicit + rule/assumption/message · explicitly/implicitly + verb",
         "explizit / implizit + Regel / Erwartung / Botschaft"
       ],
       "gen": {
@@ -10175,7 +10175,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "rigorous + process/testing/standards",
+          "formula": "rigorous + process/testing/standards · strict + noun",
           "example": "All changes go through rigorous testing before deployment.",
           "translation": "Все изменения проходят тщательное тестирование перед внедрением.",
           "examples": [
@@ -10247,7 +10247,7 @@
         }
       ],
       "formulas": [
-        "rigorous + process/testing/standards",
+        "rigorous + process/testing/standards · strict + noun",
         "streng / gründlich / rigoros"
       ],
       "gen": {
@@ -10270,7 +10270,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to be paired with + noun",
+          "formula": "to be paired with + noun · use in conjunction with / pair X with Y",
           "example": "The new module is designed to be paired with the analytics engine.",
           "translation": "Новый модуль разработан для использования в связке с аналитическим движком.",
           "examples": [
@@ -10306,7 +10306,7 @@
         },
         {
           "lang": "de",
-          "formula": "mit + Dativ kombiniert / gepaart werden mit + Dativ",
+          "formula": "mit + Dativ kombiniert / gepaart werden mit + Dativ · mit + Dativ kombinieren / mit + Dativ verwendet werden",
           "example": "Das neue Modul ist dafür vorgesehen, mit der Analyse-Engine kombiniert zu werden.",
           "translation": "Новый модуль предназначен для совместного использования с аналитическим движком.",
           "examples": [
@@ -10342,8 +10342,8 @@
         }
       ],
       "formulas": [
-        "to be paired with + noun",
-        "mit + Dativ kombiniert / gepaart werden mit + Dativ"
+        "to be paired with + noun · use in conjunction with / pair X with Y",
+        "mit + Dativ kombiniert / gepaart werden mit + Dativ · mit + Dativ kombinieren / mit + Dativ verwendet werden"
       ],
       "gen": {
         "status": "generated",
@@ -10460,7 +10460,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "on the whole, + clause",
+          "formula": "on the whole, + clause · all in all",
           "example": "On the whole, the project was a success.",
           "translation": "В целом проект был успешным.",
           "examples": [
@@ -10496,7 +10496,7 @@
         },
         {
           "lang": "de",
-          "formula": "im Großen und Ganzen / insgesamt",
+          "formula": "im Großen und Ganzen / insgesamt · alles in allem",
           "example": "Im Großen und Ganzen war das Projekt erfolgreich.",
           "translation": "В целом проект прошёл успешно.",
           "examples": [
@@ -10532,8 +10532,8 @@
         }
       ],
       "formulas": [
-        "on the whole, + clause",
-        "im Großen und Ganzen / insgesamt"
+        "on the whole, + clause · all in all",
+        "im Großen und Ganzen / insgesamt · alles in allem"
       ],
       "gen": {
         "status": "generated",
@@ -10650,7 +10650,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "To the best of my knowledge, + clause",
+          "formula": "To the best of my knowledge, + clause · as far as I know",
           "example": "To the best of my knowledge, the data has already been reviewed.",
           "translation": "Насколько мне известно, данные уже были проверены.",
           "examples": [
@@ -10722,7 +10722,7 @@
         }
       ],
       "formulas": [
-        "To the best of my knowledge, + clause",
+        "To the best of my knowledge, + clause · as far as I know",
         "Soweit ich weiß / Nach meinem Kenntnisstand"
       ],
       "gen": {
@@ -10745,7 +10745,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "cut to the chase and + verb",
+          "formula": "cut to the chase and + verb · get to the point",
           "example": "Let me cut to the chase and explain what went wrong.",
           "translation": "Позволь сразу перейти к сути и объяснить, что пошло не так.",
           "examples": [
@@ -10817,7 +10817,7 @@
         }
       ],
       "formulas": [
-        "cut to the chase and + verb",
+        "cut to the chase and + verb · get to the point",
         "zur Sache kommen / auf den Punkt kommen"
       ],
       "gen": {
@@ -11030,7 +11030,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "the lack of + noun",
+          "formula": "the lack of + noun · a lack of + noun",
           "example": "The lack of communication caused serious delays.",
           "translation": "Из-за отсутствия коммуникации возникли серьёзные задержки.",
           "examples": [
@@ -11102,7 +11102,7 @@
         }
       ],
       "formulas": [
-        "the lack of + noun",
+        "the lack of + noun · a lack of + noun",
         "der Mangel an + Dativ / fehlende + Substantiv"
       ],
       "gen": {
@@ -11125,7 +11125,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to be affected by + noun",
+          "formula": "to be affected by + noun · suffer from",
           "example": "The entire team was affected by the system outage.",
           "translation": "Вся команда пострадала из-за сбоя в системе.",
           "examples": [
@@ -11161,7 +11161,7 @@
         },
         {
           "lang": "de",
-          "formula": "betroffen sein von + Dativ / beeinflusst werden durch",
+          "formula": "betroffen sein von + Dativ / beeinflusst werden durch · unter + Dativ leiden",
           "example": "Das gesamte Team war vom Systemausfall betroffen.",
           "translation": "Вся команда была затронута сбоем системы.",
           "examples": [
@@ -11197,8 +11197,8 @@
         }
       ],
       "formulas": [
-        "to be affected by + noun",
-        "betroffen sein von + Dativ / beeinflusst werden durch"
+        "to be affected by + noun · suffer from",
+        "betroffen sein von + Dativ / beeinflusst werden durch · unter + Dativ leiden"
       ],
       "gen": {
         "status": "generated",
@@ -11315,7 +11315,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "apart from + noun/gerund",
+          "formula": "apart from + noun/gerund · besides + noun/gerund",
           "example": "Apart from the delays, the project went smoothly.",
           "translation": "Помимо задержек, проект прошёл гладко.",
           "examples": [
@@ -11387,7 +11387,7 @@
         }
       ],
       "formulas": [
-        "apart from + noun/gerund",
+        "apart from + noun/gerund · besides + noun/gerund",
         "abgesehen von + Dativ / außer + Dativ"
       ],
       "gen": {
@@ -11600,7 +11600,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "solely + verb/noun phrase",
+          "formula": "solely + verb/noun phrase · exclusively",
           "example": "The decision was based solely on performance metrics.",
           "translation": "Решение основывалось исключительно на показателях эффективности.",
           "examples": [
@@ -11672,7 +11672,7 @@
         }
       ],
       "formulas": [
-        "solely + verb/noun phrase",
+        "solely + verb/noun phrase · exclusively",
         "ausschließlich / nur"
       ],
       "gen": {
@@ -11695,7 +11695,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "adhering to + rules/standards/schedule",
+          "formula": "adhering to + rules/standards/schedule · comply with",
           "example": "The team is adhering to the agreed timeline.",
           "translation": "Команда придерживается согласованного графика.",
           "examples": [
@@ -11767,7 +11767,7 @@
         }
       ],
       "formulas": [
-        "adhering to + rules/standards/schedule",
+        "adhering to + rules/standards/schedule · comply with",
         "sich an + Akk halten / einhalten"
       ],
       "gen": {
@@ -11790,7 +11790,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to prevail (over / against / in context)",
+          "formula": "to prevail (over / against / in context) · triumph over",
           "example": "In the end, common sense prevailed over emotion.",
           "translation": "В итоге здравый смысл взял верх над эмоциями.",
           "examples": [
@@ -11826,7 +11826,7 @@
         },
         {
           "lang": "de",
-          "formula": "sich durchsetzen / überwiegen",
+          "formula": "sich durchsetzen / überwiegen · siegen / triumphieren über",
           "example": "Am Ende setzte sich der gesunde Menschenverstand durch.",
           "translation": "В конце концов здравый смысл восторжествовал.",
           "examples": [
@@ -11862,8 +11862,8 @@
         }
       ],
       "formulas": [
-        "to prevail (over / against / in context)",
-        "sich durchsetzen / überwiegen"
+        "to prevail (over / against / in context) · triumph over",
+        "sich durchsetzen / überwiegen · siegen / triumphieren über"
       ],
       "gen": {
         "status": "generated",
@@ -11921,7 +11921,7 @@
         },
         {
           "lang": "de",
-          "formula": "führend / an erster Stelle stehend",
+          "formula": "führend / an erster Stelle stehend · an erster Stelle stehen",
           "example": "Er ist einer der führenden Experten auf diesem Gebiet.",
           "translation": "Он — один из ведущих экспертов в своей сфере.",
           "examples": [
@@ -11958,7 +11958,7 @@
       ],
       "formulas": [
         "foremost + noun / foremost among",
-        "führend / an erster Stelle stehend"
+        "führend / an erster Stelle stehend · an erster Stelle stehen"
       ],
       "gen": {
         "status": "generated",
@@ -11980,7 +11980,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to be complemented by + noun/feature",
+          "formula": "to be complemented by + noun/feature · be enhanced with",
           "example": "The technical solution is complemented by clear documentation.",
           "translation": "Техническое решение дополняется понятной документацией.",
           "examples": [
@@ -12016,7 +12016,7 @@
         },
         {
           "lang": "de",
-          "formula": "ergänzt werden durch + Akk",
+          "formula": "ergänzt werden durch + Akk · mit + Dativ verbessert werden",
           "example": "Die technische Lösung wird durch eine klare Dokumentation ergänzt.",
           "translation": "Техническое решение дополняется чёткой документацией.",
           "examples": [
@@ -12052,8 +12052,8 @@
         }
       ],
       "formulas": [
-        "to be complemented by + noun/feature",
-        "ergänzt werden durch + Akk"
+        "to be complemented by + noun/feature · be enhanced with",
+        "ergänzt werden durch + Akk · mit + Dativ verbessert werden"
       ],
       "gen": {
         "status": "generated",
@@ -12075,7 +12075,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to choose X over Y",
+          "formula": "to choose X over Y · prefer X to Y",
           "example": "They chose flexibility over strict control.",
           "translation": "Они предпочли гибкость жёсткому контролю.",
           "examples": [
@@ -12147,7 +12147,7 @@
         }
       ],
       "formulas": [
-        "to choose X over Y",
+        "to choose X over Y · prefer X to Y",
         "sich für X statt Y entscheiden / X Y vorziehen"
       ],
       "gen": {
@@ -12170,7 +12170,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "opt for X rather than Y",
+          "formula": "opt for X rather than Y · choose X over Y",
           "example": "We opted for a cloud-based system rather than an on-premise one.",
           "translation": "Мы выбрали облачную систему, а не локальную.",
           "examples": [
@@ -12242,7 +12242,7 @@
         }
       ],
       "formulas": [
-        "opt for X rather than Y",
+        "opt for X rather than Y · choose X over Y",
         "sich für X statt Y entscheiden"
       ],
       "gen": {
@@ -12265,7 +12265,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to cleanse + object (of/from...)",
+          "formula": "to cleanse + object (of/from...) · purge X of Y",
           "example": "The goal was to cleanse the database of duplicate entries.",
           "translation": "Целью было очистить базу данных от дублирующихся записей.",
           "examples": [
@@ -12337,7 +12337,7 @@
         }
       ],
       "formulas": [
-        "to cleanse + object (of/from...)",
+        "to cleanse + object (of/from...) · purge X of Y",
         "reinigen / bereinigen von + Dativ"
       ],
       "gen": {
@@ -12360,7 +12360,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to tie together + ideas/components",
+          "formula": "to tie together + ideas/components · connect",
           "example": "This final section ties together all the key points of the report.",
           "translation": "Этот заключительный раздел объединяет все ключевые моменты отчёта.",
           "examples": [
@@ -12396,7 +12396,7 @@
         },
         {
           "lang": "de",
-          "formula": "zusammenführen / miteinander verknüpfen",
+          "formula": "zusammenführen / miteinander verknüpfen · verbinden",
           "example": "Dieser Abschnitt führt alle zentralen Punkte des Berichts zusammen.",
           "translation": "Этот раздел объединяет все основные моменты отчёта.",
           "examples": [
@@ -12432,8 +12432,8 @@
         }
       ],
       "formulas": [
-        "to tie together + ideas/components",
-        "zusammenführen / miteinander verknüpfen"
+        "to tie together + ideas/components · connect",
+        "zusammenführen / miteinander verknüpfen · verbinden"
       ],
       "gen": {
         "status": "generated",
@@ -12455,7 +12455,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "unpredictable + noun",
+          "formula": "unpredictable + noun · unforeseeable + noun",
           "example": "We had to adapt quickly due to the unpredictable nature of the market.",
           "translation": "Нам пришлось быстро адаптироваться из-за непредсказуемости рынка.",
           "examples": [
@@ -12527,7 +12527,7 @@
         }
       ],
       "formulas": [
-        "unpredictable + noun",
+        "unpredictable + noun · unforeseeable + noun",
         "unvorhersehbar / unberechenbar + Substantiv"
       ],
       "gen": {
@@ -13025,7 +13025,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "severe + mistakes/errors/consequences",
+          "formula": "severe + mistakes/errors/consequences · grave mistakes / severe impact",
           "example": "The project failed due to several severe mistakes in planning.",
           "translation": "Проект провалился из-за серьёзных ошибок на этапе планирования.",
           "examples": [
@@ -13061,7 +13061,7 @@
         },
         {
           "lang": "de",
-          "formula": "schwere / gravierende Fehler",
+          "formula": "schwere / gravierende Fehler · schwere Konsequenzen",
           "example": "Das Projekt scheiterte an mehreren schweren Planungsfehlern.",
           "translation": "Проект провалился из-за нескольких серьёзных ошибок в планировании.",
           "examples": [
@@ -13097,8 +13097,8 @@
         }
       ],
       "formulas": [
-        "severe + mistakes/errors/consequences",
-        "schwere / gravierende Fehler"
+        "severe + mistakes/errors/consequences · grave mistakes / severe impact",
+        "schwere / gravierende Fehler · schwere Konsequenzen"
       ],
       "gen": {
         "status": "generated",
@@ -13310,7 +13310,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "implications of / for / that...",
+          "formula": "implications of / for / that... · consequences of",
           "example": "We need to consider the implications of this decision for the whole team.",
           "translation": "Нам нужно учесть последствия этого решения для всей команды.",
           "examples": [
@@ -13382,7 +13382,7 @@
         }
       ],
       "formulas": [
-        "implications of / for / that...",
+        "implications of / for / that... · consequences of",
         "die Auswirkungen / Implikationen von + D / für + Akk"
       ],
       "gen": {
@@ -13500,7 +13500,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "to alter + plan/design/behavior/settings",
+          "formula": "to alter + plan/design/behavior/settings · modify",
           "example": "We had to alter the design to meet new requirements.",
           "translation": "Нам пришлось изменить дизайн, чтобы соответствовать новым требованиям.",
           "examples": [
@@ -13572,7 +13572,7 @@
         }
       ],
       "formulas": [
-        "to alter + plan/design/behavior/settings",
+        "to alter + plan/design/behavior/settings · modify",
         "etw. ändern / anpassen / modifizieren"
       ],
       "gen": {

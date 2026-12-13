@@ -62,6 +62,19 @@ When a formula lists several verbs with one shared noun, check the noun
 as well as the verb. A match on *have* alone does not establish a construction
 about a *shortcoming*. When an example substitutes a different expression,
 retain the review item until the wording or accepted alternatives are reviewed.
+A spaced middle dot in a formula introduces a second form that the lesson
+explicitly teaches. For example, *sich daran gewöhnen, etwas zu tun* and
+*sich an etwas gewöhnen* take different complements. The original formula
+gets the first attempt. A missing target can then use the additional form.
+Changing either part invalidates the source hash. Keep both the language's
+formula and the matching entry in the Pattern's `formulas` list in sync.
+
+Check the grammatical relation when two words have the same spelling. In
+*Sie erkannten den Bedarf an Veränderung an*, the final *an* belongs to
+*anerkennen*. In *She prefers listening to podcasts to reading books*,
+the second *to* introduces the comparison. Check the full span and its
+position. If two analyses remain plausible, retain the review entry.
+
 For German modal perfect constructions, check both infinitives in examples
 such as *hätte anrufen sollen* and *hätte helfen können*.
 See [IDS on the Ersatzinfinitiv](https://grammis.ids-mannheim.de/systematische-grammatik/1615).

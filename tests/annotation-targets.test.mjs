@@ -143,3 +143,50 @@ test("a formula with alternatives still requires the shared phrase", () => {
   const groups = items["GFI004:de:5"].emphasis.groups.filter(g => g.kind === "predicate");
   assert.ok(groups.some(g => g.segments.map(s => s.text).join(" ") === "Bist stehen geblieben"));
 });
+
+test("German recovery uses the right clause, finite verb and separable particle", () => {
+  assert.deepEqual(words("CON001:de:1"), ["Wenn", "hätte", "würde", "lernen"]);
+  assert.deepEqual(words("GFH014:de:2"), ["damit", "wusste"]);
+  assert.deepEqual(words("LEX412:de:5"), ["erkannten", "an"]);
+  const record = items["LEX412:de:5"];
+  assert.equal(target(record).segments.at(-1).start, record.text.lastIndexOf("an"));
+  assert.deepEqual(words("GFO020:de:primary"), ["zu prüfenden Daten"]);
+  assert.deepEqual(words("XPRRTR009:de:primary"), ["fühle mich müde"]);
+  assert.deepEqual(words("GRMADJ011:de:primary"), ["verlässliche Methode"]);
+  assert.equal(words("GRMADJ011:de:4"), undefined);
+  assert.ok(items["GRMADJ011:de:4"].emphasis.review.includes("competing-pattern-matches"));
+});
+
+test("parallel examples retain language-specific grammar and exact word boundaries", () => {
+  assert.deepEqual(words("GFM012:de:primary"), ["fünfzehnminütige Pause"]);
+  assert.deepEqual(words("GFM012:en:primary"), ["a fifteen-minute break"]);
+  assert.deepEqual(words("GER009:en:6"), ["prefers listening", "to reading"]);
+  assert.deepEqual(words("LIN051:en:6"), ["No sooner had", "been sent than"]);
+  assert.deepEqual(words("XPRCGR002:en:1"), ["used to work", "but", "am", "used to joining"]);
+  assert.deepEqual(words("LEX011:de:5"), ["Ressourcenbeschränkungen"]);
+  assert.deepEqual(words("LEX007:en:1"), ["tackle", "problem"]);
+});
+
+test("an additional reading is visible on the formula card and belongs to its own language", () => {
+  for (const pattern of content.advancedPatterns) for (const language of pattern.langs) {
+    if (!language.formula?.includes(" · ")) continue;
+    const parts = language.formula.split(" · ");
+    assert.equal(parts.length, 2, pattern.id);
+    assert.ok(parts.every(part => part && part.trim() === part), pattern.id);
+    assert.ok(pattern.formulas.includes(language.formula), pattern.id);
+  }
+  const example = sources.find(({ key }) => key === "LEX216:de:4");
+  assert.ok(example.formula.endsWith(" · aus meiner Sicht"));
+  assert.equal(example.text, "Aus meiner Sicht ist das Angebot fair.");
+  assert.deepEqual(words(example.key), ["Aus meiner Sicht"]);
+  assert.deepEqual(words("LEX216:en:2"), ["From my perspective"]);
+});
+
+test("revised examples actually use the lexical head and passive construction being taught", () => {
+  assert.deepEqual(words("LEX012:en:3"), ["exposed", "shortcoming"]);
+  assert.deepEqual(words("LEX012:en:6"), ["exposed", "shortcomings"]);
+  assert.equal(words("LEX012:en:2"), undefined);
+  assert.deepEqual(words("PAS003:de:2"), ["Wird", "berücksichtigt werden"]);
+  assert.deepEqual(words("PAS003:de:3"), ["wird", "abgehalten werden"]);
+  assert.deepEqual(words("GFJ005:de:2"), ["Ihm wurde", "zerkratzt"]);
+});

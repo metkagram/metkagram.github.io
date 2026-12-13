@@ -1435,7 +1435,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "Who is responsible for + noun/gerund?",
+          "formula": "Who is responsible for + noun/gerund? · Is/Are + subject + responsible for ...? / Who takes responsibility for ...?",
           "example": "Who is responsible for updating the client list?",
           "translation": "Кто отвечает за обновление клиентского списка?",
           "examples": [
@@ -1471,7 +1471,7 @@
         },
         {
           "lang": "de",
-          "formula": "Wer ist für + Akk + verantwortlich?",
+          "formula": "Wer ist für + Akk + verantwortlich? · Sein + Subjekt + für ... verantwortlich? / Wer übernimmt die Verantwortung für ...?",
           "example": "Wer ist für die Aktualisierung der Kundenliste verantwortlich?",
           "translation": "Кто отвечает за обновление списка клиентов?",
           "examples": [
@@ -1507,8 +1507,8 @@
         }
       ],
       "formulas": [
-        "Who is responsible for + noun/gerund?",
-        "Wer ist für + Akk + verantwortlich?"
+        "Who is responsible for + noun/gerund? · Is/Are + subject + responsible for ...? / Who takes responsibility for ...?",
+        "Wer ist für + Akk + verantwortlich? · Sein + Subjekt + für ... verantwortlich? / Wer übernimmt die Verantwortung für ...?"
       ],
       "gen": {
         "status": "generated",
@@ -1566,7 +1566,7 @@
         },
         {
           "lang": "de",
-          "formula": "Wie lange dauert es, + zu + Infinitiv?",
+          "formula": "Wie lange dauert es, + zu + Infinitiv? · Wie lange wird es dauern, ... zu + Infinitiv?",
           "example": "Wie lange dauert es, den Monatsbericht vorzubereiten?",
           "translation": "Сколько времени занимает подготовка ежемесячного отчёта?",
           "examples": [
@@ -1603,7 +1603,7 @@
       ],
       "formulas": [
         "How long does it take to + verb?",
-        "Wie lange dauert es, + zu + Infinitiv?"
+        "Wie lange dauert es, + zu + Infinitiv? · Wie lange wird es dauern, ... zu + Infinitiv?"
       ],
       "gen": {
         "status": "generated",

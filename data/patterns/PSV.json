@@ -10,7 +10,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "It was decided/agreed (that) + subject + verb",
+          "formula": "It was decided/agreed (that) + subject + verb · It was decided/agreed to + verb",
           "example": "It was decided that the strategy meeting would take place in June.",
           "translation": "Поставили печать: стратегическая встреча пройдёт в июне.",
           "examples": [
@@ -46,7 +46,7 @@
         },
         {
           "lang": "de",
-          "formula": "Es wurde beschlossen/vereinbart, dass + Nebensatz",
+          "formula": "Es wurde beschlossen/vereinbart, dass + Nebensatz · Es wurde beschlossen/vereinbart, ... zu + Infinitiv",
           "example": "Es wurde beschlossen, dass das Strategiemeeting im Juni stattfinden wird.",
           "translation": "Решили официально: стратегическая встреча будет в июне.",
           "examples": [
@@ -82,8 +82,8 @@
         }
       ],
       "formulas": [
-        "It was decided/agreed (that) + subject + verb",
-        "Es wurde beschlossen/vereinbart, dass + Nebensatz"
+        "It was decided/agreed (that) + subject + verb · It was decided/agreed to + verb",
+        "Es wurde beschlossen/vereinbart, dass + Nebensatz · Es wurde beschlossen/vereinbart, ... zu + Infinitiv"
       ],
       "gen": {
         "status": "generated",
@@ -200,7 +200,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "The decision will be + Past Participle",
+          "formula": "The decision will be + Past Participle · be going to be + past participle",
           "example": "The decision will be made soon.",
           "translation": "Часовая стрелка почти дошла: решение скоро будет принято.",
           "examples": [
@@ -245,11 +245,11 @@
               "translation_ru": "Проект будет завершён завтра."
             },
             {
-              "text": "Wird die **Idee** **berücksichtigt**?",
-              "translation_ru": "Идея будет учтена?"
+              "text": "Wird die **Idee** bei der nächsten Abstimmung **berücksichtigt werden**?",
+              "translation_ru": "Учтут ли эту идею при следующем голосовании?"
             },
             {
-              "text": "Das **Meeting** wird nächste Woche **stattfinden**.",
+              "text": "Das **Meeting** wird nächste Woche **abgehalten werden**.",
               "translation_ru": "Встреча состоится на следующей неделе."
             },
             {
@@ -265,14 +265,14 @@
               "translation_ru": "Проект будет одобрен?"
             },
             {
-              "text": "Die **Ergebnisse** werden am Freitag **veröffentlicht**.",
+              "text": "Die **Ergebnisse** werden am Freitag **veröffentlicht werden**.",
               "translation_ru": "Результаты будут опубликованы в пятницу."
             }
           ]
         }
       ],
       "formulas": [
-        "The decision will be + Past Participle",
+        "The decision will be + Past Participle · be going to be + past participle",
         "Die Entscheidung wird + Partizip II + werden"
       ],
       "gen": {
@@ -295,7 +295,7 @@
       "langs": [
         {
           "lang": "en",
-          "formula": "All documents must be + Past Participle + by (deadline)",
+          "formula": "All documents must be + Past Participle + by (deadline) · modal + be + past participle + by ...",
           "example": "All documents must be submitted by Friday.",
           "translation": "Таймер тикает: все документы должны быть отправлены до пятницы.",
           "examples": [
@@ -331,7 +331,7 @@
         },
         {
           "lang": "de",
-          "formula": "Alle Dokumente müssen bis (Termin) + Partizip II + werden",
+          "formula": "Alle Dokumente müssen bis (Termin) + Partizip II + werden · können/sollen + bis ... + Partizip II + werden",
           "example": "Alle Dokumente müssen bis Freitag eingereicht werden.",
           "translation": "Таймер тикает: все документы должны быть отправлены до пятницы.",
           "examples": [
@@ -367,8 +367,8 @@
         }
       ],
       "formulas": [
-        "All documents must be + Past Participle + by (deadline)",
-        "Alle Dokumente müssen bis (Termin) + Partizip II + werden"
+        "All documents must be + Past Participle + by (deadline) · modal + be + past participle + by ...",
+        "Alle Dokumente müssen bis (Termin) + Partizip II + werden · können/sollen + bis ... + Partizip II + werden"
       ],
       "gen": {
         "status": "generated",
@@ -521,7 +521,7 @@
         },
         {
           "lang": "de",
-          "formula": "Es wird erwartet, dass + subject + wird + Verb",
+          "formula": "Es wird erwartet, dass + subject + wird + Verb · Es wird erwartet, dass + Präsens",
           "example": "Es wird erwartet, dass das Projekt bis Dezember abgeschlossen wird.",
           "translation": "Ожидается, что проект будет завершён к декабрю.",
           "examples": [
@@ -558,7 +558,7 @@
       ],
       "formulas": [
         "It is expected that + subject + will + verb",
-        "Es wird erwartet, dass + subject + wird + Verb"
+        "Es wird erwartet, dass + subject + wird + Verb · Es wird erwartet, dass + Präsens"
       ],
       "gen": {
         "status": "generated",
