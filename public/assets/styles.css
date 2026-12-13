@@ -3064,3 +3064,32 @@ body :is(.annotated-line, .pattern-comparison-language) .learning-emphasis.is-li
   .reader-article { width: auto; }
   .reader-toolbar, .reader-navigation, .reader-end, .reader-extras, .reader-heading .native-language-control { display: none !important; }
 }
+
+.study-entry {
+  display: block;
+  margin-top: 1.25rem;
+  font: 500 .98rem/1.5 var(--sans);
+  text-underline-offset: .25em;
+  text-wrap: balance;
+}
+.reader-article .study-entry { margin-block: 2rem; }
+.my-study { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-width: 2.25rem; min-height: 2.65rem; text-decoration: none; font: 600 .85rem var(--sans); }
+.my-study:hover svg, .reader-save[aria-pressed=true] svg, .save-lesson[aria-pressed=true] svg { fill: #ffc400; }
+@media (max-width: 980px) { .my-study span { display: none; } }
+@media (max-width: 365px) {
+  .site-header .header-preferences { gap: 0; }
+  body .site-header .wordmark-name { font-size: 1.25rem; }
+  body .site-header .menu-toggle { padding-inline: .45rem; }
+}
+.reading-saved { display: flex; gap: .6rem; justify-content: space-between; margin-bottom: .6rem; font: 500 .85rem/1.5 var(--sans); }
+.reading-saved a { flex-shrink: 0; }
+.reader-save { display: none; }
+@media screen {
+  [data-reading-layout="sentences"] .reader-sentence:has(.reader-save:not([hidden])) { padding-right: 2.6rem; }
+  [data-reading-layout="sentences"] .reader-save {
+    display: grid; place-items: center; position: absolute; top: .4rem; right: -.4rem;
+    padding: 0; width: 2.65rem; height: 2.7rem; border: none; background: transparent; color: #656560;
+  }
+  [data-reading-layout="sentences"] .reader-save:hover,
+  [data-reading-layout="sentences"] .reader-save[aria-pressed=true] { background: #fff6d9; color: #111; }
+}

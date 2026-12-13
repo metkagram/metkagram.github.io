@@ -56,7 +56,7 @@ const discoveryLink = `<link rel="alternate" type="application/rss+xml" title="M
 let injected = 0;
 for (const file of await htmlFiles(OUT)) {
   let html = await readFile(file, "utf8");
-  if (html.includes('type="application/rss+xml"')) continue;
+  if (html.includes(discoveryLink)) continue;
   if (!html.includes("</head>")) continue;
   html = html.replace("</head>", `${discoveryLink}</head>`);
   await writeFile(file, html, "utf8");

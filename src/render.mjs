@@ -143,6 +143,8 @@ function prepareStructuredData(structuredData, canonical, pageEntity) {
   return entities;
 }
 
+export const bookmarkIcon = '<svg width="18" height="21" viewBox="0 0 18 21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 2h12v17l-6-4-6 4z"/></svg>';
+
 function header(locale, pathname) {
   const t = ui[locale];
   const isHome = slugPath(pathname) === `/${locale}/`;
@@ -159,7 +161,8 @@ function header(locale, pathname) {
     <nav id="site-nav" class="site-nav" aria-label="${locale === "ru" ? "Основная навигация" : "Primary"}">
       ${nav.map(([label, href]) => `<a href="${href}"${slugPath(pathname).startsWith(href) ? ' aria-current="page"' : ""}>${label}</a>`).join("")}
     </nav>
-    <div class="header-preferences"><div class="locale-switch" aria-label="${t.chooseInterface}">
+    <div class="header-preferences"><a class="my-study" href="/${locale}/study/" aria-label="${locale === "ru" ? "Мои занятия" : "My lessons"}" title="${locale === "ru" ? "Мои занятия" : "My lessons"}">
+      ${bookmarkIcon}<span>${locale === "ru" ? "Мои занятия" : "My lessons"}</span></a><div class="locale-switch" aria-label="${t.chooseInterface}">
       <a class="locale-button" href="${equivalentLocalePath(pathname, locale === "en" ? "ru" : "en")}" lang="${locale === "en" ? "ru" : "en"}" hreflang="${locale === "en" ? "ru" : "en"}" title="${locale === "en" ? "Switch interface to Russian" : "Переключить интерфейс на английский"}">${locale === "en" ? "RU" : "EN"}</a>
     </div></div>
   </header>`;
@@ -177,6 +180,7 @@ function footer(locale) {
       </div>
       <nav class="home-footer-group" aria-labelledby="footer-learn">
         <h2 id="footer-learn">${ru ? "Обучение" : "Learn"}</h2>
+        <a href="/${locale}/study/">${ru ? "Мои занятия" : "My lessons"}</a>
         <a href="/${locale}/explore/">${ru ? "Читать с метками" : "Annotated texts"}</a>
         <a href="/${locale}/practice/">${ru ? "Паттерны" : "Pattern library"}</a>
         <a href="/${locale}/method/">${t.navMethod}</a>
@@ -277,6 +281,7 @@ export function layout({ locale = "en", pathname, title, description, body, type
   <script src="/assets/pwa-register.js" defer></script>
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="stylesheet" href="/assets/styles.css">
+  ${bodyClass === "study-page" ? '<link rel="stylesheet" href="/assets/study.css">' : ""}
   <meta name="metkagram-sync-endpoint" content="https://metalhatscats.com/api/metkax/srs">
   ${[metkagramEntityGraph(), pageEntity, ...connectedStructuredData].map(jsonLd).join("\n")}
 </head>
@@ -365,6 +370,7 @@ export function localeHome(locale, content) {
         <figcaption><a href="${itemUrl(locale, "english", "dialogues", source)}#sentence-${lineIndex + 1}">${ru ? "Из диалога об учёбе" : "From a dialogue about study habits"} <span aria-hidden="true">↗</span></a></figcaption>
       </figure>` : ""}
       <a class="studio-primary-action" data-product-entry="reading" href="/${locale}/explore/">${copy.action}<span aria-hidden="true">→</span></a>
+      <a class="study-entry" href="/${locale}/study/">${ru ? "Мои занятия · Попробовать фразу в разговоре" : "My lessons · Try a phrase in conversation"} →</a>
     </div></div>
     <nav class="studio-audiences" aria-label="${copy.pathsLabel}">
       ${copy.paths.map(([label, detail, route]) => `<a href="/${locale}/${route}/"><strong>${label}</strong><small>${detail}</small><b aria-hidden="true">→</b></a>`).join("")}
@@ -401,7 +407,7 @@ function readingLabel(locale, key) {
   return ui[locale][key];
 }
 
-function itemUrl(locale, targetKey, collection, document) {
+export function itemUrl(locale, targetKey, collection, document) {
   return `/${locale}/explore/${targetKey}/${collection}/${document.id}/`;
 }
 
@@ -469,7 +475,7 @@ export function explorePage(locale, content) {
       <h2 id="shelf-${target.key}">${t[target.key]}</h2>
       ${example ? `<p class="annotated-line shelf-excerpt" lang="${target.dataKey}">${annotationLine(example, locale, target.key, target.key)}</p>
       <a class="reading-link" href="${itemUrl(locale, target.key, "dialogues", dialogue)}" aria-label="${escapeHtml((ru ? "Читать диалог" : "Read the dialogue") + " — " + dialogue.title)}">${ru ? "Читать диалог" : "Read the dialogue"} <span aria-hidden="true">→</span></a>` : ""}
-      <ul>${links}<li><a href="${base}annotation-rules/">${t.rules} <span aria-hidden="true">→</span></a></li></ul>
+      <ul><li><a href="/${locale}/study/#${target.dataKey}">${ru ? "Мои занятия" : "My lessons"} <span aria-hidden="true">→</span></a></li>${links}<li><a href="${base}annotation-rules/">${t.rules} <span aria-hidden="true">→</span></a></li></ul>
     </article>`;
   }).join("");
   const body = `<section class="reading-library">
@@ -634,7 +640,7 @@ function tagButton(span, locale, targetKey, tooltipId) {
   return `<button class="grammar-tag tag-trigger ${tokenClass(tag)}${isPast ? " tense-past" : ""}" type="button" aria-label="${escapeHtml(accessibleLabel)}" aria-expanded="false" aria-describedby="${tooltipId}" data-tag-trigger>${escapeHtml(tag)}<span class="tag-tooltip" id="${tooltipId}" role="tooltip" lang="${locale}">${focus}<strong>${escapeHtml(rule.title)}</strong><span>${escapeHtml(rule.description)}</span><small><b>${t.tagRuleUse}</b> ${escapeHtml(rule.use)}</small></span></button>&nbsp;`;
 }
 
-function annotationLine(annotation, locale, targetKey, lineKey) {
+export function annotationLine(annotation, locale, targetKey, lineKey) {
   const canonical = legacyAnnotationToCanonical(annotation, { language: targetMeta[targetKey].dataKey, dataset: "site" });
   return renderCanonicalText(displaySpans(canonical), (span, text, inner) => {
     const tooltipId = `tag-rule-${lineKey}-${span.id}`;
@@ -706,10 +712,10 @@ function readingSentence(annotation, number, locale, targetKey) {
     `<!--sentence-links-${number}-->`,
     `<button type="button" aria-pressed="false" data-review-toggle data-review-id="sentence-${number}" data-review-off="${reviewOff}" data-review-on="${reviewOn}">${reviewOff}</button>`
   ].filter(Boolean).join("");
-  return `<span class="reader-sentence" id="sentence-${number}" data-review-card><span class="annotated-line">${tokens}</span><span class="reader-note" role="note" lang="${locale}">${notes}</span></span>`;
+  return `<span class="reader-sentence" id="sentence-${number}" data-review-card><span class="annotated-line">${tokens}</span><span class="reader-note" role="note" lang="${locale}">${notes}</span><button type="button" class="reader-save" data-bookmark="${escapeHtml(annotation.id)}" hidden>${bookmarkIcon}</button></span>`;
 }
 
-export function documentPage(locale, targetKey, collectionKey, document, next) {
+export function documentPage(locale, targetKey, collectionKey, document, next, lessons = []) {
   const t = ui[locale];
   const target = targetMeta[targetKey];
   const pathname = itemUrl(locale, targetKey, collectionKey, document);
@@ -742,7 +748,10 @@ export function documentPage(locale, targetKey, collectionKey, document, next) {
         <button type="button" data-next-sentence aria-label="${t.nextSentence}" aria-keyshortcuts="ArrowRight">→</button>
       </div>
     </div>
+    <div class="reading-saved"><span data-save-feedback role="status"></span><a href="/${locale}/study/#${target.dataKey}">${locale === "ru" ? "Мои занятия" : "My lessons"} →</a></div>
+    <script type="module" src="/assets/study-bookmarks.js"></script>
     <div class="annotation-sheet reader-text" data-collection="${collectionKey}" lang="${target.dataKey}" id="reader-text">${prose}</div>
+    ${lessons.map(lesson => `<a class="study-entry" href="/${locale}/study/#${lesson.id}">${locale === "ru" ? "Попрактиковаться" : "Try it yourself"} · ${escapeHtml(lesson.title[locale])} →</a>`).join("")}
     <section class="reader-end" data-internal-discovery-continuation>
       <a href="${collectionUrl}">← ${collectionName}</a>
       ${next ? `<a href="${itemUrl(locale, targetKey, collectionKey, next)}">${t.readNext} →<strong lang="${target.dataKey}">${escapeHtml(next.title)}</strong></a>` : ""}
@@ -897,6 +906,7 @@ export function practicePage(locale, patterns, studySets) {
   const body = `<section class="page-head section-pad practice-intro">
     <p class="eyebrow">B2–C1 · ${patternCount} ${t.patterns.toLowerCase()}</p><h1>${t.practiceTitle}</h1><p class="lede">${t.practiceIntro}</p>
     <nav class="practice-jumps" data-practice-entry aria-label="${ru ? "Найти паттерн" : "Find a pattern"}">
+      <a href="/${locale}/study/">${ru ? "Мои занятия" : "My lessons"} →</a>
       <a href="#intent-discovery">${ru ? "Выбрать задачу" : "Browse by goal"} <span aria-hidden="true">↓</span></a>
       <a href="#all-patterns">${ru ? "Поиск по каталогу" : "Search the catalogue"} <span aria-hidden="true">↓</span></a>
     </nav></section><section id="all-patterns" class="practice-tools section-pad ruled"><div class="filter-field"><p class="filter-label">${t.chooseTarget}</p><div class="segmented" aria-label="${t.chooseTarget}"><button type="button" data-language-filter="en" aria-pressed="true">EN · ${t.english}</button><button type="button" data-language-filter="de" aria-pressed="true">DE · ${t.german}</button></div></div><label>${t.category}<select data-category-filter><option value="">${t.allCategories}</option>${categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("")}</select></label><label>${ru ? "Поиск по паттернам" : "Search patterns"}<input type="search" data-pattern-search></label><output class="result-count practice-count" data-pattern-count aria-live="polite">${t.visibleSets} ${patterns.length} ${t.patterns.toLowerCase()}</output></section><section class="pattern-index section-pad" data-pattern-list>${patterns.map((pattern, index) => `<a href="${patternPath(locale, pattern)}" data-pattern-id="${escapeHtml(pattern.id)}" data-language="${pattern.langs.map((lang) => lang.lang).join(" ")}" data-category="${escapeHtml(pattern.group_id)}" data-search-text="${escapeHtml(`${pattern.id} ${patternTitle(pattern, locale)} ${pattern.title_ru} ${pattern.langs.map((lang) => lang.formula).join(" ")}`.toLowerCase())}"><span class="document-number">${String(index + 1).padStart(4, "0")}</span><span><strong>${escapeHtml(patternTitle(pattern, locale))}</strong><small>${escapeHtml(pattern.id)} · ${escapeHtml(pattern.set_id)} · ${pattern.langs.map((lang) => lang.lang.toUpperCase()).join(" / ")}</small></span><span aria-hidden="true">↗</span></a>`).join("")}<p class="empty-state" data-empty-state hidden>${ru ? "Подходящих паттернов нет." : "No matching patterns."} <button type="button" data-reset-patterns>${ru ? "Сбросить фильтры" : "Clear filters"}</button></p></section><p class="practice-reference"><a href="/${locale}/mcp/">${ru ? "Библиотека для ИИ-тьютора" : "Use the library with an AI tutor"}</a></p>`;

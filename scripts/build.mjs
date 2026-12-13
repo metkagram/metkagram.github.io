@@ -30,6 +30,7 @@ import {
 } from "../src/render.mjs";
 import { buildApi, buildLlmsTxt, buildRobotsTxt } from "../src/api.mjs";
 import { dataIndexPage, datasetKeys, datasetPage } from "../src/data-pages.mjs";
+import { studyPage, resolveLessons, lessonFeed } from "../src/study.mjs";
 import { buildQualityReport } from "../src/quality.mjs";
 import { buildCompleteSearchIndex } from "../src/search-index.mjs";
 import { ATTRIBUTION, getDatasetVersion } from "../src/provenance.mjs";
@@ -237,9 +238,14 @@ function build() {
   const api = buildApi(content, counts);
   api.files["/api/v1/search-index.json"] = buildCompleteSearchIndex(content);
 
+  const lessons = resolveLessons(content);
   writeRoute("/", gatewayPage());
   for (const locale of locales) {
     writeRoute(`/${locale}/`, localeHome(locale, content));
+    writeRoute(`/${locale}/study/`, studyPage(locale, lessons, content));
+    for (const code of new Set(lessons.map(lesson => lesson.code))) {
+      writeFile(`${locale}/study/${code}.xml`, lessonFeed(locale, lessons, code));
+    }
     const library = explorePage(locale, content);
     writeRoute(`/${locale}/explore/`, library);
     writeLegacyRedirect(`/${locale}/lens/`, `/${locale}/explore/`, library);
@@ -265,7 +271,7 @@ function build() {
         writeRoute(`/${locale}/explore/${target.key}/${collectionKey}/`, collectionPage(locale, target.key, collectionKey, collection));
         for (const [index, document] of collection.documents.entries()) {
           const next = collection.documents[(index + 1) % collection.documents.length];
-          writeRoute(`/${locale}/explore/${target.key}/${collectionKey}/${document.id}/`, documentPage(locale, target.key, collectionKey, document, next));
+          writeRoute(`/${locale}/explore/${target.key}/${collectionKey}/${document.id}/`, documentPage(locale, target.key, collectionKey, document, next, lessons.filter(lesson => lesson.document === document)));
         }
       }
     }
