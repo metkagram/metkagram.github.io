@@ -1,9 +1,10 @@
 import fs from "node:fs";
+import { numberedTargetCoverage } from "./annotation-coverage.mjs";
 import { auditSharedOpenings } from "./annotation-consistency.mjs";
 import zlib from "node:zlib";
 import { loadContent } from "../src/content.mjs";
 import { practiceAnnotationWork, showcaseAnnotationWork, validateGeneratedAnnotation } from "../src/annotation-corpus.mjs";
-import { targetMeta } from "../src/i18n.mjs";
+import { storedShowcase } from "./annotation-refresh-plan.mjs";
 
 const content = loadContent();
 const practice = practiceAnnotationWork(content);
@@ -12,13 +13,7 @@ const payload = JSON.parse(zlib.gunzipSync(fs.readFileSync("data/pattern-annotat
 const items = new Map(Object.entries(payload.items));
 // Inspect the stored records directly. Legacy fallback would conceal a missing
 // spaCy record, and converting a stale record would abort the rest of the audit.
-for (const { key, dataKey } of Object.values(targetMeta)) {
-  for (const [name, collection] of Object.entries(content.collections[key])) {
-    for (const doc of collection.documents) for (const a of doc.annotations) {
-      items.set(`${dataKey}:${name}:${doc.id}:${a.id}`, a.canonical_annotation);
-    }
-  }
-}
+for (const [key, record] of storedShowcase(content)) items.set(key, record);
 
 const coverage = () => ({ grammar_tags: 0, gender_only: 0, no_marks: 0 });
 const targets = () => ({ primary: 0, examples: 0, primary_review: 0, examples_review: 0, corrections: 0 });
@@ -69,6 +64,9 @@ const openings = auditSharedOpenings(validatedPractice);
 report.shared_openings = { checked: openings.checked, flagged: openings.flagged };
 fs.writeFileSync("reports/annotation-opening-review.json", JSON.stringify(openings, null, 2) + "\n");
 fs.mkdirSync(".tmp/annotation-refresh", { recursive: true });
+const numbered = numberedTargetCoverage(practice, validatedPractice);
+report.numbered_target_coverage = numbered.summary;
+fs.writeFileSync(".tmp/annotation-refresh/numbered-targets.json", JSON.stringify(numbered, null, 2) + "\n");
 fs.writeFileSync(".tmp/annotation-refresh/work.json", JSON.stringify({ practice, showcase }));
 fs.writeFileSync("reports/annotation-refresh-validation.json", JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify(report, null, 2));

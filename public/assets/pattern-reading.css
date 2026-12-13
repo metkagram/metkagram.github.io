@@ -92,6 +92,28 @@ body.pattern-reader-body .pattern-page {
   font-size: 1.375rem;
   line-height: 1.58;
   letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Some serif fonts render the nonbreaking separator twice as wide as
+   a space. Keep it with the button and let the phrase wrap after word one. */
+.pattern-comparison-language .annotated-token:not(.gender-only) {
+  font-family: var(--reader-sans);
+  white-space: nowrap;
+}
+
+.pattern-comparison-language .annotated-word {
+  font-family: var(--reader-serif);
+  white-space: normal;
+}
+
+.pattern-comparison-language .tag-tooltip {
+  white-space: normal;
+}
+
+.pattern-comparison-language:lang(de) p {
+  hyphens: auto;
+  hyphenate-limit-chars: 20 5 5;
 }
 
 .pattern-reader-body .pattern-comparison-translation p {
@@ -100,6 +122,20 @@ body.pattern-reader-body .pattern-page {
   font-family: var(--reader-serif);
   font-size: 1.2rem;
   line-height: 1.6;
+}
+
+.pattern-comparison-translation [data-translation-for] {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(0, 1fr);
+  gap: .5rem;
+  align-items: baseline;
+  overflow-wrap: anywhere;
+}
+
+.pattern-comparison-translation .cue-language {
+  color: var(--reader-muted);
+  font: 700 .7rem/1.4 var(--reader-sans);
+  letter-spacing: .06em;
 }
 
 .pattern-reader-body .pattern-formulas code {
@@ -217,7 +253,8 @@ body.pattern-reader-body .pattern-page {
   .pattern-reader-body .pattern-page,
   .pattern-reader-body .pattern-page p,
   .pattern-reader-body .pattern-page li,
-  .pattern-reader-body .pattern-comparison-language p {
+  .pattern-reader-body .pattern-comparison-language p,
+  .pattern-reader-body .pattern-comparison-list .pattern-comparison-language p {
     font-size: 1.2rem;
     line-height: 1.58;
   }

@@ -10,9 +10,23 @@ labels and renderer remain authoritative; emphasis is supplementary span metadat
 Run `npm run annotations:refresh` in the site checkout after adding or editing
 English or German source sentences, changing a Practice formula, or updating
 the parser or reading corrections. The command starts the private service on
-a temporary loopback port, runs the full generator, stops the service, audits
-the records and rebuilds the canonical export. It needs the private Python
+a temporary loopback port, checks the saved annotations, parses changed
+records, stops the service, audits every record and rebuilds the canonical
+export. It needs the private Python
 environment described below. Normal website builds still work without Python.
+
+A sentence edit invalidates that example. A formula edit invalidates the
+primary sentence and all numbered examples for that Pattern and learning
+language. Reuse requires matching source metadata, valid UTF-16 spans, a
+matching schema and the same parser and generator fingerprints. A changed
+model invalidates its language. Changes to reading corrections affect the
+showcase. A missing parser fingerprint or changed pipeline requires a full
+pass. The generator prints the number reused and the number parsed.
+
+Use `METKAGRAM_ANNOTATION_FULL=1 npm run annotations:refresh` to bypass the
+saved archive explicitly. The command still checks the source and service
+again before replacing any generated files. An unchanged incremental run
+keeps the existing archive and its generation timestamp.
 
 Run `node scripts/annotation-refresh-audit.mjs` to check the stored records
 without starting spaCy. The coverage counts in
@@ -25,10 +39,24 @@ still have complete grammar tags.
 The `practice_targets` counts in the validation report separate primary
 examples, numbered examples and their review queues for each learning
 language. The correction count includes primary and numbered examples.
+The `numbered_target_coverage` summary counts Patterns separately by learning
+language. It distinguishes all, some and zero numbered examples highlighted.
+The local file `.tmp/annotation-refresh/numbered-targets.json` lists the study
+sets and unresolved examples in context, starting with Patterns where no
+numbered example has a target. These are coverage counts. Assess the
+correctness of a match separately using positive and near-miss examples.
+
 The generator rejects contradictory target and review states. In a paired
 ❌ → ✓ exercise, only the corrected side can carry a teaching target. The
 grammar Marks on both sides still let the learner compare the two readings.
 Keep the negative ending in contractions such as *won’t* inside the highlight.
+
+Check the whole construction when reviewing a target. For example,
+*stopped working* ends an activity and *stopped to check* introduces a
+purpose. In German, both *um … zu lesen* and *um … mitzunehmen* express
+purpose. A prepositional *um* followed by an unrelated *zu* needs a
+different reading. In *must have changed* the two helpers belong to one
+predicate. In *must have the lock changed* the noun is the affected object.
 
 When a formula lists several verbs with one shared noun, check the noun
 as well as the verb. A match on *have* alone does not establish a construction

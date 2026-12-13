@@ -821,7 +821,6 @@ th, td { padding: .7rem; border-bottom: 1px solid var(--line); }
 .pattern-reader-body .pattern-comparison-list > li::before { top: 1.35rem; left: .2rem; width: auto; height: auto; background: transparent; color: #42536c; font-size: .72rem; letter-spacing: .05em; }
 .pattern-reader-body .pattern-comparison-list > li + li::before { top: 2.7rem; }
 .pattern-reader-body .pattern-comparison-list .pattern-comparison-language { padding: 0; }
-.pattern-reader-body .pattern-comparison-list .pattern-comparison-language + .pattern-comparison-language { margin-top: 1.1rem; padding-top: 1.1rem; }
 .pattern-reader-body .pattern-comparison-list .pattern-comparison-language p { max-width: 61ch; }
 .pattern-reader-body .pattern-comparison-translation { border-color: var(--reader-line); background: #f4f7fb; }
 .pattern-reader-body .share-bar { width: min(100%, 76rem); margin: 0 auto 2.5rem; border-color: var(--reader-line); background: color-mix(in srgb, var(--reader-surface) 86%, transparent); }
@@ -1988,7 +1987,7 @@ body.pattern-reader-body .pattern-formulas > div {
 }
 body.pattern-reader-body .pattern-formulas > div:last-child { border-bottom: 0; }
 body.pattern-reader-body .pattern-comparison-language {
-  padding: .9rem 0 !important;
+  padding: .65rem 0 !important;
   border: 0 !important;
 }
 body.pattern-reader-body .pattern-comparison-language + .pattern-comparison-language {

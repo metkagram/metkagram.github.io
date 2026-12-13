@@ -859,13 +859,22 @@ export function patternPage(locale, pattern, serviceAnnotations = {}) {
     const sentenceId = ++sentenceIndex;
     return `<div class="pattern-comparison-language" lang="${language.lang}" data-target-language="${language.lang}"><span class="language-code">${label}</span><p>${renderCanonicalText(displaySpans({ ...item, language: language.lang }), (span, text, inner) => renderTaggedSpan(span, text, locale, targetKey, `pattern-${pattern.id}-${language.lang}-${sentenceId}-${span.id}`, inner))}</p></div>`;
   };
-  const renderTranslation = (translation) => translation ? `<div class="pattern-comparison-translation" data-native-translation hidden><span class="language-code">RU · ${t.translation}</span><p lang="ru">${escapeHtml(translation)}</p></div>` : "";
+  const renderTranslation = (en, de) => {
+    if (!en && !de) return "";
+    // Parallel examples can practise the same construction in different
+    // situations. Preserve both cues while keeping shared wording compact.
+    const cue = (lang, text) => text
+      ? `<p lang="ru" data-translation-for="${lang}"><span class="cue-language">${lang.toUpperCase()}</span><span>${escapeHtml(text)}</span></p>`
+      : "";
+    const body = en === de ? `<p lang="ru">${escapeHtml(en)}</p>` : cue("en", en) + cue("de", de);
+    return `<div class="pattern-comparison-translation" data-native-translation hidden><span class="language-code">RU · ${t.translation}</span>${body}</div>`;
+  };
   const primaryCard = `<section class="pattern-reference-card"><header class="learning-section-label"><span aria-hidden="true">01</span><p class="eyebrow">${t.patternStepFormula}</p></header><div class="pattern-formulas"><div><span class="language-code">EN · ${t.english}</span><code>${escapeHtml(english?.formula || "")}</code></div><div><span class="language-code">DE · ${t.german}</span><code>${escapeHtml(german?.formula || "")}</code></div></div></section>`;
   const variationCount = Math.max(english?.card?.examples?.length || 0, german?.card?.examples?.length || 0);
   const variations = variationCount ? `<section class="pattern-variations" aria-label="${t.examples}"><h2><span><b aria-hidden="true">03</b>${t.patternStepVariations}</span><small>${variationCount} · ${t.examples.toLowerCase()}</small></h2><ol class="pattern-comparison-list">${Array.from({ length: variationCount }, (_, index) => {
     const englishExample = english?.card?.examples?.[index];
     const germanExample = german?.card?.examples?.[index];
-    return `<li class="pattern-comparison-card"><div class="pattern-comparison-sentences">${renderSentence(english, englishExample, "EN · " + t.english)}${renderSentence(german, germanExample, "DE · " + t.german)}</div>${renderTranslation(englishExample?.translation || germanExample?.translation)}</li>`;
+    return `<li class="pattern-comparison-card"><div class="pattern-comparison-sentences">${renderSentence(english, englishExample, "EN · " + t.english)}${renderSentence(german, germanExample, "DE · " + t.german)}</div>${renderTranslation(englishExample?.translation, germanExample?.translation)}</li>`;
   }).join("")}</ol></section>` : "";
   const localizedDescription = description ? `<div class="pattern-localized-description"><p class="lede" lang="${locale}">${escapeHtml(description)}</p></div>` : "";
   const nativeSupportDescription = locale === "en" && pattern.description_ru

@@ -19,6 +19,9 @@ function checkLine(html, record, key) {
     .replace(/<[^>]*>/g, "")
     .replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&");
   assert.equal(line.replaceAll("\0", ""), record.text, key);
+  for (const [, text] of html.matchAll(/<span class="learning-emphasis [^"]+"[^>]*>(.*?)<\/span>/gs)) {
+    assert.ok(text && text === text.trim(), `${key}: emphasis spills into a separator`);
+  }
   assert.deepEqual(tags, record.spans.filter(s => s.label !== "Gender").map(s => s.label), key);
   const headings = [...html.matchAll(/class="tag-focus" lang="(en|de)">([^<]+)<\/span>/g)];
   assert.equal(headings.length, tags.length, key);
@@ -52,6 +55,31 @@ test("all rendered reader and Practice lines preserve source text, tag order and
         checkLine(line, items[key], key);
       }
       for (const { lang, examples } of pattern.langs) assert.equal(counts[lang], examples.length, pattern.id);
+    }
+  }
+});
+
+test("each Practice card shows both distinct Russian cues or one shared cue before the examples", () => {
+  const content = loadContent();
+  for (const locale of ["en", "ru"]) for (const pattern of content.advancedPatterns) {
+    const page = readPage(patternPath(locale, pattern));
+    const cards = [...page.matchAll(/<li class="pattern-comparison-card">([\s\S]*?)<\/li>/g)]
+      .filter(([, card]) => card.includes('class="pattern-comparison-sentences"'));
+    const examples = lang => pattern.langs.find(l => l.lang === lang).examples;
+    const english = examples("en"), german = examples("de");
+    assert.equal(cards.length, Math.max(english.length, german.length), pattern.id);
+    for (const [i, [, card]] of cards.entries()) {
+      const key = `${locale}/${pattern.id}/${i + 1}`;
+      const en = english[i]?.translation_ru, de = german[i]?.translation_ru;
+      const expected = en === de ? [["shared", en]] : [["en", en], ["de", de]].filter(([, value]) => value);
+      const cues = [...card.matchAll(/<p lang="ru"(?: data-translation-for="(en|de)")?>(.*?)<\/p>/gs)];
+      assert.deepEqual(cues.map(([, lang, body]) => {
+        if (lang) assert.ok(body.startsWith(`<span class="cue-language">${lang.toUpperCase()}</span>`), key);
+        const text = body.replace(/<span class="cue-language">.*?<\/span>/, "").replace(/<\/?span>/g, "");
+        return [lang ?? "shared", text.replaceAll("&lt;", "<").replaceAll("&gt;", ">")
+          .replaceAll("&quot;", '"').replaceAll("&#039;", "'").replaceAll("&amp;", "&")];
+      }), expected, key);
+      assert.ok(cues.every(cue => cue.index < card.indexOf('class="pattern-comparison-sentences"')), key);
     }
   }
 });

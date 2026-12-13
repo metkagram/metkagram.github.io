@@ -1,6 +1,6 @@
 {
-  "heuristics_version": "2026-12-13.6",
-  "count": 2079,
+  "heuristics_version": "2026-12-13.9",
+  "count": 1669,
   "items": [
     {
       "key": "LEX001:en:3",
@@ -139,42 +139,42 @@
       "key": "LEX007:en:1",
       "language": "en",
       "text": "He promised to tackle the problem by tomorrow.",
-      "formula": " to address + issue",
+      "formula": "to address + issue",
       "reason": "target-pattern-not-located"
     },
     {
       "key": "LEX007:en:2",
       "language": "en",
       "text": "Can you help to resolve the issue with the server?",
-      "formula": " to address + issue",
+      "formula": "to address + issue",
       "reason": "target-pattern-not-located"
     },
     {
       "key": "LEX007:en:4",
       "language": "en",
       "text": "The team is working hard to tackle the issue.",
-      "formula": " to address + issue",
+      "formula": "to address + issue",
       "reason": "target-pattern-not-located"
     },
     {
       "key": "LEX007:en:5",
       "language": "en",
       "text": "Why haven't we addressed the problem yet?",
-      "formula": " to address + issue",
+      "formula": "to address + issue",
       "reason": "target-pattern-not-located"
     },
     {
       "key": "LEX007:en:6",
       "language": "en",
       "text": "I need to resolve this issue before the meeting.",
-      "formula": " to address + issue",
+      "formula": "to address + issue",
       "reason": "target-pattern-not-located"
     },
     {
       "key": "LEX007:en:7",
       "language": "en",
       "text": "The manager decided to tackle the problem personally.",
-      "formula": " to address + issue",
+      "formula": "to address + issue",
       "reason": "target-pattern-not-located"
     },
     {
@@ -2285,27 +2285,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "LEX361:en:2",
-      "language": "en",
-      "text": "For your sake, I hope you succeed.",
-      "formula": "for the sake of + noun / for someone’s sake",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "LEX361:en:5",
-      "language": "en",
-      "text": "For everyone's sake, please follow the rules.",
-      "formula": "for the sake of + noun / for someone’s sake",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "LEX361:en:6",
-      "language": "en",
-      "text": "Do you think he did it for her sake?",
-      "formula": "for the sake of + noun / for someone’s sake",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "LEX361:de:primary",
       "language": "de",
       "text": "Wir haben den Prozess der Übersichtlichkeit zuliebe vereinfacht.",
@@ -3790,13 +3769,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "PUR002:de:7",
-      "language": "de",
-      "text": "Er vermied Zucker, um abzunehmen.",
-      "formula": "um + zu + Infinitiv",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "PUR003:en:1",
       "language": "en",
       "text": "She updates the software so it runs smoothly.",
@@ -4392,34 +4364,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "CON008:en:2",
-      "language": "en",
-      "text": "Had they been informed earlier, they would have prepared.",
-      "formula": "Had + subject + Past Participle, would have + Past Participle",
-      "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "CON008:en:3",
-      "language": "en",
-      "text": "Had you known the rules, you wouldn't have broken them.",
-      "formula": "Had + subject + Past Participle, would have + Past Participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "CON008:en:4",
-      "language": "en",
-      "text": "Had we found the keys, we could have left sooner.",
-      "formula": "Had + subject + Past Participle, would have + Past Participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "CON008:en:7",
-      "language": "en",
-      "text": "Had they arrived on time, they wouldn't have missed the event.",
-      "formula": "Had + subject + Past Participle, would have + Past Participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "CON008:de:2",
       "language": "de",
       "text": "Wenn sie früher informiert worden wären, hätten sie sich vorbereitet.",
@@ -4823,76 +4767,6 @@
       "language": "de",
       "text": "Wäre die ruhigeren Teilnehmenden früher gefragt worden, hätte die Besprechung das operative Risiko möglicherweise vor der endgültigen Abstimmung sichtbar gemacht.",
       "formula": "Wäre [X] früher geschehen, hätte [Y] möglicherweise [Z].",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD001:de:primary",
-      "language": "de",
-      "text": "Du musst dieses Dokument schon gesehen haben.",
-      "formula": "müssen + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD001:de:1",
-      "language": "de",
-      "text": "Sie muss ihre Schlüssel zu Hause vergessen haben.",
-      "formula": "müssen + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD001:de:3",
-      "language": "de",
-      "text": "Er muss nach der Reise müde gewesen sein.",
-      "formula": "müssen + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD001:de:5",
-      "language": "de",
-      "text": "Ich muss mein Handy bei der Arbeit gelassen haben.",
-      "formula": "müssen + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD001:de:6",
-      "language": "de",
-      "text": "Du musst die Nachricht inzwischen gehört haben.",
-      "formula": "müssen + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD001:de:7",
-      "language": "de",
-      "text": "Das Paket muss gestern angekommen sein.",
-      "formula": "müssen + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD002:de:3",
-      "language": "de",
-      "text": "Du könntest die Anweisungen falsch verstanden haben.",
-      "formula": "könnten + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD002:de:5",
-      "language": "de",
-      "text": "Das System könnte über Nacht abgestürzt sein.",
-      "formula": "könnten + Partizip II + haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD003:en:primary",
-      "language": "en",
-      "text": "You should’ve informed me earlier.",
-      "formula": "should have + Past Participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "MOD003:en:4",
-      "language": "en",
-      "text": "He should not have ignored the warning.",
-      "formula": "should have + Past Participle",
       "reason": "target-pattern-not-located"
     },
     {
@@ -5313,62 +5187,6 @@
       "language": "en",
       "text": "Is the software to be installed by the IT department?",
       "formula": "The tasks are to be + Past Participle + by (someone/time)",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:primary",
-      "language": "de",
-      "text": "Die Aufgaben sind bis Ende der Woche von den Mitarbeitern zu erledigen.",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:1",
-      "language": "de",
-      "text": "Die Berichte sind bis Montag zu übergeben.",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:2",
-      "language": "de",
-      "text": "Der Plan ist bis morgen zu fertigstellen.",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:3",
-      "language": "de",
-      "text": "Sind die Änderungen bis Freitag zu implementieren?",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:4",
-      "language": "de",
-      "text": "Die Daten sind nicht an Dritte zu geben.",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:5",
-      "language": "de",
-      "text": "Ist die Software bis nächste Woche zu installieren?",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:6",
-      "language": "de",
-      "text": "Der Vertrag ist von der Rechtsabteilung zu prüfen.",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "PAS007:de:7",
-      "language": "de",
-      "text": "Das System ist bis Ende des Monats zu aktualisieren.",
-      "formula": "Die Aufgaben sind bis + Termin + von + jemandem + zu + Partizip II",
       "reason": "target-pattern-not-located"
     },
     {
@@ -6205,62 +6023,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GER005:en:3",
-      "language": "en",
-      "text": "They are getting used to the new software.",
-      "formula": "be used to + V-ing",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GER005:en:5",
-      "language": "en",
-      "text": "We’re used to the noise from the street.",
-      "formula": "be used to + V-ing",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GER005:en:6",
-      "language": "en",
-      "text": "I'm slowly getting used to the cold weather.",
-      "formula": "be used to + V-ing",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GER005:en:7",
-      "language": "en",
-      "text": "Is she used to the new job yet?",
-      "formula": "be used to + V-ing",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GER005:de:3",
-      "language": "de",
-      "text": "Sie gewöhnen sich an die neue Software.",
-      "formula": "an + Akkusativ + gewöhnt sein, + zu + Infinitiv",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GER005:de:5",
-      "language": "de",
-      "text": "Wir sind an den Lärm von der Straße gewöhnt.",
-      "formula": "an + Akkusativ + gewöhnt sein, + zu + Infinitiv",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GER005:de:6",
-      "language": "de",
-      "text": "Ich gewöhne mich langsam an das kalte Wetter.",
-      "formula": "an + Akkusativ + gewöhnt sein, + zu + Infinitiv",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GER005:de:7",
-      "language": "de",
-      "text": "Ist sie schon an die neue Arbeit gewöhnt?",
-      "formula": "an + Akkusativ + gewöhnt sein, + zu + Infinitiv",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GER006:en:2",
       "language": "en",
       "text": "Are you getting used to the new software?",
@@ -6828,27 +6590,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFA003:en:primary",
-      "language": "en",
-      "text": "I had been waiting for an hour when she called.",
-      "formula": "Subject + had been + -ing + for a duration + when + past simple",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFA003:en:1",
-      "language": "en",
-      "text": "We had been driving for two hours when it started snowing.",
-      "formula": "Subject + had been + -ing + for a duration + when + past simple",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFA003:en:2",
-      "language": "en",
-      "text": "He had been studying for months when the course was cancelled.",
-      "formula": "Subject + had been + -ing + for a duration + when + past simple",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFA004:en:primary",
       "language": "en",
       "text": "By the time you arrive, I will have finished cooking.",
@@ -6877,46 +6618,11 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFA006:de:2",
-      "language": "de",
-      "text": "Wir wollten gerade anfangen, als das Licht ausging.",
-      "formula": "Subject + wollte gerade + infinitive, als + past clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFA007:de:primary",
-      "language": "de",
-      "text": "Ich hatte vor, anzurufen, aber mein Akku war leer.",
-      "formula": "Subject + hatte(n) vor, zu + infinitive, aber + past clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFA007:de:1",
       "language": "de",
       "text": "Wir hatten vor, zu Fuß zu gehen, aber es fing an zu regnen.",
       "formula": "Subject + hatte(n) vor, zu + infinitive, aber + past clause",
       "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "GFA008:en:primary",
-      "language": "en",
-      "text": "I was to learn the truth years later.",
-      "formula": "Subject + was/were to + infinitive + later-time expression",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFA008:en:1",
-      "language": "en",
-      "text": "They were to meet again the following winter.",
-      "formula": "Subject + was/were to + infinitive + later-time expression",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFA008:en:2",
-      "language": "en",
-      "text": "This decision was to change her life.",
-      "formula": "Subject + was/were to + infinitive + later-time expression",
-      "reason": "target-pattern-not-located"
     },
     {
       "key": "GFA010:de:primary",
@@ -7010,13 +6716,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFB001:en:2",
-      "language": "en",
-      "text": "She needn't have printed the tickets; digital copies were accepted.",
-      "formula": "Subject + need not have + past participle",
-      "reason": "competing-pattern-matches"
-    },
-    {
       "key": "GFB001:de:primary",
       "language": "de",
       "text": "Du hättest kein Essen mitbringen müssen; wir hatten genug.",
@@ -7024,46 +6723,11 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFB003:de:1",
-      "language": "de",
-      "text": "Sie muss gearbeitet haben, als du angerufen hast.",
-      "formula": "Subject + muss/müssen + ... + participle + haben/sein",
-      "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "GFB004:de:primary",
-      "language": "de",
-      "text": "Sie kann nicht zugehört haben; sie hat die Frage verpasst.",
-      "formula": "Subject + kann/können nicht + ... + participle + haben/sein",
-      "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "GFB004:de:1",
-      "language": "de",
-      "text": "Er kann nicht Auto gefahren sein; ich habe ihn im Zug gesehen.",
-      "formula": "Subject + kann/können nicht + ... + participle + haben/sein",
-      "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "GFB004:de:2",
-      "language": "de",
-      "text": "Sie können nicht geschlafen haben; die Musik war zu laut.",
-      "formula": "Subject + kann/können nicht + ... + participle + haben/sein",
-      "reason": "competing-pattern-matches"
-    },
-    {
       "key": "GFB010:en:primary",
       "language": "en",
       "text": "The lock must have been forced; the frame is damaged.",
       "formula": "Subject + must have been + past participle; evidence",
       "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "GFB011:en:2",
-      "language": "en",
-      "text": "She was supposed to have sent the report by yesterday.",
-      "formula": "Subject + was/were supposed to have + past participle + by + deadline",
-      "reason": "target-pattern-not-located"
     },
     {
       "key": "GFB011:de:primary",
@@ -7084,34 +6748,6 @@
       "language": "en",
       "text": "You may well be right, but we need evidence.",
       "formula": "Subject + may well + infinitive, but + qualification",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFB013:de:2",
-      "language": "de",
-      "text": "Du kannst den Ersatzschlüssel genauso gut behalten; ich habe noch einen.",
-      "formula": "Subject + können + genauso gut + infinitive; reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFB014:en:primary",
-      "language": "en",
-      "text": "You cannot be too careful with personal data.",
-      "formula": "Subject + cannot be too + adjective + context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFB014:en:1",
-      "language": "en",
-      "text": "We cannot be too precise about the deadline.",
-      "formula": "Subject + cannot be too + adjective + context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFB014:en:2",
-      "language": "en",
-      "text": "You cannot be too clear when giving emergency instructions.",
-      "formula": "Subject + cannot be too + adjective + context",
       "reason": "target-pattern-not-located"
     },
     {
@@ -7269,48 +6905,6 @@
       "reason": "competing-pattern-matches"
     },
     {
-      "key": "GFC012:en:primary",
-      "language": "en",
-      "text": "You can use the room provided that you leave it tidy.",
-      "formula": "Permission clause + provided that + present-tense condition",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC012:en:1",
-      "language": "en",
-      "text": "We can postpone the meeting provided that everyone agrees.",
-      "formula": "Permission clause + provided that + present-tense condition",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC012:en:2",
-      "language": "en",
-      "text": "She can borrow the camera provided that she returns it by Friday.",
-      "formula": "Permission clause + provided that + present-tense condition",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC012:de:primary",
-      "language": "de",
-      "text": "Du kannst den Raum benutzen, vorausgesetzt, dass du ihn ordentlich hinterlässt.",
-      "formula": "Permission clause, vorausgesetzt, dass + subordinate condition",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC012:de:1",
-      "language": "de",
-      "text": "Wir können die Besprechung verschieben, vorausgesetzt, dass alle zustimmen.",
-      "formula": "Permission clause, vorausgesetzt, dass + subordinate condition",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC012:de:2",
-      "language": "de",
-      "text": "Sie kann die Kamera ausleihen, vorausgesetzt, dass sie sie bis Freitag zurückgibt.",
-      "formula": "Permission clause, vorausgesetzt, dass + subordinate condition",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFC013:en:primary",
       "language": "en",
       "text": "But for one missing signature, the application would have been accepted.",
@@ -7336,27 +6930,6 @@
       "language": "de",
       "text": "Wir wünschten, wir hätten die Warnung nicht ignoriert.",
       "formula": "Subject + wünschte(n), subject + hätte(n) nicht + participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC018:de:primary",
-      "language": "de",
-      "text": "Es ist Zeit, dass wir das ernst nehmen.",
-      "formula": "Es ist Zeit, dass + subject + present-tense clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC018:de:1",
-      "language": "de",
-      "text": "Es ist Zeit, dass sie eine richtige Pause macht.",
-      "formula": "Es ist Zeit, dass + subject + present-tense clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFC018:de:2",
-      "language": "de",
-      "text": "Es ist Zeit, dass sie uns eine klare Antwort geben.",
-      "formula": "Es ist Zeit, dass + subject + present-tense clause",
       "reason": "target-pattern-not-located"
     },
     {
@@ -7388,27 +6961,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFD001:de:primary",
-      "language": "de",
-      "text": "Die zweite Route ist bei Weitem nicht so steil wie die erste.",
-      "formula": "Subject + sein + bei Weitem nicht so + adjective + wie + comparison target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD001:de:1",
-      "language": "de",
-      "text": "Dieses Zimmer ist bei Weitem nicht so laut wie das im Obergeschoss.",
-      "formula": "Subject + sein + bei Weitem nicht so + adjective + wie + comparison target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD001:de:2",
-      "language": "de",
-      "text": "Die Endrechnung war bei Weitem nicht so hoch, wie wir befürchtet hatten.",
-      "formula": "Subject + sein + bei Weitem nicht so + adjective + wie + comparison target",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFD002:en:primary",
       "language": "en",
       "text": "The new table is twice as wide as the old one.",
@@ -7427,13 +6979,6 @@
       "language": "en",
       "text": "The upstairs room is half as large as the downstairs room.",
       "formula": "Subject + be + multiplier + as + measurable adjective + as + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD002:de:2",
-      "language": "de",
-      "text": "Das Zimmer oben ist halb so groß wie das Zimmer unten.",
-      "formula": "Subject + sein + doppelt/dreimal/halb so + adjective + wie + target",
       "reason": "target-pattern-not-located"
     },
     {
@@ -7479,90 +7024,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFD004:de:primary",
-      "language": "de",
-      "text": "Der kleinere Drucker verbraucht halb so viel Tinte wie der alte.",
-      "formula": "Subject + verb + halb/doppelt/dreimal so viel + mass noun + wie + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD004:de:1",
-      "language": "de",
-      "text": "Diese Methode braucht doppelt so viel Zeit wie die einfachere.",
-      "formula": "Subject + verb + halb/doppelt/dreimal so viel + mass noun + wie + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD004:de:2",
-      "language": "de",
-      "text": "Der große Tank fasst dreimal so viel Wasser wie der kleine.",
-      "formula": "Subject + verb + halb/doppelt/dreimal so viel + mass noun + wie + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD007:en:primary",
-      "language": "en",
-      "text": "This explanation is no clearer than the first one.",
-      "formula": "Subject + be + no + comparative adjective + than + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD007:en:1",
-      "language": "en",
-      "text": "The replacement is no lighter than the original.",
-      "formula": "Subject + be + no + comparative adjective + than + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD007:en:2",
-      "language": "en",
-      "text": "Her reply was no more helpful than his.",
-      "formula": "Subject + be + no + comparative adjective + than + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD007:de:primary",
-      "language": "de",
-      "text": "Diese Erklärung ist nicht klarer als die erste.",
-      "formula": "Subject + sein + nicht + comparative adjective + als + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD007:de:1",
-      "language": "de",
-      "text": "Der Ersatz ist nicht leichter als das Original.",
-      "formula": "Subject + sein + nicht + comparative adjective + als + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD007:de:2",
-      "language": "de",
-      "text": "Ihre Antwort war nicht hilfreicher als seine.",
-      "formula": "Subject + sein + nicht + comparative adjective + als + target",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD008:en:primary",
-      "language": "en",
-      "text": "Is the paid version any faster than the free one?",
-      "formula": "Be/auxiliary + subject + any + comparative + than + target?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD008:en:1",
-      "language": "en",
-      "text": "Does this route take any longer than the usual one?",
-      "formula": "Be/auxiliary + subject + any + comparative + than + target?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD008:en:2",
-      "language": "en",
-      "text": "Are these instructions any easier to follow than the old ones?",
-      "formula": "Be/auxiliary + subject + any + comparative + than + target?",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFD010:de:primary",
       "language": "de",
       "text": "Das ist einer der nützlichsten Kurse, die ich je besucht habe.",
@@ -7581,13 +7042,6 @@
       "language": "de",
       "text": "Das war eine der schwierigsten Entscheidungen, die wir je getroffen haben.",
       "formula": "Subject + sein + einer/eine/eines der + superlative plural noun + relative Perfekt clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFD014:en:1",
-      "language": "en",
-      "text": "The journey was less of an ordeal than she had feared.",
-      "formula": "Subject + be + less of a + singular count noun + than + clause",
       "reason": "target-pattern-not-located"
     },
     {
@@ -7906,20 +7360,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFF003:de:1",
-      "language": "de",
-      "text": "Nur indem du fragst, kannst du herausfinden, was sie braucht.",
-      "formula": "Nur indem + subordinate clause, + können + subject + infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF004:de:2",
-      "language": "de",
-      "text": "Unter keinen Umständen darfst du diesen Zugangscode weitergeben.",
-      "formula": "Unter keinen Umständen + dürfen/sollen + subject + infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFF005:en:primary",
       "language": "en",
       "text": "At no point was I told that the meeting had been cancelled.",
@@ -7931,48 +7371,13 @@
       "language": "de",
       "text": "Zu keinem Zeitpunkt wurde mir gesagt, dass die Besprechung abgesagt worden war.",
       "formula": "Zu keinem Zeitpunkt + wurde(n) + subject + passive phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF005:de:1",
-      "language": "de",
-      "text": "Zu keinem Zeitpunkt wurden die Besucher allein gelassen.",
-      "formula": "Zu keinem Zeitpunkt + wurde(n) + subject + passive phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF005:de:2",
-      "language": "de",
-      "text": "Zu keinem Zeitpunkt wurde die Originaldatei überschrieben.",
-      "formula": "Zu keinem Zeitpunkt + wurde(n) + subject + passive phrase",
-      "reason": "target-pattern-not-located"
+      "reason": "competing-pattern-matches"
     },
     {
       "key": "GFF009:en:1",
       "language": "en",
       "text": "Hardly had I started reading when the lights went out.",
       "formula": "Hardly had + subject + past participle + when + past simple clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF009:de:primary",
-      "language": "de",
-      "text": "Kaum war der Zug zum Stehen gekommen, als die Leute ausstiegen.",
-      "formula": "Kaum + past-perfect main clause, als + past clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF009:de:1",
-      "language": "de",
-      "text": "Kaum hatte ich angefangen zu lesen, als das Licht ausging.",
-      "formula": "Kaum + past-perfect main clause, als + past clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF009:de:2",
-      "language": "de",
-      "text": "Kaum war sie angekommen, als ihr Telefon klingelte.",
-      "formula": "Kaum + past-perfect main clause, als + past clause",
       "reason": "target-pattern-not-located"
     },
     {
@@ -7983,38 +7388,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFF010:de:primary",
-      "language": "de",
-      "text": "Noch nie habe ich den Fluss mit so niedrigem Wasserstand gesehen.",
-      "formula": "Noch nie + haben/sein + subject + participle phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFF010:de:1",
       "language": "de",
       "text": "Noch nie hat sie eine so schwierige Entscheidung treffen müssen.",
       "formula": "Noch nie + haben/sein + subject + participle phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF012:de:primary",
-      "language": "de",
-      "text": "Die Nachfrage war so groß, dass wir einen weiteren Termin anboten.",
-      "formula": "Singular noun phrase + war so groß, dass + result clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF012:de:1",
-      "language": "de",
-      "text": "Ihre Erleichterung war so groß, dass sie zu lachen begann.",
-      "formula": "Singular noun phrase + war so groß, dass + result clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF012:de:2",
-      "language": "de",
-      "text": "Die Verwirrung war so groß, dass niemand wusste, wohin er gehen sollte.",
-      "formula": "Singular noun phrase + war so groß, dass + result clause",
       "reason": "target-pattern-not-located"
     },
     {
@@ -8060,132 +7437,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFF016:en:primary",
-      "language": "en",
-      "text": "It is not the price that worries me, but the lack of support.",
-      "formula": "It is not + focused noun phrase + that + clause, but + replacement noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF016:en:1",
-      "language": "en",
-      "text": "It is not the distance that matters, but the time it takes.",
-      "formula": "It is not + focused noun phrase + that + clause, but + replacement noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF016:en:2",
-      "language": "en",
-      "text": "It is not her answer that surprised me, but her tone.",
-      "formula": "It is not + focused noun phrase + that + clause, but + replacement noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF016:de:primary",
-      "language": "de",
-      "text": "Nicht der Preis macht mir Sorgen, sondern die fehlende Unterstützung.",
-      "formula": "Nicht + noun phrase + predicate, sondern + replacement noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF016:de:1",
-      "language": "de",
-      "text": "Nicht die Entfernung ist wichtig, sondern die benötigte Zeit.",
-      "formula": "Nicht + noun phrase + predicate, sondern + replacement noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFF016:de:2",
-      "language": "de",
-      "text": "Nicht ihre Antwort hat mich überrascht, sondern ihr Ton.",
-      "formula": "Nicht + noun phrase + predicate, sondern + replacement noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG002:en:primary",
-      "language": "en",
-      "text": "The person to whom I sent the draft has left the company.",
-      "formula": "Person noun + preposition + whom + subject + verb + main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG002:en:1",
-      "language": "en",
-      "text": "The colleague with whom I shared an office now works abroad.",
-      "formula": "Person noun + preposition + whom + subject + verb + main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG002:en:2",
-      "language": "en",
-      "text": "The neighbour from whom we borrowed the ladder is away.",
-      "formula": "Person noun + preposition + whom + subject + verb + main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG002:de:primary",
-      "language": "de",
-      "text": "Die Person, an die ich den Entwurf geschickt habe, hat das Unternehmen verlassen.",
-      "formula": "Person noun + preposition + case-marked relative pronoun + subordinate clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG002:de:1",
-      "language": "de",
-      "text": "Der Kollege, mit dem ich ein Büro geteilt habe, arbeitet jetzt im Ausland.",
-      "formula": "Person noun + preposition + case-marked relative pronoun + subordinate clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG002:de:2",
-      "language": "de",
-      "text": "Der Nachbar, von dem wir die Leiter geliehen haben, ist verreist.",
-      "formula": "Person noun + preposition + case-marked relative pronoun + subordinate clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG003:en:primary",
-      "language": "en",
-      "text": "The purpose for which the data was collected must be clear.",
-      "formula": "Thing noun + preposition + which + relative clause + main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG003:en:1",
-      "language": "en",
-      "text": "The conditions under which we tested the device were realistic.",
-      "formula": "Thing noun + preposition + which + relative clause + main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG003:en:2",
-      "language": "en",
-      "text": "The basis on which they made the decision remains unclear.",
-      "formula": "Thing noun + preposition + which + relative clause + main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG003:de:primary",
-      "language": "de",
-      "text": "Der Zweck, zu dem die Daten erhoben wurden, muss klar sein.",
-      "formula": "Thing noun + preposition + case-marked relative pronoun + subordinate clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG003:de:1",
-      "language": "de",
-      "text": "Die Bedingungen, unter denen wir das Gerät getestet haben, waren realistisch.",
-      "formula": "Thing noun + preposition + case-marked relative pronoun + subordinate clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG003:de:2",
-      "language": "de",
-      "text": "Die Grundlage, auf der sie die Entscheidung getroffen haben, bleibt unklar.",
-      "formula": "Thing noun + preposition + case-marked relative pronoun + subordinate clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFG004:en:primary",
       "language": "en",
       "text": "She offered to help, which surprised everyone.",
@@ -8228,48 +7479,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFG005:en:primary",
-      "language": "en",
-      "text": "We spoke to the residents, many of whom had lived there for decades.",
-      "formula": "People noun phrase, quantifier + of whom + predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG005:en:1",
-      "language": "en",
-      "text": "She invited six colleagues, two of whom had never met.",
-      "formula": "People noun phrase, quantifier + of whom + predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG005:en:2",
-      "language": "en",
-      "text": "The course attracted beginners, most of whom wanted practical exercises.",
-      "formula": "People noun phrase, quantifier + of whom + predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG006:en:primary",
-      "language": "en",
-      "text": "They offered three alternatives, none of which met our needs.",
-      "formula": "Plural thing noun phrase, none of which + predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG006:en:1",
-      "language": "en",
-      "text": "I tried several passwords, none of which worked.",
-      "formula": "Plural thing noun phrase, none of which + predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG006:en:2",
-      "language": "en",
-      "text": "She brought three maps, none of which showed the new road.",
-      "formula": "Plural thing noun phrase, none of which + predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFG009:en:primary",
       "language": "en",
       "text": "Whoever finishes first can choose the next activity.",
@@ -8289,27 +7498,6 @@
       "text": "Whoever wrote this guide understands the problem.",
       "formula": "Whoever + singular subordinate predicate + main predicate",
       "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG009:de:primary",
-      "language": "de",
-      "text": "Wer zuerst fertig ist, der darf die nächste Aktivität wählen.",
-      "formula": "Wer + subordinate clause, der + main clause",
-      "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "GFG009:de:1",
-      "language": "de",
-      "text": "Wer den Schlüssel findet, der soll ihn an der Rezeption abgeben.",
-      "formula": "Wer + subordinate clause, der + main clause",
-      "reason": "competing-pattern-matches"
-    },
-    {
-      "key": "GFG009:de:2",
-      "language": "de",
-      "text": "Wer diese Anleitung geschrieben hat, der versteht das Problem.",
-      "formula": "Wer + subordinate clause, der + main clause",
-      "reason": "competing-pattern-matches"
     },
     {
       "key": "GFG010:en:primary",
@@ -8480,62 +7668,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFG016:de:primary",
-      "language": "de",
-      "text": "Wir können die Möglichkeit nicht ausschließen, dass die Zahlen unvollständig sind.",
-      "formula": "Main clause + die Möglichkeit, dass + complete clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG016:de:2",
-      "language": "de",
-      "text": "Ich hatte die Möglichkeit nicht bedacht, dass er es bereits wusste.",
-      "formula": "Main clause + die Möglichkeit, dass + complete clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG019:en:primary",
-      "language": "en",
-      "text": "The reason why I asked is that the two dates do not match.",
-      "formula": "The reason why + subject + verb + is/was that + explanation clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG019:en:1",
-      "language": "en",
-      "text": "The reason why she left early was that the departure time of her train had been changed.",
-      "formula": "The reason why + subject + verb + is/was that + explanation clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG019:en:2",
-      "language": "en",
-      "text": "The reason why we need a copy is that the original must stay here.",
-      "formula": "The reason why + subject + verb + is/was that + explanation clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG019:de:primary",
-      "language": "de",
-      "text": "Der Grund, warum ich gefragt habe, ist, dass die beiden Daten nicht übereinstimmen.",
-      "formula": "Der Grund, warum + clause, ist/war, dass + explanation clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG019:de:1",
-      "language": "de",
-      "text": "Der Grund, warum sie früher ging, war, dass die Abfahrtszeit ihres Zuges geändert worden war.",
-      "formula": "Der Grund, warum + clause, ist/war, dass + explanation clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG019:de:2",
-      "language": "de",
-      "text": "Der Grund, warum wir eine Kopie brauchen, ist, dass das Original hierbleiben muss.",
-      "formula": "Der Grund, warum + clause, ist/war, dass + explanation clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFG020:en:primary",
       "language": "en",
       "text": "The colleague I spoke to suggested a simpler approach.",
@@ -8557,90 +7689,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFG020:de:primary",
-      "language": "de",
-      "text": "Der Kollege, mit dem ich gesprochen habe, schlug einen einfacheren Ansatz vor.",
-      "formula": "Noun phrase, preposition + relative pronoun + subordinate clause, main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG020:de:1",
-      "language": "de",
-      "text": "Der Stuhl, auf dem sie saß, war kaputt.",
-      "formula": "Noun phrase, preposition + relative pronoun + subordinate clause, main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFG020:de:2",
-      "language": "de",
-      "text": "Das Projekt, an dem wir gearbeitet haben, gewann einen Preis.",
-      "formula": "Noun phrase, preposition + relative pronoun + subordinate clause, main continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH002:de:primary",
-      "language": "de",
-      "text": "Das Team scheint Fortschritte zu machen.",
-      "formula": "Subject + scheinen + present infinitive with zu",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH002:de:1",
-      "language": "de",
-      "text": "Sie scheint auf jemanden zu warten.",
-      "formula": "Subject + scheinen + present infinitive with zu",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH002:de:2",
-      "language": "de",
-      "text": "Die Lage scheint sich zu verbessern.",
-      "formula": "Subject + scheinen + present infinitive with zu",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH003:en:primary",
-      "language": "en",
-      "text": "He seems to have been using an outdated address all this time.",
-      "formula": "Subject + seem(s) to have been + -ing + duration context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH003:en:1",
-      "language": "en",
-      "text": "They seem to have been discussing the issue for weeks.",
-      "formula": "Subject + seem(s) to have been + -ing + duration context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH003:en:2",
-      "language": "en",
-      "text": "She seems to have been working on the design all night.",
-      "formula": "Subject + seem(s) to have been + -ing + duration context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH003:de:primary",
-      "language": "de",
-      "text": "Er scheint die ganze Zeit eine veraltete Adresse benutzt zu haben.",
-      "formula": "Subject + scheinen + duration phrase + participle + zu haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH003:de:1",
-      "language": "de",
-      "text": "Sie scheinen wochenlang über das Thema diskutiert zu haben.",
-      "formula": "Subject + scheinen + duration phrase + participle + zu haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH003:de:2",
-      "language": "de",
-      "text": "Sie scheint die ganze Nacht am Entwurf gearbeitet zu haben.",
-      "formula": "Subject + scheinen + duration phrase + participle + zu haben",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFH004:de:primary",
       "language": "de",
       "text": "Er behauptet, falsche Anweisungen erhalten zu haben.",
@@ -8652,97 +7700,6 @@
       "language": "de",
       "text": "Sie behauptet, dass ihr eine Erstattung versprochen worden sei.",
       "formula": "Subject + behaupten, participle + worden zu sein / dass + passive clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH006:en:2",
-      "language": "en",
-      "text": "Her explanation was hard to forget.",
-      "formula": "Subject + be + easy/difficult/hard + to + transitive verb without repeated object",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH007:en:primary",
-      "language": "en",
-      "text": "It is unusual for her to miss a deadline.",
-      "formula": "It + be + adjective + for + noun/object pronoun + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH007:en:1",
-      "language": "en",
-      "text": "It is difficult for us to compare the two offers.",
-      "formula": "It + be + adjective + for + noun/object pronoun + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH007:en:2",
-      "language": "en",
-      "text": "It was important for them to hear both sides.",
-      "formula": "It + be + adjective + for + noun/object pronoun + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH007:de:primary",
-      "language": "de",
-      "text": "Es ist für sie ungewöhnlich, eine Frist zu verpassen.",
-      "formula": "Es + sein + für + accusative subject phrase + adjective, zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH007:de:1",
-      "language": "de",
-      "text": "Es ist für uns schwierig, die beiden Angebote zu vergleichen.",
-      "formula": "Es + sein + für + accusative subject phrase + adjective, zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH007:de:2",
-      "language": "de",
-      "text": "Es war für sie wichtig, beide Seiten zu hören.",
-      "formula": "Es + sein + für + accusative subject phrase + adjective, zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH008:en:primary",
-      "language": "en",
-      "text": "It was thoughtful of you to call first.",
-      "formula": "It + be + evaluative adjective + of + person + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH008:en:1",
-      "language": "en",
-      "text": "It was careless of me to leave the window open.",
-      "formula": "It + be + evaluative adjective + of + person + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH008:en:2",
-      "language": "en",
-      "text": "It was generous of her to share the prize.",
-      "formula": "It + be + evaluative adjective + of + person + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH008:de:primary",
-      "language": "de",
-      "text": "Es war aufmerksam von dir, zuerst anzurufen.",
-      "formula": "Es + war + evaluative adjective + von + dative person, zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH008:de:1",
-      "language": "de",
-      "text": "Es war unvorsichtig von mir, das Fenster offen zu lassen.",
-      "formula": "Es + war + evaluative adjective + von + dative person, zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH008:de:2",
-      "language": "de",
-      "text": "Es war großzügig von ihr, den Preis zu teilen.",
-      "formula": "Es + war + evaluative adjective + von + dative person, zu-infinitive",
       "reason": "target-pattern-not-located"
     },
     {
@@ -8764,132 +7721,6 @@
       "language": "de",
       "text": "Dass sie so früh ankamen, war eine Überraschung.",
       "formula": "Dass/wenn + explicit-subject clause, + main predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH010:en:primary",
-      "language": "en",
-      "text": "The box is too heavy for one person to lift.",
-      "formula": "Subject + be + too + adjective + for + actor + to + transitive infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH010:en:1",
-      "language": "en",
-      "text": "The print is too small for me to read.",
-      "formula": "Subject + be + too + adjective + for + actor + to + transitive infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH010:en:2",
-      "language": "en",
-      "text": "The issue is too complex for us to resolve today.",
-      "formula": "Subject + be + too + adjective + for + actor + to + transitive infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH010:de:primary",
-      "language": "de",
-      "text": "Die Kiste ist zu schwer, als dass eine Person sie heben könnte.",
-      "formula": "Subject + sein + zu + adjective, als dass + actor + object + Konjunktiv II modal",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH010:de:1",
-      "language": "de",
-      "text": "Die Schrift ist zu klein, als dass ich sie lesen könnte.",
-      "formula": "Subject + sein + zu + adjective, als dass + actor + object + Konjunktiv II modal",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH010:de:2",
-      "language": "de",
-      "text": "Das Problem ist zu komplex, als dass wir es heute lösen könnten.",
-      "formula": "Subject + sein + zu + adjective, als dass + actor + object + Konjunktiv II modal",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH011:en:primary",
-      "language": "en",
-      "text": "The room is quiet enough for us to record here.",
-      "formula": "Subject + be + adjective + enough + for + actor + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH011:en:1",
-      "language": "en",
-      "text": "The path is wide enough for two people to walk side by side.",
-      "formula": "Subject + be + adjective + enough + for + actor + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH011:en:2",
-      "language": "en",
-      "text": "The instructions are clear enough for a beginner to follow.",
-      "formula": "Subject + be + adjective + enough + for + actor + to-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH011:de:primary",
-      "language": "de",
-      "text": "Der Raum ist ruhig genug, damit wir hier aufnehmen können.",
-      "formula": "Subject + sein + adjective + genug, damit + actor + modal clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH011:de:1",
-      "language": "de",
-      "text": "Der Weg ist breit genug, damit zwei Personen nebeneinander gehen können.",
-      "formula": "Subject + sein + adjective + genug, damit + actor + modal clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH011:de:2",
-      "language": "de",
-      "text": "Die Anweisungen sind klar genug, damit ein Anfänger ihnen folgen kann.",
-      "formula": "Subject + sein + adjective + genug, damit + actor + modal clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH012:en:primary",
-      "language": "en",
-      "text": "I hurried to the station, only to find that the train had been cancelled.",
-      "formula": "Subject + past action, only to + infinitive phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH012:en:1",
-      "language": "en",
-      "text": "She opened the box, only to discover that a part was missing.",
-      "formula": "Subject + past action, only to + infinitive phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH012:en:2",
-      "language": "en",
-      "text": "We drove across town, only to be told that the shop was closed.",
-      "formula": "Subject + past action, only to + infinitive phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH012:de:primary",
-      "language": "de",
-      "text": "Ich eilte zum Bahnhof, nur um dann festzustellen, dass der Zug ausgefallen war.",
-      "formula": "Past action, nur um dann + zu-infinitive of unexpected result",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH012:de:1",
-      "language": "de",
-      "text": "Sie öffnete die Schachtel, nur um dann zu entdecken, dass ein Teil fehlte.",
-      "formula": "Past action, nur um dann + zu-infinitive of unexpected result",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH012:de:2",
-      "language": "de",
-      "text": "Wir fuhren quer durch die Stadt, nur um dann zu hören, dass der Laden geschlossen war.",
-      "formula": "Past action, nur um dann + zu-infinitive of unexpected result",
       "reason": "target-pattern-not-located"
     },
     {
@@ -8970,45 +7801,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFH016:de:primary",
-      "language": "de",
-      "text": "Ich brauche jemanden, mit dem ich das besprechen kann.",
-      "formula": "Main clause + noun/pronoun + relative clause with preposition",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH016:de:1",
-      "language": "de",
-      "text": "Sie fand eine Bank, auf der sie sitzen konnte.",
-      "formula": "Main clause + noun/pronoun + relative clause with preposition",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFH016:de:2",
       "language": "de",
       "text": "Wir haben nichts, womit wir schreiben können.",
       "formula": "Main clause + noun/pronoun + relative clause with preposition",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH017:de:primary",
-      "language": "de",
-      "text": "Wir hatten keine andere Wahl, als die Reise zu verschieben.",
-      "formula": "Subject + haben + keine andere Wahl, als + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH017:de:1",
-      "language": "de",
-      "text": "Sie hat keine andere Wahl, als um mehr Zeit zu bitten.",
-      "formula": "Subject + haben + keine andere Wahl, als + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH017:de:2",
-      "language": "de",
-      "text": "Ich hatte keine andere Wahl, als neu anzufangen.",
-      "formula": "Subject + haben + keine andere Wahl, als + zu-infinitive",
       "reason": "target-pattern-not-located"
     },
     {
@@ -9026,108 +7822,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFH020:en:primary",
-      "language": "en",
-      "text": "I cannot decide whether to repair it or replace it.",
-      "formula": "Main clause + whether to + infinitive + or + parallel infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH020:en:1",
-      "language": "en",
-      "text": "She was unsure whether to call or send a message.",
-      "formula": "Main clause + whether to + infinitive + or + parallel infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFH020:en:2",
-      "language": "en",
-      "text": "We discussed whether to wait or leave immediately.",
-      "formula": "Main clause + whether to + infinitive + or + parallel infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFI001:de:primary",
       "language": "de",
       "text": "Ich erinnere mich daran, die Hintertür abgeschlossen zu haben.",
       "formula": "Subject + sich erinnern, zu-infinitive Perfekt / daran, wie + past clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI001:de:1",
-      "language": "de",
-      "text": "Sie erinnert sich daran, ihn auf einer Konferenz kennengelernt zu haben.",
-      "formula": "Subject + sich erinnern, zu-infinitive Perfekt / daran, wie + past clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI001:de:2",
-      "language": "de",
-      "text": "Wir erinnern uns daran, draußen im Regen gewartet zu haben.",
-      "formula": "Subject + sich erinnern, zu-infinitive Perfekt / daran, wie + past clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI004:en:primary",
-      "language": "en",
-      "text": "We stopped to check the map.",
-      "formula": "Subject + stop/stopped + to-infinitive of purpose",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI004:en:1",
-      "language": "en",
-      "text": "She stopped to tie her shoelace.",
-      "formula": "Subject + stop/stopped + to-infinitive of purpose",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI004:en:2",
-      "language": "en",
-      "text": "I stopped to let the ambulance pass.",
-      "formula": "Subject + stop/stopped + to-infinitive of purpose",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI004:de:primary",
-      "language": "de",
-      "text": "Wir hielten an, um auf die Karte zu schauen.",
-      "formula": "Subject + anhalten/stehen bleiben, um + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI004:de:1",
-      "language": "de",
-      "text": "Sie blieb stehen, um ihren Schnürsenkel zu binden.",
-      "formula": "Subject + anhalten/stehen bleiben, um + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI004:de:2",
-      "language": "de",
-      "text": "Ich hielt an, um den Krankenwagen vorbeizulassen.",
-      "formula": "Subject + anhalten/stehen bleiben, um + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI005:en:primary",
-      "language": "en",
-      "text": "Try moving the microphone a little closer.",
-      "formula": "Try + -ing phrase as a possible method",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI005:en:1",
-      "language": "en",
-      "text": "Try reading the sentence aloud.",
-      "formula": "Try + -ing phrase as a possible method",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI005:en:2",
-      "language": "en",
-      "text": "Try restarting the application before changing the settings.",
-      "formula": "Try + -ing phrase as a possible method",
       "reason": "target-pattern-not-located"
     },
     {
@@ -9152,269 +7850,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFI006:en:primary",
-      "language": "en",
-      "text": "I tried to open the window, but it was stuck.",
-      "formula": "Subject + tried to + infinitive, but + obstacle clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI006:en:1",
-      "language": "en",
-      "text": "She tried to call him, but there was no signal.",
-      "formula": "Subject + tried to + infinitive, but + obstacle clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI006:en:2",
-      "language": "en",
-      "text": "We tried to finish before lunch, but the test took longer than expected.",
-      "formula": "Subject + tried to + infinitive, but + obstacle clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI006:de:primary",
-      "language": "de",
-      "text": "Ich versuchte, das Fenster zu öffnen, aber es klemmte.",
-      "formula": "Subject + versuchen, zu-infinitive, aber + obstacle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI006:de:1",
-      "language": "de",
-      "text": "Sie versuchte, ihn anzurufen, aber es gab keinen Empfang.",
-      "formula": "Subject + versuchen, zu-infinitive, aber + obstacle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI006:de:2",
-      "language": "de",
-      "text": "Wir versuchten, vor dem Mittagessen fertig zu werden, aber der Test dauerte länger als erwartet.",
-      "formula": "Subject + versuchen, zu-infinitive, aber + obstacle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI007:de:primary",
-      "language": "de",
-      "text": "Ich bereue, ihren Rat ignoriert zu haben.",
-      "formula": "Subject + bereuen, zu-infinitive Perfekt",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI007:de:1",
-      "language": "de",
-      "text": "Sie bereut, ihre alte Gitarre verkauft zu haben.",
-      "formula": "Subject + bereuen, zu-infinitive Perfekt",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI007:de:2",
-      "language": "de",
-      "text": "Wir bereuen, die Ankündigung so früh gemacht zu haben.",
-      "formula": "Subject + bereuen, zu-infinitive Perfekt",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI008:en:primary",
-      "language": "en",
-      "text": "We regret to inform you that the event has been cancelled.",
-      "formula": "Subject + regret(s) to + communication verb + that-clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI008:en:1",
-      "language": "en",
-      "text": "I regret to say that we cannot extend the deadline.",
-      "formula": "Subject + regret(s) to + communication verb + that-clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI008:en:2",
-      "language": "en",
-      "text": "We regret to tell you that your preferred date is unavailable.",
-      "formula": "Subject + regret(s) to + communication verb + that-clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI008:de:1",
-      "language": "de",
-      "text": "Leider muss ich sagen, dass wir die Frist nicht verlängern können.",
-      "formula": "Leider + müssen + subject + mitteilen/sagen, dass + clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI009:en:primary",
-      "language": "en",
-      "text": "Taking the earlier train means getting up before six.",
-      "formula": "Subject/action phrase + mean(s) + -ing consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI009:en:1",
-      "language": "en",
-      "text": "Accepting the offer means moving to another city.",
-      "formula": "Subject/action phrase + mean(s) + -ing consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI009:en:2",
-      "language": "en",
-      "text": "Keeping every version means using more storage space.",
-      "formula": "Subject/action phrase + mean(s) + -ing consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI009:de:primary",
-      "language": "de",
-      "text": "Den früheren Zug zu nehmen bedeutet, vor sechs aufzustehen.",
-      "formula": "Action/subject phrase + bedeuten, zu-infinitive consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI009:de:1",
-      "language": "de",
-      "text": "Das Angebot anzunehmen bedeutet, in eine andere Stadt zu ziehen.",
-      "formula": "Action/subject phrase + bedeuten, zu-infinitive consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI009:de:2",
-      "language": "de",
-      "text": "Jede Version aufzubewahren bedeutet, mehr Speicherplatz zu verbrauchen.",
-      "formula": "Action/subject phrase + bedeuten, zu-infinitive consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI010:en:primary",
-      "language": "en",
-      "text": "I meant to reply yesterday, but the day got away from me.",
-      "formula": "Subject + meant to + infinitive, but + explanation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI010:en:1",
-      "language": "en",
-      "text": "She meant to bring the receipt, but left it at home.",
-      "formula": "Subject + meant to + infinitive, but + explanation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI010:en:2",
-      "language": "en",
-      "text": "We meant to book earlier, but had not agreed on a date.",
-      "formula": "Subject + meant to + infinitive, but + explanation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI010:de:primary",
-      "language": "de",
-      "text": "Ich wollte eigentlich gestern antworten, aber der Tag verging wie im Flug.",
-      "formula": "Subject + wollten eigentlich + infinitive, aber + explanation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI010:de:1",
-      "language": "de",
-      "text": "Sie wollte eigentlich den Beleg mitbringen, ließ ihn aber zu Hause.",
-      "formula": "Subject + wollten eigentlich + infinitive, aber + explanation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI010:de:2",
-      "language": "de",
-      "text": "Wir wollten eigentlich früher buchen, hatten uns aber noch nicht auf einen Termin geeinigt.",
-      "formula": "Subject + wollten eigentlich + infinitive, aber + explanation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI011:de:primary",
-      "language": "de",
-      "text": "Sie redete weiter, nachdem alle anderen aufgehört hatten.",
-      "formula": "Subject + finite verb + weiter",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI011:de:1",
-      "language": "de",
-      "text": "Wir arbeiteten trotz des Lärms weiter.",
-      "formula": "Subject + finite verb + weiter",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI011:de:2",
-      "language": "de",
-      "text": "Er stellte weiterhin dieselbe Frage.",
-      "formula": "Subject + finite verb + weiter",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI012:en:primary",
-      "language": "en",
-      "text": "She described the problem and went on to explain the solution.",
-      "formula": "Subject + first past action + and went on to + different infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI012:en:1",
-      "language": "en",
-      "text": "He thanked the guests and went on to introduce the speakers.",
-      "formula": "Subject + first past action + and went on to + different infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI012:en:2",
-      "language": "en",
-      "text": "We checked the totals and went on to review the individual entries.",
-      "formula": "Subject + first past action + and went on to + different infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI012:de:primary",
-      "language": "de",
-      "text": "Sie beschrieb das Problem und erklärte anschließend die Lösung.",
-      "formula": "Subject + first past action + und + second past action + anschließend",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI012:de:1",
-      "language": "de",
-      "text": "Er dankte den Gästen und stellte anschließend die Redner vor.",
-      "formula": "Subject + first past action + und + second past action + anschließend",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI012:de:2",
-      "language": "de",
-      "text": "Wir prüften die Summen und sahen uns anschließend die einzelnen Einträge an.",
-      "formula": "Subject + first past action + und + second past action + anschließend",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFI013:de:2",
       "language": "de",
       "text": "Das Paket kam an, ohne beschädigt worden zu sein.",
       "formula": "Main clause, ohne dass + passive clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI014:en:primary",
-      "language": "en",
-      "text": "She resented having been left out of the discussion.",
-      "formula": "Subject + reaction verb + having been + passive participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI014:en:1",
-      "language": "en",
-      "text": "He denied having been warned about the change.",
-      "formula": "Subject + reaction verb + having been + passive participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI014:en:2",
-      "language": "en",
-      "text": "We appreciated having been given extra time.",
-      "formula": "Subject + reaction verb + having been + passive participle",
       "reason": "target-pattern-not-located"
     },
     {
@@ -9439,94 +7878,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFI015:de:primary",
-      "language": "de",
-      "text": "Nachdem ich die Adresse geprüft hatte, bestellte ich das Taxi.",
-      "formula": "Nachdem + same-subject past-perfect clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI015:de:1",
-      "language": "de",
-      "text": "Nachdem sie den Bericht fertiggestellt hatte, schaltete sie ihren Laptop aus.",
-      "formula": "Nachdem + same-subject past-perfect clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI015:de:2",
-      "language": "de",
-      "text": "Nachdem wir beide Seiten gehört hatten, änderten wir unsere Ansicht.",
-      "formula": "Nachdem + same-subject past-perfect clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI016:de:primary",
-      "language": "de",
-      "text": "Da ich keine Antwort erhalten hatte, schickte ich eine Erinnerung.",
-      "formula": "Da + same subject + negative past-perfect clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI016:de:1",
-      "language": "de",
-      "text": "Da sie das Original nicht gesehen hatte, konnte sie die Kopien nicht vergleichen.",
-      "formula": "Da + same subject + negative past-perfect clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI016:de:2",
-      "language": "de",
-      "text": "Da wir nicht vorher reserviert hatten, mussten wir draußen warten.",
-      "formula": "Da + same subject + negative past-perfect clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI017:de:primary",
-      "language": "de",
-      "text": "Nachdem wir vor dem Verkehr gewarnt worden waren, fuhren wir früh los.",
-      "formula": "Nachdem + same-subject past passive clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI017:de:1",
-      "language": "de",
-      "text": "Nachdem ihr mehr Zeit gegeben worden war, überarbeitete sie den Entwurf.",
-      "formula": "Nachdem + same-subject past passive clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI017:de:2",
-      "language": "de",
-      "text": "Nachdem ich persönlich eingeladen worden war, fühlte ich mich verpflichtet, teilzunehmen.",
-      "formula": "Nachdem + same-subject past passive clause, + main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFI018:en:2",
       "language": "en",
       "text": "On being told the result, we checked the figures again.",
       "formula": "On being + passive participle phrase, shared subject + main predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI018:de:primary",
-      "language": "de",
-      "text": "Als er um Belege gebeten wurde, wechselte er das Thema.",
-      "formula": "Als + passive event clause, + main reaction clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI018:de:1",
-      "language": "de",
-      "text": "Als ihr ein Sitzplatz angeboten wurde, lächelte sie erleichtert.",
-      "formula": "Als + passive event clause, + main reaction clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFI018:de:2",
-      "language": "de",
-      "text": "Als uns das Ergebnis mitgeteilt wurde, prüften wir die Zahlen erneut.",
-      "formula": "Als + passive event clause, + main reaction clause",
       "reason": "target-pattern-not-located"
     },
     {
@@ -9614,27 +7969,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFJ001:en:primary",
-      "language": "en",
-      "text": "The entrance is being repaired, so please use the side door.",
-      "formula": "Subject + am/is/are being + passive participle, so + consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ001:en:1",
-      "language": "en",
-      "text": "The figures are being checked, so we cannot publish them yet.",
-      "formula": "Subject + am/is/are being + passive participle, so + consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ001:en:2",
-      "language": "en",
-      "text": "Her application is being reviewed, so she is waiting for a reply.",
-      "formula": "Subject + am/is/are being + passive participle, so + consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFJ002:de:primary",
       "language": "de",
       "text": "Bis Freitag sind alle Räume überprüft worden.",
@@ -9656,88 +7990,11 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFJ003:en:primary",
-      "language": "en",
-      "text": "My bag got damaged during the journey.",
-      "formula": "Subject + got + passive participle + event context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ003:en:1",
-      "language": "en",
-      "text": "She got promoted after completing the project.",
-      "formula": "Subject + got + passive participle + event context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ003:en:2",
-      "language": "en",
-      "text": "We got invited at the last minute.",
-      "formula": "Subject + got + passive participle + event context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ004:en:primary",
-      "language": "en",
-      "text": "I had the lenses replaced rather than buying new glasses.",
-      "formula": "Subject + had + object + past participle + service context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ004:en:1",
-      "language": "en",
-      "text": "She had the documents translated before the interview.",
-      "formula": "Subject + had + object + past participle + service context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ004:en:2",
-      "language": "en",
-      "text": "We had the roof inspected before buying the house.",
-      "formula": "Subject + had + object + past participle + service context",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFJ004:de:primary",
       "language": "de",
       "text": "Ich ließ die Gläser austauschen, statt eine neue Brille zu kaufen.",
       "formula": "Subject + ließ(en) + object + bare infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ004:de:1",
-      "language": "de",
-      "text": "Sie ließ die Unterlagen vor dem Gespräch übersetzen.",
-      "formula": "Subject + ließ(en) + object + bare infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ004:de:2",
-      "language": "de",
-      "text": "Wir ließen das Dach vor dem Hauskauf überprüfen.",
-      "formula": "Subject + ließ(en) + object + bare infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ005:en:primary",
-      "language": "en",
-      "text": "She had her phone stolen on the train.",
-      "formula": "Subject + had + possessed object + adverse passive participle + context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ005:en:1",
-      "language": "en",
-      "text": "We had our flight cancelled at short notice.",
-      "formula": "Subject + had + possessed object + adverse passive participle + context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ005:en:2",
-      "language": "en",
-      "text": "He had his car damaged while it was parked outside.",
-      "formula": "Subject + had + possessed object + adverse passive participle + context",
-      "reason": "target-pattern-not-located"
+      "reason": "competing-pattern-matches"
     },
     {
       "key": "GFJ005:de:primary",
@@ -9758,41 +8015,6 @@
       "language": "de",
       "text": "Sein Auto wurde beschädigt, während es draußen geparkt war.",
       "formula": "Dative affected person + wurde(n) + possessed object + participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ007:de:primary",
-      "language": "de",
-      "text": "Ich ließ einen Kollegen die Zahlen prüfen, bevor ich sie verschickte.",
-      "formula": "Subject + ließ(en) + person in accusative + infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ007:de:1",
-      "language": "de",
-      "text": "Sie ließ den Assistenten die Stühle aufstellen.",
-      "formula": "Subject + ließ(en) + person in accusative + infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ007:de:2",
-      "language": "de",
-      "text": "Wir ließen den Techniker jedes Mikrofon testen.",
-      "formula": "Subject + ließ(en) + person in accusative + infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ009:de:primary",
-      "language": "de",
-      "text": "Der Fehler brachte uns dazu, den ganzen Plan zu überdenken.",
-      "formula": "Cause + bringen + person + dazu, zu-infinitive / causative clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ009:de:1",
-      "language": "de",
-      "text": "Ihre Frage brachte mich dazu, genauer nachzudenken.",
-      "formula": "Cause + bringen + person + dazu, zu-infinitive / causative clause",
       "reason": "target-pattern-not-located"
     },
     {
@@ -9817,27 +8039,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFJ013:de:primary",
-      "language": "de",
-      "text": "Als ich hinausschaute, sah ich, wie sie gerade die Straße überquerte.",
-      "formula": "Subject + sah(en)/hörte(n), wie + ongoing action clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ013:de:1",
-      "language": "de",
-      "text": "Wir hörten, wie jemand oben Klavier übte.",
-      "formula": "Subject + sah(en)/hörte(n), wie + ongoing action clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ013:de:2",
-      "language": "de",
-      "text": "Sie sah, wie die Kinder einen Turm bauten.",
-      "formula": "Subject + sah(en)/hörte(n), wie + ongoing action clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFJ014:en:primary",
       "language": "en",
       "text": "I saw her cross the street and enter the shop.",
@@ -9852,69 +8053,6 @@
       "reason": "competing-pattern-matches"
     },
     {
-      "key": "GFJ015:de:primary",
-      "language": "de",
-      "text": "Man sah, wie er durch den Seiteneingang hinausging.",
-      "formula": "Man sah/hörte, wie/dass + witnessed event clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ015:de:1",
-      "language": "de",
-      "text": "Man hörte, wie sie um mehr Zeit bat.",
-      "formula": "Man sah/hörte, wie/dass + witnessed event clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ015:de:2",
-      "language": "de",
-      "text": "Man sah, wie der Fahrer am Übergang anhielt.",
-      "formula": "Man sah/hörte, wie/dass + witnessed event clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ016:en:primary",
-      "language": "en",
-      "text": "It is said that the old tunnel runs beneath the square.",
-      "formula": "It + be + reporting participle + that + complete clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ016:en:1",
-      "language": "en",
-      "text": "It was reported that the road had reopened.",
-      "formula": "It + be + reporting participle + that + complete clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ016:en:2",
-      "language": "en",
-      "text": "It is believed that the missing page belongs to an earlier draft.",
-      "formula": "It + be + reporting participle + that + complete clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ017:en:primary",
-      "language": "en",
-      "text": "The package is believed to have arrived yesterday.",
-      "formula": "Subject + be + reporting participle + to have + past participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ017:en:1",
-      "language": "en",
-      "text": "She is reported to have accepted the offer.",
-      "formula": "Subject + be + reporting participle + to have + past participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ017:en:2",
-      "language": "en",
-      "text": "The mistake is thought to have occurred during the transfer.",
-      "formula": "Subject + be + reporting participle + to have + past participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFJ017:de:1",
       "language": "de",
       "text": "Es wird berichtet, dass sie das Angebot angenommen habe.",
@@ -9926,27 +8064,6 @@
       "language": "de",
       "text": "Man nimmt an, dass der Fehler bei der Übertragung entstanden ist.",
       "formula": "Man vermutet/berichtet/nimmt an, dass + earlier event clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ018:en:primary",
-      "language": "en",
-      "text": "There are believed to be several entrances to the cave.",
-      "formula": "There + is/are + reporting participle + to be + noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ018:en:1",
-      "language": "en",
-      "text": "There is said to be another copy in the archive.",
-      "formula": "There + is/are + reporting participle + to be + noun phrase",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFJ018:en:2",
-      "language": "en",
-      "text": "There are thought to be fewer errors in the revised version.",
-      "formula": "There + is/are + reporting participle + to be + noun phrase",
       "reason": "target-pattern-not-located"
     },
     {
@@ -10335,13 +8452,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFL001:en:2",
-      "language": "en",
-      "text": "Didn't we agree to meet at the main entrance?",
-      "formula": "Didn't + subject + bare infinitive phrase?",
-      "reason": "competing-pattern-matches"
-    },
-    {
       "key": "GFL001:de:primary",
       "language": "de",
       "text": "Hast du den aktualisierten Fahrplan nicht erhalten?",
@@ -10360,195 +8470,6 @@
       "language": "de",
       "text": "Hatten wir nicht vereinbart, uns am Haupteingang zu treffen?",
       "formula": "Haben/sein + subject + nicht + participle phrase?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL002:en:primary",
-      "language": "en",
-      "text": "Everyone has received a copy, haven't they?",
-      "formula": "Indefinite person pronoun + singular affirmative clause, negative auxiliary + they?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL002:en:1",
-      "language": "en",
-      "text": "Someone knows the answer, don't they?",
-      "formula": "Indefinite person pronoun + singular affirmative clause, negative auxiliary + they?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL002:en:2",
-      "language": "en",
-      "text": "Everybody is ready, aren't they?",
-      "formula": "Indefinite person pronoun + singular affirmative clause, negative auxiliary + they?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL002:de:primary",
-      "language": "de",
-      "text": "Alle haben eine Kopie erhalten, oder?",
-      "formula": "Statement about people, oder?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL002:de:1",
-      "language": "de",
-      "text": "Jemand kennt die Antwort, oder?",
-      "formula": "Statement about people, oder?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL002:de:2",
-      "language": "de",
-      "text": "Alle sind bereit, oder?",
-      "formula": "Statement about people, oder?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL003:en:primary",
-      "language": "en",
-      "text": "I'm next on the list, aren't I?",
-      "formula": "I am + affirmative complement, aren't I?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL003:en:1",
-      "language": "en",
-      "text": "I'm supposed to bring the original, aren't I?",
-      "formula": "I am + affirmative complement, aren't I?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL003:en:2",
-      "language": "en",
-      "text": "I'm a little early, aren't I?",
-      "formula": "I am + affirmative complement, aren't I?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL004:en:primary",
-      "language": "en",
-      "text": "Let's check the details once more, shall we?",
-      "formula": "Let's + bare infinitive phrase, shall we?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL004:en:1",
-      "language": "en",
-      "text": "Let's take a short break, shall we?",
-      "formula": "Let's + bare infinitive phrase, shall we?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL004:en:2",
-      "language": "en",
-      "text": "Let's leave the final choice until tomorrow, shall we?",
-      "formula": "Let's + bare infinitive phrase, shall we?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL005:en:primary",
-      "language": "en",
-      "text": "Keep this between us, will you?",
-      "formula": "Affirmative or negative imperative, will you?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL005:en:1",
-      "language": "en",
-      "text": "Don't forget the receipt, will you?",
-      "formula": "Affirmative or negative imperative, will you?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL005:en:2",
-      "language": "en",
-      "text": "Send me the final version, will you?",
-      "formula": "Affirmative or negative imperative, will you?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL005:de:primary",
-      "language": "de",
-      "text": "Behalte das für dich, ja?",
-      "formula": "Imperative, ja?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL005:de:1",
-      "language": "de",
-      "text": "Vergiss den Beleg nicht, ja?",
-      "formula": "Imperative, ja?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL005:de:2",
-      "language": "de",
-      "text": "Schick mir die endgültige Version, ja?",
-      "formula": "Imperative, ja?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL006:en:primary",
-      "language": "en",
-      "text": "She hardly ever complains, does she?",
-      "formula": "Subject + negative-meaning adverb + predicate, affirmative auxiliary + pronoun?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL006:en:1",
-      "language": "en",
-      "text": "He has never used this system, has he?",
-      "formula": "Subject + negative-meaning adverb + predicate, affirmative auxiliary + pronoun?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL006:en:2",
-      "language": "en",
-      "text": "They seldom arrive late, do they?",
-      "formula": "Subject + negative-meaning adverb + predicate, affirmative auxiliary + pronoun?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL006:de:primary",
-      "language": "de",
-      "text": "Sie beschwert sich fast nie, oder?",
-      "formula": "Negative-meaning statement, oder?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL006:de:1",
-      "language": "de",
-      "text": "Er hat dieses System noch nie benutzt, oder?",
-      "formula": "Negative-meaning statement, oder?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL006:de:2",
-      "language": "de",
-      "text": "Sie kommen selten zu spät, oder?",
-      "formula": "Negative-meaning statement, oder?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL007:en:primary",
-      "language": "en",
-      "text": "There should be another copy, shouldn't there?",
-      "formula": "There + affirmative existential clause, matching negative auxiliary + there?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL007:en:1",
-      "language": "en",
-      "text": "There has been a change, hasn't there?",
-      "formula": "There + affirmative existential clause, matching negative auxiliary + there?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL007:en:2",
-      "language": "en",
-      "text": "There were two entrances, weren't there?",
-      "formula": "There + affirmative existential clause, matching negative auxiliary + there?",
       "reason": "target-pattern-not-located"
     },
     {
@@ -10591,27 +8512,6 @@
       "language": "de",
       "text": "Sie haben das Paket wohin geschickt?",
       "formula": "Subject + finite verb in second position + ... + wh-phrase + remaining verb parts?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL009:en:primary",
-      "language": "en",
-      "text": "Could you tell me how long the check usually takes?",
-      "formula": "Could you tell me + wh-word/phrase + subject + ordinary predicate?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL009:en:1",
-      "language": "en",
-      "text": "Could you tell me where the nearest entrance is?",
-      "formula": "Could you tell me + wh-word/phrase + subject + ordinary predicate?",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL009:en:2",
-      "language": "en",
-      "text": "Could you tell me which version we should use?",
-      "formula": "Could you tell me + wh-word/phrase + subject + ordinary predicate?",
       "reason": "target-pattern-not-located"
     },
     {
@@ -10741,27 +8641,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFL013:en:primary",
-      "language": "en",
-      "text": "I have checked the address, and so has she.",
-      "formula": "Affirmative clause, and so + matching auxiliary + second subject",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL013:en:1",
-      "language": "en",
-      "text": "He works from home, and so do I.",
-      "formula": "Affirmative clause, and so + matching auxiliary + second subject",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL013:en:2",
-      "language": "en",
-      "text": "We were surprised, and so were they.",
-      "formula": "Affirmative clause, and so + matching auxiliary + second subject",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFL013:de:primary",
       "language": "de",
       "text": "Ich habe die Adresse geprüft, und sie hat das auch.",
@@ -10780,132 +8659,6 @@
       "language": "de",
       "text": "Wir waren überrascht, und sie waren es auch.",
       "formula": "Affirmative clause, und + second subject + matching auxiliary + auch",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL014:en:primary",
-      "language": "en",
-      "text": "I haven't seen the final draft, and neither has he.",
-      "formula": "Negative clause, and neither + matching affirmative auxiliary + second subject",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL014:en:1",
-      "language": "en",
-      "text": "She cannot stay late, and neither can we.",
-      "formula": "Negative clause, and neither + matching affirmative auxiliary + second subject",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL014:en:2",
-      "language": "en",
-      "text": "They did not receive a reply, and neither did I.",
-      "formula": "Negative clause, and neither + matching affirmative auxiliary + second subject",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL015:en:primary",
-      "language": "en",
-      "text": "Will she agree? I think so.",
-      "formula": "Yes-no question? Subject + think(s) so.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL015:en:1",
-      "language": "en",
-      "text": "Is this the right entrance? I think so.",
-      "formula": "Yes-no question? Subject + think(s) so.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL015:en:2",
-      "language": "en",
-      "text": "Have they sent the invitation? She thinks so.",
-      "formula": "Yes-no question? Subject + think(s) so.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL015:de:primary",
-      "language": "de",
-      "text": "Wird sie zustimmen? Ich denke schon.",
-      "formula": "Yes-no question? Subject + glauben/denken + schon.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL015:de:1",
-      "language": "de",
-      "text": "Ist das der richtige Eingang? Ich glaube schon.",
-      "formula": "Yes-no question? Subject + glauben/denken + schon.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL015:de:2",
-      "language": "de",
-      "text": "Haben sie die Einladung geschickt? Sie glaubt schon.",
-      "formula": "Yes-no question? Subject + glauben/denken + schon.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL016:en:primary",
-      "language": "en",
-      "text": "Will we need to start again? I hope not.",
-      "formula": "Undesired yes-no possibility? Subject + hope(s) not.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL016:en:1",
-      "language": "en",
-      "text": "Is the road still closed? I hope not.",
-      "formula": "Undesired yes-no possibility? Subject + hope(s) not.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL016:en:2",
-      "language": "en",
-      "text": "Has she lost the original? He hopes not.",
-      "formula": "Undesired yes-no possibility? Subject + hope(s) not.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL016:de:primary",
-      "language": "de",
-      "text": "Müssen wir noch einmal anfangen? Ich hoffe nicht.",
-      "formula": "Undesired yes-no possibility? Subject + hoffen + nicht.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL016:de:1",
-      "language": "de",
-      "text": "Ist die Straße noch gesperrt? Ich hoffe nicht.",
-      "formula": "Undesired yes-no possibility? Subject + hoffen + nicht.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL016:de:2",
-      "language": "de",
-      "text": "Hat sie das Original verloren? Er hofft nicht.",
-      "formula": "Undesired yes-no possibility? Subject + hoffen + nicht.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL017:en:primary",
-      "language": "en",
-      "text": "You can change the date, but please do so before Friday.",
-      "formula": "Previously named action, + do/does/did so + circumstance",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL017:en:1",
-      "language": "en",
-      "text": "She promised to check the figures and did so immediately.",
-      "formula": "Previously named action, + do/does/did so + circumstance",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL017:en:2",
-      "language": "en",
-      "text": "We need to inform the guests, and we should do so today.",
-      "formula": "Previously named action, + do/does/did so + circumstance",
       "reason": "target-pattern-not-located"
     },
     {
@@ -10969,83 +8722,6 @@
       "language": "de",
       "text": "Wir haben das Museum noch nicht besucht, würden es aber gern tun.",
       "formula": "Known action + natural omitted-action or pronominal continuation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL019:en:primary",
-      "language": "en",
-      "text": "Have you received the file? If so, please confirm.",
-      "formula": "Yes-no question or possibility. If so, + consequence.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL019:en:1",
-      "language": "en",
-      "text": "The room may already be booked. If so, we will use another one.",
-      "formula": "Yes-no question or possibility. If so, + consequence.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL019:en:2",
-      "language": "en",
-      "text": "Are you free tomorrow? If so, we could meet then.",
-      "formula": "Yes-no question or possibility. If so, + consequence.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL019:de:primary",
-      "language": "de",
-      "text": "Hast du die Datei erhalten? Falls ja, bestätige das bitte.",
-      "formula": "Question or possibility. Falls ja / Wenn ja, + consequence.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL019:de:1",
-      "language": "de",
-      "text": "Der Raum könnte bereits gebucht sein. Falls ja, nehmen wir einen anderen.",
-      "formula": "Question or possibility. Falls ja / Wenn ja, + consequence.",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL020:en:primary",
-      "language": "en",
-      "text": "I hope the figures are correct; if not, we will revise them.",
-      "formula": "Known proposition; if not, + alternative consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL020:en:1",
-      "language": "en",
-      "text": "The shop may still be open; if not, we can return tomorrow.",
-      "formula": "Known proposition; if not, + alternative consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL020:en:2",
-      "language": "en",
-      "text": "She might have a spare key; if not, I will call the landlord.",
-      "formula": "Known proposition; if not, + alternative consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL020:de:primary",
-      "language": "de",
-      "text": "Ich hoffe, die Zahlen stimmen; falls nicht, werden wir sie überarbeiten.",
-      "formula": "Known proposition; falls nicht, + alternative consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL020:de:1",
-      "language": "de",
-      "text": "Der Laden könnte noch offen sein; falls nicht, können wir morgen wiederkommen.",
-      "formula": "Known proposition; falls nicht, + alternative consequence",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFL020:de:2",
-      "language": "de",
-      "text": "Sie hat vielleicht einen Ersatzschlüssel; falls nicht, rufe ich den Vermieter an.",
-      "formula": "Known proposition; falls nicht, + alternative consequence",
       "reason": "target-pattern-not-located"
     },
     {
@@ -11637,27 +9313,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFN003:en:primary",
-      "language": "en",
-      "text": "Although tired, she stayed to help us finish.",
-      "formula": "Although + adjective phrase, shared subject + main predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN003:en:1",
-      "language": "en",
-      "text": "Although useful, the guide does not cover every situation.",
-      "formula": "Although + adjective phrase, shared subject + main predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN003:en:2",
-      "language": "en",
-      "text": "Although expensive, the repair was cheaper than a replacement.",
-      "formula": "Although + adjective phrase, shared subject + main predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFN003:de:primary",
       "language": "de",
       "text": "Obwohl sie müde war, blieb sie, um uns beim Fertigstellen zu helfen.",
@@ -11721,73 +9376,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFN006:en:primary",
-      "language": "en",
-      "text": "Whatever route you choose, allow extra time.",
-      "formula": "Whatever + noun + subject + verb, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN006:en:1",
-      "language": "en",
-      "text": "Whatever answer she gives, listen before responding.",
-      "formula": "Whatever + noun + subject + verb, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN006:en:2",
-      "language": "en",
-      "text": "Whatever changes we make, the original must remain available.",
-      "formula": "Whatever + noun + subject + verb, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN007:en:primary",
-      "language": "en",
-      "text": "Much as I appreciate the offer, I cannot accept it.",
-      "formula": "Much as + subject + stance verb, contrasting main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN007:en:1",
-      "language": "en",
-      "text": "Much as she enjoys travelling, she misses home.",
-      "formula": "Much as + subject + stance verb, contrasting main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN007:en:2",
-      "language": "en",
-      "text": "Much as we want to help, we cannot promise that date.",
-      "formula": "Much as + subject + stance verb, contrasting main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN007:de:primary",
-      "language": "de",
-      "text": "So sehr ich das Angebot auch schätze, ich kann es nicht annehmen.",
-      "formula": "So sehr + subject + stance predicate + auch, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFN007:de:1",
       "language": "de",
       "text": "So gern sie auch reist, sie vermisst ihr Zuhause.",
       "formula": "So sehr + subject + stance predicate + auch, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN007:de:2",
-      "language": "de",
-      "text": "So sehr wir auch helfen wollen, wir können diesen Termin nicht versprechen.",
-      "formula": "So sehr + subject + stance predicate + auch, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN008:en:primary",
-      "language": "en",
-      "text": "Tired though she was, she answered every question.",
-      "formula": "Adjective + though + subject + be, contrasting main clause",
       "reason": "target-pattern-not-located"
     },
     {
@@ -11802,7 +9394,7 @@
       "language": "en",
       "text": "Expensive though the repair was, it was worth doing.",
       "formula": "Adjective + though + subject + be, contrasting main clause",
-      "reason": "target-pattern-not-located"
+      "reason": "competing-pattern-matches"
     },
     {
       "key": "GFN009:en:primary",
@@ -11826,129 +9418,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFN009:de:primary",
-      "language": "de",
-      "text": "Die beiden Pläne unterscheiden sich darin, dass nur einer laufende Unterstützung einschließt.",
-      "formula": "Main claim + darin/dadurch, dass + specifying clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFN009:de:1",
       "language": "de",
       "text": "Die Aufgabe ist insofern ungewöhnlich, als keine einzige festgelegte Antwort verlangt wird.",
       "formula": "Main claim + darin/dadurch, dass + specifying clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN009:de:2",
-      "language": "de",
-      "text": "Diese Version ist dadurch einfacher, dass der manuelle Schritt entfällt.",
-      "formula": "Main claim + darin/dadurch, dass + specifying clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN010:en:primary",
-      "language": "en",
-      "text": "I asked not because I doubted you, but because I needed the details.",
-      "formula": "Main action + not because + rejected reason, but because + actual reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN010:en:1",
-      "language": "en",
-      "text": "She left not because she was bored, but because her train was due.",
-      "formula": "Main action + not because + rejected reason, but because + actual reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN010:en:2",
-      "language": "en",
-      "text": "We changed the plan not because it was wrong, but because the conditions changed.",
-      "formula": "Main action + not because + rejected reason, but because + actual reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN010:de:primary",
-      "language": "de",
-      "text": "Ich fragte nicht, weil ich an dir zweifelte, sondern weil ich die Einzelheiten brauchte.",
-      "formula": "Main action + nicht weil + rejected reason, sondern weil + actual reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN010:de:1",
-      "language": "de",
-      "text": "Sie ging nicht, weil sie gelangweilt war, sondern weil ihr Zug bald fuhr.",
-      "formula": "Main action + nicht weil + rejected reason, sondern weil + actual reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN010:de:2",
-      "language": "de",
-      "text": "Wir änderten den Plan nicht, weil er falsch war, sondern weil sich die Bedingungen änderten.",
-      "formula": "Main action + nicht weil + rejected reason, sondern weil + actual reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN011:en:primary",
-      "language": "en",
-      "text": "Now that everyone has arrived, we can begin.",
-      "formula": "Now that + newly true clause, resulting main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN011:en:1",
-      "language": "en",
-      "text": "Now that the dates are confirmed, I can book the tickets.",
-      "formula": "Now that + newly true clause, resulting main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN011:en:2",
-      "language": "en",
-      "text": "Now that she understands the pattern, she can create her own examples.",
-      "formula": "Now that + newly true clause, resulting main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN011:de:primary",
-      "language": "de",
-      "text": "Jetzt, da alle angekommen sind, können wir anfangen.",
-      "formula": "Jetzt, da + newly true subordinate clause, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN011:de:1",
-      "language": "de",
-      "text": "Jetzt, da die Termine bestätigt sind, kann ich die Fahrkarten buchen.",
-      "formula": "Jetzt, da + newly true subordinate clause, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN011:de:2",
-      "language": "de",
-      "text": "Jetzt, da sie das Muster versteht, kann sie eigene Beispiele bilden.",
-      "formula": "Jetzt, da + newly true subordinate clause, main clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN012:en:primary",
-      "language": "en",
-      "text": "Given that we have only an hour, we should focus on the essentials.",
-      "formula": "Given that + premise clause, main judgement or recommendation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN012:en:1",
-      "language": "en",
-      "text": "Given that she is new, her progress is impressive.",
-      "formula": "Given that + premise clause, main judgement or recommendation",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN012:en:2",
-      "language": "en",
-      "text": "Given that the original is missing, we will have to use a copy.",
-      "formula": "Given that + premise clause, main judgement or recommendation",
       "reason": "target-pattern-not-located"
     },
     {
@@ -12057,227 +9530,10 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFN016:en:primary",
-      "language": "en",
-      "text": "She looked as if she had not slept all night.",
-      "formula": "Subject + past appearance verb + as if + subject + had + participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN016:en:1",
-      "language": "en",
-      "text": "He sounded as if he had just woken up.",
-      "formula": "Subject + past appearance verb + as if + subject + had + participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN016:en:2",
-      "language": "en",
-      "text": "The room looked as if nobody had used it for years.",
-      "formula": "Subject + past appearance verb + as if + subject + had + participle",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFN016:de:1",
       "language": "de",
       "text": "Er klang, als wäre er gerade aufgewacht.",
       "formula": "Subject + wirkte/sah aus/klang, als + past Konjunktiv II clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN018:en:primary",
-      "language": "en",
-      "text": "The method is useful insofar as it makes the trade-offs visible.",
-      "formula": "Main judgement + insofar as + clause defining its extent",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN018:en:1",
-      "language": "en",
-      "text": "I agree insofar as the proposal keeps the process simple.",
-      "formula": "Main judgement + insofar as + clause defining its extent",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN018:en:2",
-      "language": "en",
-      "text": "The comparison is fair insofar as both groups had the same task.",
-      "formula": "Main judgement + insofar as + clause defining its extent",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN018:de:primary",
-      "language": "de",
-      "text": "Die Methode ist insofern nützlich, als sie die Zielkonflikte sichtbar macht.",
-      "formula": "Main judgement + insofern, als + limiting clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN018:de:1",
-      "language": "de",
-      "text": "Ich stimme insofern zu, als der Vorschlag den Ablauf einfach hält.",
-      "formula": "Main judgement + insofern, als + limiting clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN018:de:2",
-      "language": "de",
-      "text": "Der Vergleich ist insofern fair, als beide Gruppen dieselbe Aufgabe hatten.",
-      "formula": "Main judgement + insofern, als + limiting clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN019:en:primary",
-      "language": "en",
-      "text": "The flat is ideal, except that it has no balcony.",
-      "formula": "Main clause, except that + complete exception clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN019:en:1",
-      "language": "en",
-      "text": "The plan is clear, except that nobody has assigned the final task.",
-      "formula": "Main clause, except that + complete exception clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN019:en:2",
-      "language": "en",
-      "text": "The trip went smoothly, except that our luggage arrived late.",
-      "formula": "Main clause, except that + complete exception clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN019:de:primary",
-      "language": "de",
-      "text": "Die Wohnung ist ideal, nur dass sie keinen Balkon hat.",
-      "formula": "Main clause, nur dass + exception clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN019:de:1",
-      "language": "de",
-      "text": "Der Plan ist klar, nur dass niemand die letzte Aufgabe zugeteilt hat.",
-      "formula": "Main clause, nur dass + exception clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN019:de:2",
-      "language": "de",
-      "text": "Die Reise verlief reibungslos, nur dass unser Gepäck verspätet ankam.",
-      "formula": "Main clause, nur dass + exception clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN020:en:primary",
-      "language": "en",
-      "text": "Rather than adding more rules, we simplified the process.",
-      "formula": "Rather than + -ing phrase, shared subject + chosen action",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN020:en:1",
-      "language": "en",
-      "text": "Rather than guessing, she asked for an example.",
-      "formula": "Rather than + -ing phrase, shared subject + chosen action",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN020:en:2",
-      "language": "en",
-      "text": "Rather than replacing the chair, I repaired it.",
-      "formula": "Rather than + -ing phrase, shared subject + chosen action",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN020:de:primary",
-      "language": "de",
-      "text": "Statt weitere Regeln hinzuzufügen, vereinfachten wir den Ablauf.",
-      "formula": "Statt + zu-infinitive, shared subject + chosen action",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN020:de:1",
-      "language": "de",
-      "text": "Statt zu raten, bat sie um ein Beispiel.",
-      "formula": "Statt + zu-infinitive, shared subject + chosen action",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFN020:de:2",
-      "language": "de",
-      "text": "Statt den Stuhl zu ersetzen, reparierte ich ihn.",
-      "formula": "Statt + zu-infinitive, shared subject + chosen action",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO001:de:1",
-      "language": "de",
-      "text": "Sie braucht nichts mitzubringen.",
-      "formula": "Subject + brauchen + nicht/kein + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO002:en:primary",
-      "language": "en",
-      "text": "This error can be corrected without changing the original.",
-      "formula": "Affected object + can be + past participle + manner/context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO002:en:1",
-      "language": "en",
-      "text": "The table can be folded in seconds.",
-      "formula": "Affected object + can be + past participle + manner/context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO002:en:2",
-      "language": "en",
-      "text": "The difference can be explained with one example.",
-      "formula": "Affected object + can be + past participle + manner/context",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO003:de:primary",
-      "language": "de",
-      "text": "Das Original ist an einem sicheren Ort aufzubewahren.",
-      "formula": "Affected object + ist/sind + obligation context + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO003:de:1",
-      "language": "de",
-      "text": "Alle Felder sind vor dem Absenden auszufüllen.",
-      "formula": "Affected object + ist/sind + obligation context + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO003:de:2",
-      "language": "de",
-      "text": "Die Anweisungen sind genau zu befolgen.",
-      "formula": "Affected object + ist/sind + obligation context + zu-infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO004:en:primary",
-      "language": "en",
-      "text": "All visitors are required to sign in at reception.",
-      "formula": "Actor + be required to + infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO004:en:1",
-      "language": "en",
-      "text": "The organiser is required to inform the participants of any changes.",
-      "formula": "Actor + be required to + infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO004:en:2",
-      "language": "en",
-      "text": "We are required to keep a copy of the agreement.",
-      "formula": "Actor + be required to + infinitive",
       "reason": "target-pattern-not-located"
     },
     {
@@ -12330,20 +9586,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFO008:en:1",
-      "language": "en",
-      "text": "She claims to have seen the original document.",
-      "formula": "Subject + claim(s) + perfect infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO008:en:2",
-      "language": "en",
-      "text": "They claim to have sent the warning in advance.",
-      "formula": "Subject + claim(s) + perfect infinitive",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFO009:en:primary",
       "language": "en",
       "text": "That is probably the most practical option.",
@@ -12362,41 +9604,6 @@
       "language": "en",
       "text": "The repair will probably take several days.",
       "formula": "Subject + probably + ordinary predicate",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO010:en:primary",
-      "language": "en",
-      "text": "The explanation may be brief, but it is not superficial.",
-      "formula": "Subject + may + infinitive, but + contrasting clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO010:en:1",
-      "language": "en",
-      "text": "She may be new, but she asks excellent questions.",
-      "formula": "Subject + may + infinitive, but + contrasting clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO010:de:primary",
-      "language": "de",
-      "text": "Die Erklärung mag kurz sein, aber sie ist nicht oberflächlich.",
-      "formula": "Subject + mag/mögen + infinitive, aber + contrast",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO010:de:1",
-      "language": "de",
-      "text": "Sie mag neu sein, aber sie stellt ausgezeichnete Fragen.",
-      "formula": "Subject + mag/mögen + infinitive, aber + contrast",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO010:de:2",
-      "language": "de",
-      "text": "Wir mögen unterschiedlicher Meinung sein, aber wir können trotzdem zusammenarbeiten.",
-      "formula": "Subject + mag/mögen + infinitive, aber + contrast",
       "reason": "target-pattern-not-located"
     },
     {
@@ -12421,48 +9628,6 @@
       "reason": "target-pattern-not-located"
     },
     {
-      "key": "GFO012:de:primary",
-      "language": "de",
-      "text": "Wir treffen uns draußen, es sei denn, es regnet.",
-      "formula": "Main clause, es sei denn, + subject + finite verb + rest",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO012:de:1",
-      "language": "de",
-      "text": "Ich behalte das Original, es sei denn, du brauchst es.",
-      "formula": "Main clause, es sei denn, + subject + finite verb + rest",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO012:de:2",
-      "language": "de",
-      "text": "Sie kann am Montag anfangen, es sei denn, der Termin ändert sich.",
-      "formula": "Main clause, es sei denn, + subject + finite verb + rest",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO013:en:primary",
-      "language": "en",
-      "text": "We should book early, especially since there are only a few seats.",
-      "formula": "Main judgement, especially since + supporting reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO013:en:1",
-      "language": "en",
-      "text": "She deserves a break, especially since she worked all weekend.",
-      "formula": "Main judgement, especially since + supporting reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO013:en:2",
-      "language": "en",
-      "text": "I would keep a copy, especially since the original cannot be replaced.",
-      "formula": "Main judgement, especially since + supporting reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
       "key": "GFO013:de:primary",
       "language": "de",
       "text": "Wir sollten früh buchen, zumal es nur wenige Plätze gibt.",
@@ -12481,41 +9646,6 @@
       "language": "de",
       "text": "Ich würde eine Kopie behalten, zumal das Original nicht ersetzt werden kann.",
       "formula": "Main clause, zumal + subordinate clause with final verb",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO014:de:primary",
-      "language": "de",
-      "text": "Ihre Fortschritte sind umso beeindruckender, als sie erst vor Kurzem angefangen hat.",
-      "formula": "Subject + sein + umso + comparative, als + subordinate reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO014:de:1",
-      "language": "de",
-      "text": "Die Verzögerung ist umso ärgerlicher, als wir im Voraus gebucht haben.",
-      "formula": "Subject + sein + umso + comparative, als + subordinate reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO014:de:2",
-      "language": "de",
-      "text": "Seine Unterstützung war umso wertvoller, als er den Zusammenhang verstand.",
-      "formula": "Subject + sein + umso + comparative, als + subordinate reason",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO015:de:primary",
-      "language": "de",
-      "text": "Wir sollten damit rechnen, dass die Prüfung mehrere Tage dauert.",
-      "formula": "Subject + rechnen + damit, dass + subordinate clause",
-      "reason": "target-pattern-not-located"
-    },
-    {
-      "key": "GFO015:de:2",
-      "language": "de",
-      "text": "Ich habe nicht damit gerechnet, dass sich die Frist ändert.",
-      "formula": "Subject + rechnen + damit, dass + subordinate clause",
       "reason": "target-pattern-not-located"
     },
     {

@@ -202,11 +202,14 @@ export function renderCanonicalText(record, renderSpan) {
       const b = boundaries[i+1];
       const text = escape(record.text.slice(a,b));
       const active = ranges.filter(r => r.start <= a && r.end >= b);
-      if (!active.length) return text;
+      // A Mark can split "should have called" into separate fragments.
+      // Keep the original spaces in the sentence, outside the decoration.
+      if (!active.length || !text.trim()) return text;
       const kind = active.some(r => r.kind === "target") ? "target" : "predicate";
       const link = active.find(r => r.link != null)?.link;
       const attribute = link != null ? ` data-predicate-group="${link}"` : "";
-      return `<span class="learning-emphasis emphasis-${kind}"${attribute}>${text}</span>`;
+      return text.replace(/\S(?:[\s\S]*\S)?/, words =>
+        `<span class="learning-emphasis emphasis-${kind}"${attribute}>${words}</span>`);
     }).join("");
   }
   function renderMarkedSpan(span) {

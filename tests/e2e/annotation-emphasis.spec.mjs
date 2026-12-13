@@ -1,5 +1,41 @@
 import { test, expect } from '@playwright/test';
 
+test("Practice keeps tags next to their words and long compounds inside the column", async ({ page }) => {
+  const widths = new Set([page.viewportSize().width, 320]);
+  for (const slug of [
+    "should-have-past-participle-mod003",
+    "compared-with-the-alternative-a-funding-proposal-c1cmp001",
+    "to-be-particularly-adjective-focused-on-lex202"
+  ]) {
+    await page.goto(`/en/practice/patterns/${slug}/`);
+    await page.evaluate(() => document.fonts.ready);
+    const lines = page.locator(".pattern-comparison-language p");
+    await expect(lines.first()).toBeVisible();
+    for (const width of widths) {
+      await page.setViewportSize({ width, height: 844 });
+      const problems = await lines.evaluateAll(nodes => {
+        const failures = [];
+        for (const line of nodes) {
+          if (line.scrollWidth > line.clientWidth + 1) failures.push("overflow");
+          const em = parseFloat(getComputedStyle(line).fontSize);
+          for (const tag of line.querySelectorAll(".tag-trigger")) {
+            const button = tag.getBoundingClientRect();
+            // Contractions have two buttons before the same word.
+            const next = tag.nextElementSibling.getClientRects()[0];
+            const gap = next.left - button.right;
+            const center = button.top + button.height / 2;
+            if (center < next.top || center > next.bottom || gap < 1 || gap > .4 * em) {
+              failures.push(tag.querySelector(".tag-focus").textContent);
+            }
+          }
+        }
+        return failures;
+      });
+      expect(problems, `${slug} at ${width}px`).toEqual([]);
+    }
+  }
+});
+
 test('refreshed EN/DE emphasis remains readable and grammar help works at viewport edges', async({page})=>{
  await page.goto('/en/practice/c1arg001/');
  // The legacy route redirects before the destination's stylesheets finish loading.
@@ -91,7 +127,7 @@ test("negative verbs and possessive have got keep complete explanations in the r
     await expect(tag.locator("..").locator(".annotated-word")).toHaveText("can't");
     await tag.click();
     await expect(tag.locator(".tag-focus")).toHaveText("can't believe");
-    expect((await line.locator(".is-linked-predicate").allTextContents()).join("")).toBe("can't believe");
+    expect(await line.locator(".is-linked-predicate").allTextContents()).toEqual(["can't", "believe"]);
     await page.keyboard.press("Escape");
     await expect(line.locator(".is-linked-predicate")).toHaveCount(0);
 
